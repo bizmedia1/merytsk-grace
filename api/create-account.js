@@ -1,3 +1,4 @@
+
 "use strict";
 
 const crypto = require("crypto");
@@ -81,10 +82,7 @@ function safeArray(value) {
 }
 
 module.exports = async function handler(req, res) {
-  res.setHeader(
-    "Access-Control-Allow-Origin",
-    "https://YOUR-CARRD-DOMAIN.com"
-  );
+  res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "Content-Type");
   res.setHeader("Cache-Control", "no-store");
@@ -229,9 +227,14 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    const expiresAt = checkout.expires_at
-      ? new Date(checkout.expires_at).toISOString()
-      : new Date(Date.now() + 30 * 60 * 1000).toISOString();
+    const parsedExpiry = checkout.expires_at
+      ? new Date(checkout.expires_at)
+      : null;
+
+    const expiresAt =
+      parsedExpiry && !Number.isNaN(parsedExpiry.getTime())
+        ? parsedExpiry.toISOString()
+        : new Date(Date.now() + 30 * 60 * 1000).toISOString();
 
     const paymentsResult = await readJSON(PAYMENTS_FILE, []);
     const payments = safeArray(paymentsResult.data);
