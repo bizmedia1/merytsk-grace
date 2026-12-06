@@ -1,10 +1,14 @@
+
 "use strict";
 
 const handlers = {
   "register": require("../lib/api-handlers/register"),
   "create-account": require("../lib/api-handlers/create-account"),
   "payment-status": require("../lib/api-handlers/payment-status"),
-  "login": require("../lib/api-handlers/login")
+  "login": require("../lib/api-handlers/login"),
+
+  // Admin handlers
+  "admin-overview": require("../lib/api-handlers/admin-overview")
 };
 
 async function readRawBody(req) {
