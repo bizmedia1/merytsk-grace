@@ -60,6 +60,23 @@
       "selectedPackage": "trial",
       "paymentId": "mt_1796555067775_5c3aaacd4c92b5ae",
       "updatedAt": "2026-12-06T11:04:28.646Z"
+    },
+    {
+      "id": "5980e9a2-ba6f-431f-afe3-ea11dd01c39d",
+      "firstName": "Kansb",
+      "lastName": "Jsjsjsb",
+      "fullName": "Kansb Jsjsjsb",
+      "email": "oaia@gmail.com",
+      "phone": "+23409012151848",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Manananssn",
+      "referredBy": "",
+      "passwordHash": "scrypt$b4da3e46b9309dc3be3615cec4f43fa7$310bc3dfb6df835d5884c251484b0f9b6f8e7d84a0a180bb6406b1be3de443e820b638d6a38168e2638a2737fb53d9f3be4693c7ad98e6296a99f4761b04d8ac",
+      "registrationTokenHash": "b56886b8321d52da593c2040419bd08318f188d895f9acb3e5a27ef270c82a68",
+      "status": "pending",
+      "createdAt": "2026-12-06T13:53:14.806Z",
+      "expiresAt": 1796651594806
     }
   ]
 }
