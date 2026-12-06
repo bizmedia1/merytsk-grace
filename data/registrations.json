@@ -112,12 +112,13 @@
       "referredBy": "Oaiab",
       "passwordHash": "scrypt$e2e53a7f425fddf13c30c1f3a4a454b8$e8cde63e2a0d1bc6ea8cdc2353e2ed8874316bd2d3c1f15c85076208be33602eb982753547810cc6d16ff6b62d3a151588182778a4c794b9028d55725594c0bc",
       "registrationTokenHash": "2b73192b330f0ccd92deacdeb00d21fc6a71333bf5c1de812ff6862d1aa8c19e",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-06T17:12:35.978Z",
       "expiresAt": 1796663555978,
       "selectedPackage": "creator",
       "paymentId": "mt_1796577161333_aecb67187d54ef6a",
-      "updatedAt": "2026-12-06T17:12:42.377Z"
+      "updatedAt": "2026-12-06T17:12:42.377Z",
+      "activatedAt": "2026-12-06T17:13:24.450Z"
     }
   ]
 }
