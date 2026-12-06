@@ -15,6 +15,10 @@
     {
       "source": "/api/login",
       "destination": "/api/index?route=login"
+    },
+    {
+      "source": "/api/admin-overview",
+      "destination": "/api/index?route=admin-overview"
     }
   ]
 }
