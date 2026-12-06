@@ -98,6 +98,23 @@
       "status": "pending",
       "createdAt": "2026-12-06T16:06:37.526Z",
       "expiresAt": 1796659597526
+    },
+    {
+      "id": "c76f8cf1-b932-47e6-9e4d-0d0c4770b3ad",
+      "firstName": "Iam",
+      "lastName": "Iam",
+      "fullName": "Iam Iam",
+      "email": "iam@gmail.com",
+      "phone": "+23408121518181",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Iam",
+      "referredBy": "Oaiab",
+      "passwordHash": "scrypt$e2e53a7f425fddf13c30c1f3a4a454b8$e8cde63e2a0d1bc6ea8cdc2353e2ed8874316bd2d3c1f15c85076208be33602eb982753547810cc6d16ff6b62d3a151588182778a4c794b9028d55725594c0bc",
+      "registrationTokenHash": "2b73192b330f0ccd92deacdeb00d21fc6a71333bf5c1de812ff6862d1aa8c19e",
+      "status": "pending",
+      "createdAt": "2026-12-06T17:12:35.978Z",
+      "expiresAt": 1796663555978
     }
   ]
 }
