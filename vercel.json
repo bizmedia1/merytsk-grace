@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/register",
+      "destination": "/api/index?route=register"
+    },
+    {
+      "source": "/api/create-account",
+      "destination": "/api/index?route=create-account"
+    },
+    {
+      "source": "/api/payment-status",
+      "destination": "/api/index?route=payment-status"
+    },
+    {
+      "source": "/api/login",
+      "destination": "/api/index?route=login"
+    }
+  ]
+}
