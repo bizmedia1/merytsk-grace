@@ -220,12 +220,41 @@
       "accountNumber": "2662634764",
       "accountName": "VMEDIA",
       "bankName": "Paga",
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "1d7d42d5639b383254ad1651eca8766de2e57bffbd992f0faf2890d8a2c40e66",
       "activation": true,
       "createdAt": "2026-12-06T10:04:54.816Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-06T10:34:54.000Z"
+      "activationExpiresAt": "2026-12-06T10:34:54.000Z",
+      "supersededAt": "2026-12-06T11:04:28.646Z"
+    },
+    {
+      "id": "mt_1796555067775_5c3aaacd4c92b5ae",
+      "registrationId": "b5ca469d-caf6-4b6a-ad2d-0cfe7553e76b",
+      "reference": "MVTPGC20261206120427fc7c1fe1",
+      "customerName": "Kwkwkwwj m Wjejwjjw",
+      "firstName": "Kwkwkwwj m",
+      "lastName": "Wjejwjjw",
+      "email": "owiwkwiw@gmail.com",
+      "phone": "+23409134645188",
+      "username": "Wkwkwjwjwn",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$87e7437d54b35b9d275c92f17436bfb3$a5361d9918e509d6a854defa79309e2ec685a1a70b739b13fb4a89d784777a6e0b2f84166db7a2204ca9c6516ecec2ca566f5b57ad2011610ee7194e2ab914ce",
+      "packageId": "trial",
+      "amount": 13500,
+      "amountKobo": 1350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "0835323330",
+      "accountName": "VMEDIA",
+      "bankName": "Paga",
+      "status": "pending",
+      "statusTokenHash": "e6d81b8dd1680ca947fcb161d10ade709765bc115c91889196f029e4a04587bc",
+      "activation": true,
+      "createdAt": "2026-12-06T11:04:28.646Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-06T11:34:28.000Z"
     }
   ]
 }
