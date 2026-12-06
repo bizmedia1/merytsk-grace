@@ -523,6 +523,7 @@ const updatedTransactions = [transaction, ...transactions];
 
 const queued = core.queueBalanceEvent({
 id: transaction.id,
+claimKey: reference || transaction.id,
 dashboardDelta: amount,
 earningsDelta: amount
 });
