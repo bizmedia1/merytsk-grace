@@ -11,6 +11,7 @@ const {
 const PAYMENTS_FILE = "data/payments.json";
 const USERS_FILE = "data/users.json";
 const SESSIONS_FILE = "data/sessions.json";
+const REGISTRATIONS_FILE = "data/registrations.json";
 
 const SESSION_DURATION_DAYS = 30;
 
@@ -30,9 +31,7 @@ function send(res, status, data) {
 }
 
 function getBody(req) {
-  if (req.body && typeof req.body === "object") {
-    return req.body;
-  }
+  if (req.body && typeof req.body === "object") return req.body;
 
   if (typeof req.body === "string") {
     try {
@@ -68,6 +67,10 @@ function normalizeEmail(value) {
   return String(value || "").trim().toLowerCase();
 }
 
+function normalizePhone(value) {
+  return String(value || "").replace(/\D/g, "");
+}
+
 function makeUserId() {
   return "mt_user_" + Date.now() + "_" +
     crypto.randomBytes(6).toString("hex");
@@ -94,8 +97,13 @@ function publicUser(user) {
   return {
     id: user.id,
     name: user.name,
+    fullName: user.fullName,
     email: user.email,
     phone: user.phone,
+    username: user.username,
+    country: user.country,
+    countryCode: user.countryCode,
+    packageId: user.packageId,
     status: user.status
   };
 }
@@ -104,14 +112,12 @@ async function issueSession(user, sessionsResult) {
   const sessions = safeArray(sessionsResult.data);
   const now = Date.now();
 
-  const activeSessions = sessions.filter(session => {
-    if (!session || !session.expiresAt) return false;
-
-    return (
-      session.active !== false &&
-      new Date(session.expiresAt).getTime() > now
-    );
-  });
+  const activeSessions = sessions.filter(session =>
+    session &&
+    session.expiresAt &&
+    session.active !== false &&
+    new Date(session.expiresAt).getTime() > now
+  );
 
   const session = createSession(user.id);
 
@@ -169,8 +175,19 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    const paymentsResult = await readJSON(PAYMENTS_FILE, []);
-    const payments = safeArray(paymentsResult.data);
+    const [
+      paymentsResult,
+      usersResult,
+      registrationsResult
+    ] = await Promise.all([
+      readJSON(PAYMENTS_FILE, { payments: [] }),
+      readJSON(USERS_FILE, { users: [] }),
+      readJSON(REGISTRATIONS_FILE, { registrations: [] })
+    ]);
+
+    const payments = safeArray(paymentsResult.data.payments);
+    const users = safeArray(usersResult.data.users);
+    const registrations = safeArray(registrationsResult.data.registrations);
 
     const payment = payments.find(item =>
       item &&
@@ -194,12 +211,7 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    const suppliedTokenHash = hashToken(statusToken);
-
-    if (!safeCompare(
-      suppliedTokenHash,
-      payment.statusTokenHash
-    )) {
+    if (!safeCompare(hashToken(statusToken), payment.statusTokenHash)) {
       return send(res, 403, {
         status: false,
         message: "Invalid payment verification token."
@@ -215,8 +227,14 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    const usersResult = await readJSON(USERS_FILE, []);
-    const users = safeArray(usersResult.data);
+    if (payment.status === "expired") {
+      return send(res, 200, {
+        status: true,
+        paymentStatus: "expired",
+        activated: false,
+        message: "This payment request has expired."
+      });
+    }
 
     if (payment.status === "approved") {
       const existingUser = users.find(user =>
@@ -231,22 +249,9 @@ module.exports = async function handler(req, res) {
       }
 
       const sessionsResult = await readJSON(SESSIONS_FILE, []);
-
-      const sessionResult = await issueSession(
-        existingUser,
-        sessionsResult
-      );
+      const sessionResult = await issueSession(existingUser, sessionsResult);
 
       return send(res, 200, sessionResult);
-    }
-
-    if (payment.status === "expired") {
-      return send(res, 200, {
-        status: true,
-        paymentStatus: "expired",
-        activated: false,
-        message: "This payment request has expired."
-      });
     }
 
     if (payment.status !== "pending") {
@@ -267,7 +272,7 @@ module.exports = async function handler(req, res) {
 
       await writeJSON(
         PAYMENTS_FILE,
-        payments,
+        { payments },
         paymentsResult.sha
       );
 
@@ -290,21 +295,14 @@ module.exports = async function handler(req, res) {
       MOVANTRA_STATUS_URL + encodeURIComponent(payment.reference),
       {
         method: "GET",
-        headers: {
-          "Accept": "application/json"
-        }
+        headers: { Accept: "application/json" }
       }
     );
 
-    const providerResult = await providerResponse
-      .json()
-      .catch(() => ({}));
+    const providerResult = await providerResponse.json().catch(() => ({}));
 
     if (!providerResponse.ok) {
-      console.error(
-        "[MERRYTASK MOVANTRA STATUS ERROR]",
-        providerResult
-      );
+      console.error("[MERRYTASK MOVANTRA STATUS ERROR]", providerResult);
 
       return send(res, 502, {
         status: false,
@@ -316,7 +314,8 @@ module.exports = async function handler(req, res) {
       providerResult.state || ""
     ).toLowerCase();
 
-    const isPaid = providerResult.paid === true ||
+    const isPaid =
+      providerResult.paid === true ||
       providerState === "paid";
 
     if (!isPaid) {
@@ -328,14 +327,26 @@ module.exports = async function handler(req, res) {
       });
     }
 
+    const registration = registrations.find(item =>
+      item.id === payment.registrationId
+    );
+
+    if (!registration || !registration.passwordHash) {
+      return send(res, 500, {
+        status: false,
+        message: "Registration record could not be found."
+      });
+    }
+
     const existingUser = users.find(user =>
-      normalizeEmail(user.email) === normalizeEmail(payment.email)
+      normalizeEmail(user.email) === normalizeEmail(payment.email) ||
+      normalizePhone(user.phone) === normalizePhone(payment.phone)
     );
 
     if (existingUser) {
       return send(res, 409, {
         status: false,
-        message: "An account with this email already exists."
+        message: "An account with this email or phone already exists."
       });
     }
 
@@ -343,50 +354,61 @@ module.exports = async function handler(req, res) {
 
     const user = {
       id: makeUserId(),
-      fullName: payment.customerName,
-      name: payment.customerName,
-      email: payment.email,
+      firstName: payment.firstName || registration.firstName,
+      lastName: payment.lastName || registration.lastName,
+      fullName: payment.customerName || registration.fullName,
+      name: payment.customerName || registration.fullName,
+      email: normalizeEmail(payment.email),
       phone: payment.phone,
-      passwordHash: payment.passwordHash,
+      username: payment.username || registration.username,
+      country: payment.country || registration.country,
+      countryCode: payment.countryCode || registration.countryCode,
+      passwordHash: registration.passwordHash,
       packageId: payment.packageId,
       activationAmount: payment.amount,
       status: "active",
       paymentId: payment.id,
-      createdAt: payment.createdAt || now,
+      createdAt: registration.createdAt || now,
       activatedAt: now
     };
 
     users.push(user);
 
-    const updatedPayment = {
-      ...payment,
-      status: "approved",
-      processedAt: now,
-      passwordHash: undefined
-    };
-
     const updatedPayments = payments.map(item =>
-      item.id === payment.id ? updatedPayment : item
+      item.id === payment.id
+        ? {
+            ...item,
+            status: "approved",
+            processedAt: now,
+            passwordHash: undefined
+          }
+        : item
     );
+
+    registration.status = "activated";
+    registration.activatedAt = now;
+    registration.paymentId = payment.id;
 
     await writeJSON(
       USERS_FILE,
-      users,
+      { users },
       usersResult.sha
     );
 
     await writeJSON(
       PAYMENTS_FILE,
-      updatedPayments,
+      { payments: updatedPayments },
       paymentsResult.sha
     );
 
-    const sessionsResult = await readJSON(SESSIONS_FILE, []);
-
-    const sessionResult = await issueSession(
-      user,
-      sessionsResult
+    await writeJSON(
+      REGISTRATIONS_FILE,
+      { registrations },
+      registrationsResult.sha
     );
+
+    const sessionsResult = await readJSON(SESSIONS_FILE, []);
+    const sessionResult = await issueSession(user, sessionsResult);
 
     return send(res, 200, sessionResult);
 
