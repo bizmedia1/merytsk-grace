@@ -32,6 +32,10 @@
     {
       "source": "/api/admin-settings",
       "destination": "/api?route=admin-settings"
+    },
+    {
+      "source": "/admin",
+      "destination": "/admin.html"
     }
   ]
 }
