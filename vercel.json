@@ -1,3 +1,4 @@
+
 {
   "rewrites": [
     {
@@ -19,6 +20,14 @@
     {
       "source": "/api/admin-overview",
       "destination": "/api/index?route=admin-overview"
+    },
+    {
+      "source": "/api/admin-users",
+      "destination": "/api/index?route=admin-users"
+    },
+    {
+      "source": "/api/admin-affiliates",
+      "destination": "/api/index?route=admin-affiliates"
     }
   ]
 }
