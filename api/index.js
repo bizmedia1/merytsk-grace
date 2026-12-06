@@ -10,7 +10,8 @@ const handlers = {
   // Admin handlers
   "admin-overview": require("../lib/api-handlers/admin-overview"),
   "admin-users": require("../lib/api-handlers/admin-users"),
-  "admin-affiliates": require("../lib/api-handlers/admin-affiliates")
+  "admin-affiliates": require("../lib/api-handlers/admin-affiliates"),
+  "admin-settings": require("../lib/api-handlers/admin-settings")
 };
 
 async function readRawBody(req) {
