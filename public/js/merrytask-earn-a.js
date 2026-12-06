@@ -1,10 +1,13 @@
+
 (function () {
 "use strict";
 
 const ROOT_ID = "merrytask-earn-page";
+
 if (window.MerrytaskEarnV1 || window.MerrytaskEarnCoreV1) return;
 
 const root = document.getElementById(ROOT_ID);
+
 if (!root) {
 console.error("[MERRYTASK] Earn page root not found.");
 return;
@@ -66,7 +69,7 @@ return false;
 }
 }
 
-/* REGISTERED ACCOUNT */
+/* ACCOUNT */
 
 function getAccount() {
 try {
@@ -91,10 +94,16 @@ return read(KEY.ACCOUNT, {}) || {};
 }
 }
 
+function getAccountKey() {
+const email = String(getAccount().email || "").trim().toLowerCase();
+return email ? email.replace(/[^a-z0-9]/g, "_") : "guest";
+}
+
 function getUserName() {
 const account = getAccount();
 
 const username = String(account.username || "").trim();
+
 const fullName = String(
 account.fullName ||
 [account.firstName, account.lastName].filter(Boolean).join(" ")
@@ -106,6 +115,18 @@ const emailName = String(account.email || "").split("@")[0];
 return username || fullName || savedName || emailName || "User";
 }
 
+/* ACCOUNT-SPECIFIC STORAGE */
+
+function getEarnStorageKeys() {
+const accountKey = getAccountKey();
+
+return {
+balance: "merrytask_earn_balance_v1_" + accountKey,
+transactions: "merrytask_earn_transactions_v1_" + accountKey,
+usage: "merrytask_earn_daily_usage_v1_" + accountKey
+};
+}
+
 /* PACKAGE */
 
 function getPackage() {
@@ -113,6 +134,7 @@ let value = localStorage.getItem(KEY.PACKAGE) || "Trial";
 
 try {
 const parsed = JSON.parse(value);
+
 if (parsed && typeof parsed === "object") {
 value = parsed.name || parsed.package || parsed.plan || "Trial";
 } else {
@@ -121,10 +143,11 @@ value = parsed;
 } catch (_) {}
 
 const normalized = String(value).toLowerCase().trim();
+
 return PACKAGES[normalized] ? normalized : "trial";
 }
 
-/* DAILY USAGE */
+/* DATE */
 
 function getDayKey() {
 const parts = new Intl.DateTimeFormat("en-CA", {
@@ -135,6 +158,7 @@ day: "2-digit"
 }).formatToParts(new Date());
 
 const result = {};
+
 parts.forEach(part => {
 result[part.type] = part.value;
 });
@@ -142,8 +166,11 @@ result[part.type] = part.value;
 return result.year + "-" + result.month + "-" + result.day;
 }
 
+/* DAILY USAGE */
+
 function getUsage() {
-let usage = read(KEY.USAGE, {});
+const keys = getEarnStorageKeys();
+let usage = read(keys.usage, {});
 const today = getDayKey();
 
 if (!usage || usage.date !== today) {
@@ -152,7 +179,8 @@ date: today,
 uploads: 0,
 recommendations: []
 };
-write(KEY.USAGE, usage);
+
+write(keys.usage, usage);
 }
 
 if (!Array.isArray(usage.recommendations)) {
@@ -165,11 +193,23 @@ return usage;
 /* EARNINGS */
 
 function getBalance() {
-return Number(read(KEY.BALANCE, 0)) || 0;
+const keys = getEarnStorageKeys();
+const core = window.MerrytaskDashboardCoreV1;
+const dashboardStorage = core && core.getStorage
+? core.getStorage()
+: null;
+
+const value = dashboardStorage
+? Number(localStorage.getItem(dashboardStorage.earnings))
+: Number(localStorage.getItem(keys.balance));
+
+return Number.isFinite(value) && value >= 0 ? value : 0;
 }
 
 function getTransactions() {
-const items = read(KEY.TRANSACTIONS, []);
+const keys = getEarnStorageKeys();
+const items = read(keys.transactions, []);
+
 return Array.isArray(items) ? items : [];
 }
 
@@ -216,15 +256,10 @@ if (
 attemptData.date !== today ||
 !Number.isFinite(Number(attemptData.count))
 ) {
-attemptData = {
-date: today,
-count: 0
-};
+attemptData = { date: today, count: 0 };
 }
 
-if (Number(attemptData.count) >= 3) {
-return false;
-}
+if (Number(attemptData.count) >= 3) return false;
 
 if (recommendationFetchPromise) {
 return recommendationFetchPromise;
@@ -241,9 +276,7 @@ throw new Error("Unable to save recommendation attempt count.");
 const response = await fetch(RECOMMENDATION_API, {
 method: "GET",
 cache: "no-store",
-headers: {
-Accept: "application/json"
-}
+headers: { Accept: "application/json" }
 });
 
 if (!response.ok) {
@@ -294,11 +327,7 @@ tasks: result.tasks
 return true;
 
 } catch (error) {
-console.error(
-"[MERRYTASK DAILY RECOMMENDATIONS]",
-error
-);
-
+console.error("[MERRYTASK DAILY RECOMMENDATIONS]", error);
 return false;
 
 } finally {
@@ -351,6 +380,7 @@ return String(value).replace(/[&<>"']/g, char => ({
 function renderTransactions() {
 const container = $("me-transactions");
 const viewAll = $("me-view-all");
+
 if (!container || !viewAll) return;
 
 const transactions = getTransactions();
@@ -404,16 +434,11 @@ let completionSyncPromise = null;
 async function syncIfDailyTasksComplete() {
 if (!dailyTasksCompleted()) return false;
 
-if (completionSyncPromise) {
-return completionSyncPromise;
-}
+if (completionSyncPromise) return completionSyncPromise;
 
 const dashboard = window.MerrytaskDashboardV1;
 
-if (
-!dashboard ||
-typeof dashboard.syncBalances !== "function"
-) {
+if (!dashboard || typeof dashboard.syncBalances !== "function") {
 return false;
 }
 
@@ -431,12 +456,32 @@ completionSyncPromise = null;
 return completionSyncPromise;
 }
 
-/* CREDIT EARNINGS */
+/* CREDIT EARNINGS — ONE EVENT, TWO BALANCE FIELDS */
 
 function award(amount, title, type, reference) {
 amount = Number(amount);
 
 if (!Number.isFinite(amount) || amount <= 0) return false;
+
+const account = getAccount();
+const dashboard = window.MerrytaskDashboardV1;
+const core = window.MerrytaskDashboardCoreV1;
+
+if (
+!account.email ||
+!dashboard ||
+!core ||
+typeof core.getStorage !== "function" ||
+typeof core.queueBalanceEvent !== "function" ||
+typeof core.syncBalances !== "function" ||
+!dashboard.isActivated()
+) {
+console.warn("[MERRYTASK] Cannot award: account is not ready.");
+return false;
+}
+
+const keys = getEarnStorageKeys();
+const STORAGE = core.getStorage();
 
 const transactions = getTransactions();
 
@@ -447,9 +492,11 @@ transactions.some(item => item.reference === reference)
 return false;
 }
 
+const currentDashboardBalance = core.readNumber(STORAGE.balance);
+const currentEarningsBalance = getBalance();
+
 const transaction = {
-id: "earn_" + Date.now() + "_" +
-Math.random().toString(36).slice(2, 8),
+id: core.createBalanceEventId("earn_" + type),
 reference: reference || "",
 title: title,
 type: type,
@@ -457,12 +504,44 @@ amount: amount,
 timestamp: Date.now()
 };
 
-const newBalance = getBalance() + amount;
-transactions.unshift(transaction);
+const newDashboardBalance = currentDashboardBalance + amount;
+const newEarningsBalance = currentEarningsBalance + amount;
 
-if (!write(KEY.BALANCE, newBalance)) return false;
-if (!write(KEY.TRANSACTIONS, transactions)) return false;
+const updatedTransactions = [transaction, ...transactions];
 
+/*
+Queue one event carrying both deltas.
+The backend applies both fields once under the same event ID.
+*/
+
+const queued = core.queueBalanceEvent({
+id: transaction.id,
+dashboardDelta: amount,
+earningsDelta: amount
+});
+
+if (!queued) {
+console.warn("[MERRYTASK] Earnings event was not queued.");
+return false;
+}
+
+/* Save the local display state. */
+
+try {
+core.saveNumber(STORAGE.balance, newDashboardBalance);
+core.saveNumber(STORAGE.earnings, newEarningsBalance);
+
+if (!write(keys.transactions, updatedTransactions)) {
+throw new Error("Could not save earnings transaction history.");
+}
+} catch (error) {
+console.error("[MERRYTASK] Local earnings save failed:", error);
+return false;
+}
+
+/* Refresh both dashboard and earnings displays. */
+
+core.updateBalanceDisplay();
 updateBalanceDisplay();
 renderTransactions();
 
@@ -471,41 +550,29 @@ amount: amount,
 title: title,
 source: type,
 transaction: transaction,
-balance: newBalance
+balance: newEarningsBalance,
+dashboardBalance: newDashboardBalance
 };
 
-const dashboard = window.MerrytaskDashboardV1;
-
-if (
-dashboard &&
-typeof dashboard.addToBalance === "function"
-) {
-dashboard.addToBalance(amount, type);
-} else {
-window.dispatchEvent(new CustomEvent("merrytask:earnings-earned", {
-detail: detail
-}));
-}
-
-const core = window.MerrytaskDashboardCoreV1;
-
-if (
-core &&
-typeof core.queueBalanceEvent === "function"
-) {
-core.queueBalanceEvent({
-id: transaction.id + "_earnings",
-earningsDelta: amount
-});
-}
-
 window.dispatchEvent(new CustomEvent("merrytask:balance-updated", {
-detail: detail
+detail
+}));
+
+window.dispatchEvent(new CustomEvent("liora:balance-updated", {
+detail
+}));
+
+window.dispatchEvent(new CustomEvent("merrytask:earnings-earned", {
+detail
 }));
 
 window.dispatchEvent(new CustomEvent("merrytask:earnings-updated", {
-detail: detail
+detail
 }));
+
+/* Persist immediately. The same event ID is retained on retry. */
+
+core.syncBalances();
 
 syncIfDailyTasksComplete();
 
@@ -532,8 +599,7 @@ submitButton.disabled = remaining <= 0;
 }
 
 if (note) {
-note.textContent =
-remaining > 0
+note.textContent = remaining > 0
 ? remaining + " upload task" + (remaining === 1 ? "" : "s") + " remaining today"
 : "You have used all your upload tasks for today.";
 }
@@ -618,17 +684,14 @@ ${!completed && (exhausted || limits.recommend === 0) ? "disabled" : ""}
 }).join("");
 }
 
-/* SHARED THEME SYNC */
+/* THEME */
 
 function getTheme() {
 const html = document.documentElement;
 const body = document.body;
-
 const stored = localStorage.getItem(KEY.THEME);
 
-if (stored === "dark" || stored === "light") {
-return stored;
-}
+if (stored === "dark" || stored === "light") return stored;
 
 const attributes = [
 html.getAttribute("data-merrytask-theme"),
@@ -638,9 +701,7 @@ body.getAttribute("data-liora-theme")
 ];
 
 for (const value of attributes) {
-if (value === "dark" || value === "light") {
-return value;
-}
+if (value === "dark" || value === "light") return value;
 }
 
 const dashboardRoot = document.getElementById("merrytask-dashboard");
@@ -679,15 +740,8 @@ dashboard.applyTheme(selected);
 } else {
 localStorage.setItem(KEY.THEME, selected);
 
-document.documentElement.setAttribute(
-"data-merrytask-theme",
-selected
-);
-
-document.body.setAttribute(
-"data-merrytask-theme",
-selected
-);
+document.documentElement.setAttribute("data-merrytask-theme", selected);
+document.body.setAttribute("data-merrytask-theme", selected);
 
 window.dispatchEvent(new CustomEvent("merrytask:theme-changed", {
 detail: { theme: selected }
@@ -700,8 +754,6 @@ detail: { theme: selected }
 
 syncTheme();
 }
-
-/* THEME CHANGE LISTENERS */
 
 window.addEventListener("merrytask:theme-changed", syncTheme);
 window.addEventListener("liora:theme-changed", syncTheme);
@@ -747,16 +799,15 @@ element.textContent = message;
 element.classList.add("is-visible");
 
 clearTimeout(toast.timer);
+
 toast.timer = setTimeout(() => {
 element.classList.remove("is-visible");
 }, 2500);
 }
 
-/* INITIAL THEME */
+/* INITIALIZE */
 
 syncTheme();
-
-/* SHARED CORE FOR PART B */
 
 window.MerrytaskEarnCoreV1 = {
 root,
@@ -793,8 +844,6 @@ syncTheme,
 setTheme,
 toast
 };
-
-/* NOTIFY JS B THAT JS A IS READY */
 
 window.dispatchEvent(
 new CustomEvent("merrytask:earn-core-ready")
