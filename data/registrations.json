@@ -12,9 +12,12 @@
       "username": "Mia",
       "passwordHash": "scrypt$5fbbc296686e1d22d17a0e2fd78c67a7$e4dcea12204a6c80f5793bd7caf48654ffe3617d4b1d730360d7261550c42fd0c1025665b4572b62d4fc46bc50034f220fe83c516f466be2e2f0ad0d1841b939",
       "registrationTokenHash": "acb024185ef1729d05c5cd64c9b424ff3df04a21bf606381332f2a56234388b3",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-06T02:12:50.531Z",
-      "expiresAt": 1796609570531
+      "expiresAt": 1796609570531,
+      "selectedPackage": "creator",
+      "paymentId": "mt_1796523175380_f058d71875730143",
+      "updatedAt": "2026-12-06T02:12:56.302Z"
     }
   ]
 }
