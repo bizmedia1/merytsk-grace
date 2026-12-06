@@ -2,9 +2,6 @@
 "use strict";
 
 const crypto = require("crypto");
-const { promisify } = require("util");
-
-const scrypt = promisify(crypto.scrypt);
 
 const {
   readJSON,
@@ -13,6 +10,7 @@ const {
 
 const PAYMENTS_FILE = "data/payments.json";
 const USERS_FILE = "data/users.json";
+const REGISTRATIONS_FILE = "data/registrations.json";
 
 const MOVANTRA_SLUG = "954fa6d364";
 
@@ -40,9 +38,7 @@ function normalizePhone(value) {
 }
 
 function getBody(req) {
-  if (req.body && typeof req.body === "object") {
-    return req.body;
-  }
+  if (req.body && typeof req.body === "object") return req.body;
 
   if (typeof req.body === "string") {
     try {
@@ -64,17 +60,6 @@ function hashToken(token) {
   return crypto.createHash("sha256")
     .update(String(token))
     .digest("hex");
-}
-
-async function hashPassword(password) {
-  const salt = crypto.randomBytes(16);
-  const derivedKey = await scrypt(password, salt, 64);
-
-  return [
-    "scrypt",
-    salt.toString("hex"),
-    derivedKey.toString("hex")
-  ].join("$");
 }
 
 function safeArray(value) {
@@ -101,51 +86,18 @@ module.exports = async function handler(req, res) {
   try {
     const body = getBody(req);
 
-    const customerName = String(
-      body.customer_name || body.fullName || body.name || ""
-    ).trim();
-
-    const email = normalizeEmail(
-      body.customer_email || body.email
-    );
-
-    const phone = normalizePhone(
-      body.customer_phone || body.phone
-    );
-
-    const password = String(body.password || "");
+    const registrationId = String(body.registrationId || "").trim();
+    const registrationToken = String(body.registrationToken || "").trim();
     const packageId = String(
       body.packageId || body.package_id || ""
     ).trim().toLowerCase();
 
     const amount = PACKAGES[packageId];
-    const amountKobo = amount * 100;
 
-    if (!customerName || !email || !phone || !password || !packageId) {
+    if (!registrationId || !registrationToken || !packageId) {
       return send(res, 400, {
         success: false,
-        message: "Please provide all registration details."
-      });
-    }
-
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      return send(res, 400, {
-        success: false,
-        message: "Please provide a valid email address."
-      });
-    }
-
-    if (phone.length < 10 || phone.length > 15) {
-      return send(res, 400, {
-        success: false,
-        message: "Please provide a valid phone number."
-      });
-    }
-
-    if (password.length < 8) {
-      return send(res, 400, {
-        success: false,
-        message: "Password must be at least 8 characters."
+        message: "Registration details and activation package are required."
       });
     }
 
@@ -156,8 +108,50 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    const usersResult = await readJSON(USERS_FILE, []);
-    const users = safeArray(usersResult.data);
+    const [registrationsResult, usersResult, paymentsResult] =
+      await Promise.all([
+        readJSON(REGISTRATIONS_FILE, { registrations: [] }),
+        readJSON(USERS_FILE, { users: [] }),
+        readJSON(PAYMENTS_FILE, { payments: [] })
+      ]);
+
+    const registrations = safeArray(registrationsResult.data.registrations);
+    const users = safeArray(usersResult.data.users);
+    const payments = safeArray(paymentsResult.data.payments);
+
+    const registration = registrations.find(
+      item => item.id === registrationId
+    );
+
+    if (!registration) {
+      return send(res, 404, {
+        success: false,
+        message: "Registration not found. Please register again."
+      });
+    }
+
+    if (
+      !registration.registrationTokenHash ||
+      hashToken(registrationToken) !== registration.registrationTokenHash
+    ) {
+      return send(res, 403, {
+        success: false,
+        message: "Invalid registration session."
+      });
+    }
+
+    if (
+      registration.status !== "pending" ||
+      Number(registration.expiresAt || 0) < Date.now()
+    ) {
+      return send(res, 410, {
+        success: false,
+        message: "Registration session has expired. Please register again."
+      });
+    }
+
+    const email = normalizeEmail(registration.email);
+    const phone = normalizePhone(registration.phone);
 
     const existingUser = users.find(user =>
       normalizeEmail(user.email) === email ||
@@ -171,9 +165,25 @@ module.exports = async function handler(req, res) {
       });
     }
 
+    const existingPayment = payments.find(payment =>
+      payment.registrationId === registrationId &&
+      payment.status === "pending" &&
+      payment.activation === true &&
+      payment.activationExpiresAt &&
+      new Date(payment.activationExpiresAt).getTime() > Date.now()
+    );
+
+    if (existingPayment) {
+      return send(res, 409, {
+        success: false,
+        message: "A pending activation payment already exists.",
+        paymentId: existingPayment.id
+      });
+    }
+
     const paymentId = makeId();
     const statusToken = crypto.randomBytes(32).toString("hex");
-    const passwordHash = await hashPassword(password);
+    const amountKobo = amount * 100;
 
     const providerResponse = await fetch(CHECKOUT_URL, {
       method: "POST",
@@ -181,16 +191,14 @@ module.exports = async function handler(req, res) {
         "Content-Type": "application/json"
       },
       body: JSON.stringify({
-        customer_name: customerName,
+        customer_name: registration.fullName,
         customer_email: email,
-        customer_phone: phone,
+        customer_phone: registration.phone,
         amount_kobo: amountKobo
       })
     });
 
-    const providerResult = await providerResponse
-      .json()
-      .catch(() => ({}));
+    const providerResult = await providerResponse.json().catch(() => ({}));
 
     if (!providerResponse.ok || !providerResult.payment) {
       console.error("[MERRYTASK MOVANTRA ERROR]", providerResult);
@@ -236,9 +244,6 @@ module.exports = async function handler(req, res) {
         ? parsedExpiry.toISOString()
         : new Date(Date.now() + 30 * 60 * 1000).toISOString();
 
-    const paymentsResult = await readJSON(PAYMENTS_FILE, []);
-    const payments = safeArray(paymentsResult.data);
-
     const now = new Date().toISOString();
 
     for (const payment of payments) {
@@ -257,11 +262,17 @@ module.exports = async function handler(req, res) {
 
     payments.push({
       id: paymentId,
+      registrationId,
       reference,
-      customerName,
+      customerName: registration.fullName,
+      firstName: registration.firstName,
+      lastName: registration.lastName,
       email,
-      phone,
-      passwordHash,
+      phone: registration.phone,
+      username: registration.username,
+      country: registration.country,
+      countryCode: registration.countryCode,
+      passwordHash: registration.passwordHash,
       packageId,
       amount,
       amountKobo,
@@ -284,6 +295,17 @@ module.exports = async function handler(req, res) {
       paymentsResult.sha
     );
 
+    registration.status = "checkout_created";
+    registration.selectedPackage = packageId;
+    registration.paymentId = paymentId;
+    registration.updatedAt = now;
+
+    await writeJSON(
+      REGISTRATIONS_FILE,
+      { registrations },
+      registrationsResult.sha
+    );
+
     return send(res, 200, {
       success: true,
       paymentId,
@@ -304,7 +326,7 @@ module.exports = async function handler(req, res) {
 
     return send(res, 500, {
       success: false,
-      message: "Unable to create account. Please try again."
+      message: "Unable to create activation payment. Please try again."
     });
   }
 };
