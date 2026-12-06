@@ -155,7 +155,6 @@
       "username": "Oaiab",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$fb80c2aab6fe6652089a42a965b98bb8$b5c30e2b70aed18913ae21bedc9ce9c9c7f624eacc71099fe0c9bb2faa3ebe15e1e5fe42e8c4349c97080a8d21f328e28ec7f4cdfcffa692e281190b50c60632",
       "packageId": "creator",
       "amount": 20500,
       "amountKobo": 2050000,
@@ -164,11 +163,11 @@
       "accountNumber": "3393813796",
       "accountName": "VMEDIA",
       "bankName": "Paga",
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "4bd8d676397d029a7ed79cd5fa00ac3195577d89deae62a9fa491af3f2c623a4",
       "activation": true,
       "createdAt": "2026-12-06T05:00:33.787Z",
-      "processedAt": null,
+      "processedAt": "2026-12-06T05:01:04.720Z",
       "activationExpiresAt": "2026-12-06T05:30:33.000Z"
     }
   ]
