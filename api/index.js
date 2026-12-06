@@ -9,7 +9,8 @@ const handlers = {
   "admin-overview": require("../lib/api-handlers/admin-overview"),
   "admin-users": require("../lib/api-handlers/admin-users"),
   "admin-affiliates": require("../lib/api-handlers/admin-affiliates"),
-  "admin-settings": require("../lib/api-handlers/admin-settings")
+  "admin-settings": require("../lib/api-handlers/admin-settings"),
+  "my-referrals": require("../lib/api-handlers/my-referrals")
 };
 
 function send(res, status, data) {
