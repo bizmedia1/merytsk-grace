@@ -1,0 +1,32 @@
+{
+  "payments": [
+    {
+      "id": "mt_1796523175380_f058d71875730143",
+      "registrationId": "def795f5-5cb6-4238-a8bb-77cd7b741323",
+      "reference": "MVTPGC2026120603125577b7ca66",
+      "customerName": "Meiah Khalif",
+      "firstName": "Meiah",
+      "lastName": "Khalif",
+      "email": "miaa@gmail.com",
+      "phone": "+23408104545545",
+      "username": "Mia",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5fbbc296686e1d22d17a0e2fd78c67a7$e4dcea12204a6c80f5793bd7caf48654ffe3617d4b1d730360d7261550c42fd0c1025665b4572b62d4fc46bc50034f220fe83c516f466be2e2f0ad0d1841b939",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "2071795160",
+      "accountName": "VMEDIA",
+      "bankName": "Paga",
+      "status": "pending",
+      "statusTokenHash": "0f1814393e232d023ff1fd9e4697c0e44b5c933cff079bafea8e4d997d222de2",
+      "activation": true,
+      "createdAt": "2026-12-06T02:12:56.302Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-06T02:42:56.000Z"
+    }
+  ]
+}
