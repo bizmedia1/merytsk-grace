@@ -36,6 +36,7 @@
     {
       "source": "/admin",
       "destination": "/admin.html"
-    }
+    },
+    {"source":"/api/my-referrals","destination":"/api?route=my-referrals"}
   ]
 }
