@@ -11,8 +11,8 @@ const handlers = {
   "admin-affiliates": require("../lib/api-handlers/admin-affiliates"),
   "admin-settings": require("../lib/api-handlers/admin-settings"),
   "my-referrals": require("../lib/api-handlers/my-referrals"),
-  "recommendation-tasks": require("../lib/api-handlers/recommendation-tasks")
-"balances": require("../lib/api-handlers/balances")
+  "recommendation-tasks": require("../lib/api-handlers/recommendation-tasks"),
+  "balances": require("../lib/api-handlers/balances")
 };
 
 function send(res, status, data) {
