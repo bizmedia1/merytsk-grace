@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": "mt_user_1796533077394_4c25910c7c65",
+      "firstName": "Meiah",
+      "lastName": "Khalif",
+      "fullName": "Meiah Khalif",
+      "name": "Meiah Khalif",
+      "email": "miaa@gmail.com",
+      "phone": "+23408104545545",
+      "username": "Mia",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5fbbc296686e1d22d17a0e2fd78c67a7$e4dcea12204a6c80f5793bd7caf48654ffe3617d4b1d730360d7261550c42fd0c1025665b4572b62d4fc46bc50034f220fe83c516f466be2e2f0ad0d1841b939",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1796532094523_573eb5db17ae57dc",
+      "referredBy": "",
+      "createdAt": "2026-12-06T02:12:50.531Z",
+      "activatedAt": "2026-12-06T04:57:57.394Z"
+    }
+  ]
+}
