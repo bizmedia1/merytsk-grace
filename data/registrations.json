@@ -77,9 +77,9 @@
       "status": "checkout_created",
       "createdAt": "2026-12-06T13:53:14.806Z",
       "expiresAt": 1796651594806,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1796565199514_5faa1b08fcc48173",
-      "updatedAt": "2026-12-06T13:53:20.392Z"
+      "selectedPackage": "trial",
+      "paymentId": "mt_1796565209354_a5137530cfc3a04e",
+      "updatedAt": "2026-12-06T13:53:30.198Z"
     }
   ]
 }
