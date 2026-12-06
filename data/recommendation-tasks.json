@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T08:44:37.904Z",
+  "source": "dummyjson",
+  "tasks": [
+    {
+      "id": "2026-12-06-product-145-113",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Cricket Wicket",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Generic Motorcycle",
+        "image": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-06-product-105-129",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Apple MagSafe Battery Pack",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Realme X",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-06-product-182-87",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Green Crystal Earring",
+        "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Men Check Shirt",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-06-product-91-143",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Sports Sneakers Off White & Red",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Cricket Bat",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-06-product-81-103",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Lenovo Yoga 920",
+        "image": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Apple HomePod Mini Cosmic Grey",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-06-product-171-78",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Pacifica Touring",
+        "image": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Apple MacBook Pro 14 Inch Space Grey",
+        "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-06-product-116-192",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Scooter Motorcycle",
+        "image": "https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Rolex Datejust Women",
+        "image": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-06-product-128-141",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Realme C35",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Basketball Rim",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/thumbnail.webp",
+        "emoji": "📦"
+      }
+    }
+  ]
+}
