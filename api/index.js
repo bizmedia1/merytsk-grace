@@ -10,7 +10,8 @@ const handlers = {
   "admin-users": require("../lib/api-handlers/admin-users"),
   "admin-affiliates": require("../lib/api-handlers/admin-affiliates"),
   "admin-settings": require("../lib/api-handlers/admin-settings"),
-  "my-referrals": require("../lib/api-handlers/my-referrals")
+  "my-referrals": require("../lib/api-handlers/my-referrals"),
+  "recommendation-tasks": require("../lib/api-handlers/recommendation-tasks")
 };
 
 function send(res, status, data) {
@@ -29,10 +30,7 @@ function parseBody(raw) {
 
 module.exports = async function handler(req, res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
-  res.setHeader(
-    "Access-Control-Allow-Methods",
-    "GET, POST, OPTIONS"
-  );
+  res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
   res.setHeader(
     "Access-Control-Allow-Headers",
     "Content-Type, Authorization"
