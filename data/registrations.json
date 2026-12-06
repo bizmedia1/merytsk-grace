@@ -140,6 +140,23 @@
       "paymentId": "mt_1796580385636_5d3bb20e6a9e9a4e",
       "updatedAt": "2026-12-06T18:06:26.528Z",
       "activatedAt": "2026-12-06T18:07:06.335Z"
+    },
+    {
+      "id": "9f53cbe6-6ac4-4258-84c9-40df6720d677",
+      "firstName": "Kakajsjs",
+      "lastName": "Kakansn",
+      "fullName": "Kakajsjs Kakansn",
+      "email": "nananss@gmail.com",
+      "phone": "+23408151811916",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Laka",
+      "referredBy": "",
+      "passwordHash": "scrypt$d5b81e67f3b304a32fd475e28b4aa38c$db37063242a9d28ddb91b36f45030e1a5f6baa2871b99d06250f1ec260a55059d66e15a487a1ed296a275557da577c1cc883208dc7ca41d5ed58fbea5d2309e4",
+      "registrationTokenHash": "a425fc8d595838c6b401f053bbc9f2f594b85b91a806b023d23c7c3060e8d58f",
+      "status": "pending",
+      "createdAt": "2026-12-06T21:01:42.409Z",
+      "expiresAt": 1796677302409
     }
   ]
 }
