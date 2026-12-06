@@ -28,6 +28,10 @@
     {
       "source": "/api/admin-affiliates",
       "destination": "/api/index?route=admin-affiliates"
+    },
+    {
+      "source": "/api/admin-settings",
+      "destination": "/api/index?route=admin-settings"
     }
   ]
 }
