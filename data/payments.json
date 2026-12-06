@@ -355,7 +355,6 @@
       "username": "Manananssn",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$b4da3e46b9309dc3be3615cec4f43fa7$310bc3dfb6df835d5884c251484b0f9b6f8e7d84a0a180bb6406b1be3de443e820b638d6a38168e2638a2737fb53d9f3be4693c7ad98e6296a99f4761b04d8ac",
       "packageId": "creator",
       "amount": 20500,
       "amountKobo": 2050000,
@@ -364,11 +363,11 @@
       "accountNumber": "3100536974",
       "accountName": "VMEDIA",
       "bankName": "Paga",
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "ef0e2bb6b81499607c740db1dc5c8d24305a2c46d7263f8d250d922e680e0c58",
       "activation": true,
       "createdAt": "2026-12-06T16:01:13.391Z",
-      "processedAt": null,
+      "processedAt": "2026-12-06T16:03:16.122Z",
       "activationExpiresAt": "2026-12-06T16:31:13.000Z"
     }
   ]
