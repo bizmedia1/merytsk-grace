@@ -64,7 +64,7 @@ try {
 localStorage.setItem(key, JSON.stringify(value));
 return true;
 } catch (error) {
-console.error("Merrytask storage error:", error);
+console.error("[MERRYTASK STORAGE]", error);
 return false;
 }
 }
@@ -121,9 +121,9 @@ function getEarnStorageKeys() {
 const accountKey = getAccountKey();
 
 return {
-balance: "merrytask_earn_balance_v1_" + accountKey,
-transactions: "merrytask_earn_transactions_v1_" + accountKey,
-usage: "merrytask_earn_daily_usage_v1_" + accountKey
+balance: KEY.BALANCE + "_" + accountKey,
+transactions: KEY.TRANSACTIONS + "_" + accountKey,
+usage: KEY.USAGE + "_" + accountKey
 };
 }
 
@@ -199,9 +199,15 @@ const dashboardStorage = core && core.getStorage
 ? core.getStorage()
 : null;
 
-const value = dashboardStorage
-? Number(localStorage.getItem(dashboardStorage.earnings))
-: Number(localStorage.getItem(keys.balance));
+let value;
+
+if (dashboardStorage && dashboardStorage.earnings) {
+value = Number(localStorage.getItem(dashboardStorage.earnings));
+}
+
+if (!Number.isFinite(value) || value < 0) {
+value = Number(localStorage.getItem(keys.balance));
+}
 
 return Number.isFinite(value) && value >= 0 ? value : 0;
 }
@@ -474,6 +480,10 @@ if (
 typeof core.getStorage !== "function" ||
 typeof core.queueBalanceEvent !== "function" ||
 typeof core.syncBalances !== "function" ||
+typeof core.readNumber !== "function" ||
+typeof core.saveNumber !== "function" ||
+typeof core.createBalanceEventId !== "function" ||
+typeof dashboard.isActivated !== "function" ||
 !dashboard.isActivated()
 ) {
 console.warn("[MERRYTASK] Cannot award: account is not ready.");
@@ -481,7 +491,12 @@ return false;
 }
 
 const keys = getEarnStorageKeys();
-const STORAGE = core.getStorage();
+const storage = core.getStorage();
+
+if (!storage || !storage.balance || !storage.earnings) {
+console.warn("[MERRYTASK] Balance storage is unavailable.");
+return false;
+}
 
 const transactions = getTransactions();
 
@@ -492,27 +507,19 @@ transactions.some(item => item.reference === reference)
 return false;
 }
 
-const currentDashboardBalance = core.readNumber(STORAGE.balance);
-const currentEarningsBalance = getBalance();
+const oldDashboardBalance = core.readNumber(storage.balance);
+const oldEarningsBalance = getBalance();
 
 const transaction = {
 id: core.createBalanceEventId("earn_" + type),
 reference: reference || "",
-title: title,
-type: type,
+title: String(title || "Task completed"),
+type: String(type || "task"),
 amount: amount,
 timestamp: Date.now()
 };
 
-const newDashboardBalance = currentDashboardBalance + amount;
-const newEarningsBalance = currentEarningsBalance + amount;
-
 const updatedTransactions = [transaction, ...transactions];
-
-/*
-Queue one event carrying both deltas.
-The backend applies both fields once under the same event ID.
-*/
 
 const queued = core.queueBalanceEvent({
 id: transaction.id,
@@ -525,11 +532,11 @@ console.warn("[MERRYTASK] Earnings event was not queued.");
 return false;
 }
 
-/* Save the local display state. */
+/* SAVE LOCAL DISPLAY AND HISTORY */
 
 try {
-core.saveNumber(STORAGE.balance, newDashboardBalance);
-core.saveNumber(STORAGE.earnings, newEarningsBalance);
+core.saveNumber(storage.balance, oldDashboardBalance + amount);
+core.saveNumber(storage.earnings, oldEarningsBalance + amount);
 
 if (!write(keys.transactions, updatedTransactions)) {
 throw new Error("Could not save earnings transaction history.");
@@ -539,19 +546,22 @@ console.error("[MERRYTASK] Local earnings save failed:", error);
 return false;
 }
 
-/* Refresh both dashboard and earnings displays. */
+/* REFRESH DISPLAYS */
 
+if (typeof core.updateBalanceDisplay === "function") {
 core.updateBalanceDisplay();
+}
+
 updateBalanceDisplay();
 renderTransactions();
 
 const detail = {
 amount: amount,
-title: title,
-source: type,
+title: transaction.title,
+source: transaction.type,
 transaction: transaction,
-balance: newEarningsBalance,
-dashboardBalance: newDashboardBalance
+balance: oldEarningsBalance + amount,
+dashboardBalance: oldDashboardBalance + amount
 };
 
 window.dispatchEvent(new CustomEvent("merrytask:balance-updated", {
@@ -570,9 +580,19 @@ window.dispatchEvent(new CustomEvent("merrytask:earnings-updated", {
 detail
 }));
 
-/* Persist immediately. The same event ID is retained on retry. */
+/* SYNC QUEUED EVENT */
 
-core.syncBalances();
+try {
+const sync = core.syncBalances();
+
+if (sync && typeof sync.catch === "function") {
+sync.catch(error => {
+console.error("[MERRYTASK] Earnings sync failed:", error);
+});
+}
+} catch (error) {
+console.error("[MERRYTASK] Earnings sync failed:", error);
+}
 
 syncIfDailyTasksComplete();
 
