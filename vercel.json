@@ -3,35 +3,35 @@
   "rewrites": [
     {
       "source": "/api/register",
-      "destination": "/api/index?route=register"
+      "destination": "/api?route=register"
     },
     {
       "source": "/api/create-account",
-      "destination": "/api/index?route=create-account"
+      "destination": "/api?route=create-account"
     },
     {
       "source": "/api/payment-status",
-      "destination": "/api/index?route=payment-status"
+      "destination": "/api?route=payment-status"
     },
     {
       "source": "/api/login",
-      "destination": "/api/index?route=login"
+      "destination": "/api?route=login"
     },
     {
       "source": "/api/admin-overview",
-      "destination": "/api/index?route=admin-overview"
+      "destination": "/api?route=admin-overview"
     },
     {
       "source": "/api/admin-users",
-      "destination": "/api/index?route=admin-users"
+      "destination": "/api?route=admin-users"
     },
     {
       "source": "/api/admin-affiliates",
-      "destination": "/api/index?route=admin-affiliates"
+      "destination": "/api?route=admin-affiliates"
     },
     {
       "source": "/api/admin-settings",
-      "destination": "/api/index?route=admin-settings"
+      "destination": "/api?route=admin-settings"
     }
   ]
 }
