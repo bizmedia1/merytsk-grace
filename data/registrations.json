@@ -40,6 +40,23 @@
       "paymentId": "mt_1796533232890_7685dd326eec22ce",
       "updatedAt": "2026-12-06T05:00:33.787Z",
       "activatedAt": "2026-12-06T05:01:04.720Z"
+    },
+    {
+      "id": "b5ca469d-caf6-4b6a-ad2d-0cfe7553e76b",
+      "firstName": "Kwkwkwwj m",
+      "lastName": "Wjejwjjw",
+      "fullName": "Kwkwkwwj m Wjejwjjw",
+      "email": "owiwkwiw@gmail.com",
+      "phone": "+23409134645188",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Wkwkwjwjwn",
+      "referredBy": "",
+      "passwordHash": "scrypt$87e7437d54b35b9d275c92f17436bfb3$a5361d9918e509d6a854defa79309e2ec685a1a70b739b13fb4a89d784777a6e0b2f84166db7a2204ca9c6516ecec2ca566f5b57ad2011610ee7194e2ab914ce",
+      "registrationTokenHash": "c759fc3449b919193d5abc5fe42b6b3478da5a2921e61c7c72be18516cad54dc",
+      "status": "pending",
+      "createdAt": "2026-12-06T10:04:39.718Z",
+      "expiresAt": 1796637879718
     }
   ]
 }
