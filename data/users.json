@@ -19,6 +19,26 @@
       "referredBy": "",
       "createdAt": "2026-12-06T02:12:50.531Z",
       "activatedAt": "2026-12-06T04:57:57.394Z"
+    },
+    {
+      "id": "mt_user_1796533264720_ed4a670451b0",
+      "firstName": "Ozona",
+      "lastName": "Oryah",
+      "fullName": "Ozona Oryah",
+      "name": "Ozona Oryah",
+      "email": "oaua@gmail.com",
+      "phone": "+23408124818181",
+      "username": "Oaiab",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$fb80c2aab6fe6652089a42a965b98bb8$b5c30e2b70aed18913ae21bedc9ce9c9c7f624eacc71099fe0c9bb2faa3ebe15e1e5fe42e8c4349c97080a8d21f328e28ec7f4cdfcffa692e281190b50c60632",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1796533232890_7685dd326eec22ce",
+      "referredBy": "Mia",
+      "createdAt": "2026-12-06T04:59:40.909Z",
+      "activatedAt": "2026-12-06T05:01:04.720Z"
     }
   ]
 }
