@@ -81,6 +81,23 @@
       "paymentId": "mt_1796572872291_563b3c38d74957e9",
       "updatedAt": "2026-12-06T16:01:13.391Z",
       "activatedAt": "2026-12-06T16:03:16.122Z"
+    },
+    {
+      "id": "9c06f91e-3e1e-4e04-ab2e-39d817a68c98",
+      "firstName": "Biz",
+      "lastName": "Med",
+      "fullName": "Biz Med",
+      "email": "bizmedia@gmail.com",
+      "phone": "+23409015184484",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bizmedia",
+      "referredBy": "Manananssn",
+      "passwordHash": "scrypt$a762d078f02413a61efb5e69d5a6334a$7a89ff7d4d4feaaefae89dbbdec7380fd1dc03f08ebf73a73040f7677413bfccf4b61a8724d5efc9f1b17864c54a344b749f917e050b154e3bc5783c8ed64c51",
+      "registrationTokenHash": "fceffd4d44a46bc63e85df588c6c8b40fc07488669da8d6bf0a2ff4a0686bae0",
+      "status": "pending",
+      "createdAt": "2026-12-06T16:06:37.526Z",
+      "expiresAt": 1796659597526
     }
   ]
 }
