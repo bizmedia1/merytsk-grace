@@ -34,9 +34,22 @@
       "destination": "/api?route=admin-settings"
     },
     {
+      "source": "/api/my-referrals",
+      "destination": "/api?route=my-referrals"
+    },
+    {
+      "source": "/api/recommendation-tasks",
+      "destination": "/api?route=recommendation-tasks"
+    },
+    {
       "source": "/admin",
       "destination": "/admin.html"
-    },
-    {"source":"/api/my-referrals","destination":"/api?route=my-referrals"}
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/recommendation-tasks",
+      "schedule": "5 23 * * *"
+    }
   ]
 }
