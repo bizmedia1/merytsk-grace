@@ -62,8 +62,16 @@ function hashToken(token) {
     .digest("hex");
 }
 
-function safeArray(value) {
-  return Array.isArray(value) ? value : [];
+function safeArray(data, key) {
+  if (Array.isArray(data)) return data;
+  return Array.isArray(data && data[key]) ? data[key] : [];
+}
+
+function getExpiryTime(value) {
+  if (typeof value === "number") return value;
+
+  const parsed = new Date(value).getTime();
+  return Number.isFinite(parsed) ? parsed : 0;
 }
 
 module.exports = async function handler(req, res) {
@@ -108,16 +116,30 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    const [registrationsResult, usersResult, paymentsResult] =
-      await Promise.all([
-        readJSON(REGISTRATIONS_FILE, { registrations: [] }),
-        readJSON(USERS_FILE, { users: [] }),
-        readJSON(PAYMENTS_FILE, { payments: [] })
-      ]);
+    const [
+      registrationsResult,
+      usersResult,
+      paymentsResult
+    ] = await Promise.all([
+      readJSON(REGISTRATIONS_FILE, { registrations: [] }),
+      readJSON(USERS_FILE, { users: [] }),
+      readJSON(PAYMENTS_FILE, { payments: [] })
+    ]);
 
-    const registrations = safeArray(registrationsResult.data.registrations);
-    const users = safeArray(usersResult.data.users);
-    const payments = safeArray(paymentsResult.data.payments);
+    const registrations = safeArray(
+      registrationsResult.data,
+      "registrations"
+    );
+
+    const users = safeArray(
+      usersResult.data,
+      "users"
+    );
+
+    const payments = safeArray(
+      paymentsResult.data,
+      "payments"
+    );
 
     const registration = registrations.find(
       item => item.id === registrationId
@@ -141,8 +163,8 @@ module.exports = async function handler(req, res) {
     }
 
     if (
-      registration.status !== "pending" ||
-      Number(registration.expiresAt || 0) < Date.now()
+      !["pending", "checkout_created"].includes(registration.status) ||
+      getExpiryTime(registration.expiresAt) < Date.now()
     ) {
       return send(res, 410, {
         success: false,
@@ -169,8 +191,7 @@ module.exports = async function handler(req, res) {
       payment.registrationId === registrationId &&
       payment.status === "pending" &&
       payment.activation === true &&
-      payment.activationExpiresAt &&
-      new Date(payment.activationExpiresAt).getTime() > Date.now()
+      getExpiryTime(payment.activationExpiresAt) > Date.now()
     );
 
     if (existingPayment) {
@@ -291,7 +312,7 @@ module.exports = async function handler(req, res) {
 
     await writeJSON(
       PAYMENTS_FILE,
-      payments,
+      { payments },
       paymentsResult.sha
     );
 
