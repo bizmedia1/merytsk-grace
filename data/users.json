@@ -39,6 +39,26 @@
       "referredBy": "Mia",
       "createdAt": "2026-12-06T04:59:40.909Z",
       "activatedAt": "2026-12-06T05:01:04.720Z"
+    },
+    {
+      "id": "mt_user_1796572996122_f5e9e38cf9a4",
+      "firstName": "Kansb",
+      "lastName": "Jsjsjsb",
+      "fullName": "Kansb Jsjsjsb",
+      "name": "Kansb Jsjsjsb",
+      "email": "oaia@gmail.com",
+      "phone": "+23409012151848",
+      "username": "Manananssn",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b4da3e46b9309dc3be3615cec4f43fa7$310bc3dfb6df835d5884c251484b0f9b6f8e7d84a0a180bb6406b1be3de443e820b638d6a38168e2638a2737fb53d9f3be4693c7ad98e6296a99f4761b04d8ac",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1796572872291_563b3c38d74957e9",
+      "referredBy": "",
+      "createdAt": "2026-12-06T13:53:14.806Z",
+      "activatedAt": "2026-12-06T16:03:16.122Z"
     }
   ]
 }
