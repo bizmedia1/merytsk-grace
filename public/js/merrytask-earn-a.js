@@ -1,4 +1,3 @@
-
 (function () {
 "use strict";
 
@@ -6,7 +5,10 @@ const ROOT_ID = "merrytask-earn-page";
 if (window.MerrytaskEarnV1 || window.MerrytaskEarnCoreV1) return;
 
 const root = document.getElementById(ROOT_ID);
-if (!root) return;
+if (!root) {
+console.error("[MERRYTASK] Earn page root not found.");
+return;
+}
 
 const KEY = {
 PACKAGE: "merrytask_active_package_v1",
@@ -485,8 +487,6 @@ detail: detail
 }));
 }
 
-// Keep the earnings-page ledger synchronized separately.
-// Dashboard balance is queued by addToBalance above.
 const core = window.MerrytaskDashboardCoreV1;
 
 if (
@@ -507,7 +507,6 @@ window.dispatchEvent(new CustomEvent("merrytask:earnings-updated", {
 detail: detail
 }));
 
-// Sync only when every daily task in the selected package is complete.
 syncIfDailyTasksComplete();
 
 return true;
@@ -794,5 +793,11 @@ syncTheme,
 setTheme,
 toast
 };
+
+/* NOTIFY JS B THAT JS A IS READY */
+
+window.dispatchEvent(
+new CustomEvent("merrytask:earn-core-ready")
+);
 
 })();
