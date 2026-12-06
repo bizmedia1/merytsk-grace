@@ -6,56 +6,72 @@ const handlers = {
   "create-account": require("../lib/api-handlers/create-account"),
   "payment-status": require("../lib/api-handlers/payment-status"),
   "login": require("../lib/api-handlers/login"),
-
-  // Admin handlers
   "admin-overview": require("../lib/api-handlers/admin-overview"),
   "admin-users": require("../lib/api-handlers/admin-users"),
   "admin-affiliates": require("../lib/api-handlers/admin-affiliates"),
   "admin-settings": require("../lib/api-handlers/admin-settings")
 };
 
-async function readRawBody(req) {
-  const chunks = [];
-
-  for await (const chunk of req) {
-    chunks.push(
-      Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk)
-    );
-  }
-
-  return Buffer.concat(chunks);
+function send(res, status, data) {
+  return res.status(status).json(data);
 }
 
-async function handler(req, res) {
-  try {
-    const routeValue = req.query?.route;
+function parseBody(raw) {
+  if (!raw) return {};
 
-    const route = Array.isArray(routeValue)
-      ? routeValue.join("/")
-      : String(routeValue || "").replace(/^\/+|\/+$/g, "");
+  try {
+    return JSON.parse(raw);
+  } catch {
+    return {};
+  }
+}
+
+module.exports = async function handler(req, res) {
+  res.setHeader("Access-Control-Allow-Origin", "*");
+  res.setHeader(
+    "Access-Control-Allow-Methods",
+    "GET, POST, OPTIONS"
+  );
+  res.setHeader(
+    "Access-Control-Allow-Headers",
+    "Content-Type, Authorization"
+  );
+  res.setHeader("Cache-Control", "no-store");
+
+  if (req.method === "OPTIONS") {
+    return res.status(200).end();
+  }
+
+  try {
+    let route = req.query && req.query.route;
+
+    if (Array.isArray(route)) {
+      route = route[0];
+    }
+
+    route = String(route || "")
+      .trim()
+      .replace(/^\/+|\/+$/g, "");
 
     const selectedHandler = handlers[route];
 
     if (!selectedHandler) {
-      return res.status(404).json({
+      return send(res, 404, {
         success: false,
-        error: "API route not found"
+        message: "API endpoint not found."
       });
     }
 
-    req.rawBody = await readRawBody(req);
+    if (req.body === undefined || req.body === null) {
+      let rawBody = "";
 
-    if (req.rawBody.length) {
-      try {
-        req.body = JSON.parse(req.rawBody.toString("utf8"));
-      } catch {
-        return res.status(400).json({
-          success: false,
-          error: "Invalid JSON body"
-        });
+      for await (const chunk of req) {
+        rawBody += chunk;
       }
-    } else {
-      req.body = {};
+
+      req.body = parseBody(rawBody);
+    } else if (typeof req.body === "string") {
+      req.body = parseBody(req.body);
     }
 
     return await selectedHandler(req, res);
@@ -63,17 +79,15 @@ async function handler(req, res) {
   } catch (error) {
     console.error("[MERRYTASK API ROUTER ERROR]", error);
 
-    return res.status(500).json({
+    return send(res, 500, {
       success: false,
-      error: "Internal server error"
+      message: "An unexpected API error occurred."
     });
   }
-}
+};
 
-handler.config = {
+module.exports.config = {
   api: {
     bodyParser: false
   }
 };
-
-module.exports = handler;
