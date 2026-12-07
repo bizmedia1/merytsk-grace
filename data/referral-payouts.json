@@ -1,0 +1,17 @@
+{
+  "payouts": [
+    {
+      "id": "MTP_1796641511832_a24bfc69",
+      "email": "bizmedia539@gmail.com",
+      "username": "Bizmedia",
+      "fullName": "I am Oljay",
+      "profileImage": "",
+      "amount": 10000,
+      "bank": "Globus Bank",
+      "accountNumber": "9015454844",
+      "accountName": "Kaka. Sns",
+      "status": "Pending",
+      "createdAt": "2026-12-07T11:05:11.832Z"
+    }
+  ]
+}
