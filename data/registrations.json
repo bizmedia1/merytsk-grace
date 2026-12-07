@@ -370,6 +370,23 @@
       "selectedPackage": "creator",
       "paymentId": "mt_1796659865874_634849d8d624007a",
       "updatedAt": "2026-12-07T16:11:06.820Z"
+    },
+    {
+      "id": "2ad1da97-c66f-4b44-bbdf-51ca2407a971",
+      "firstName": "Oge",
+      "lastName": "Oge",
+      "fullName": "Oge Oge",
+      "email": "ogeada12@gmail.com",
+      "phone": "+23408012457845",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ogeada12",
+      "referredBy": "",
+      "passwordHash": "scrypt$6b30c02037620b8b44ac3685e9696d49$ece1725bfe81b47a206c8f59524770fce1be63044c977655d91da9542a690339255bb7cbf47986a349cb5d0efd896f85e6b23606b9da8cb782d8e5d3fea23bbd",
+      "registrationTokenHash": "02e2df392adad5186949b7d55f9c6f32a65cbce2b190e5b6948c2a5cbe496689",
+      "status": "pending",
+      "createdAt": "2026-12-07T18:31:22.271Z",
+      "expiresAt": 1796754682271
     }
   ]
 }
