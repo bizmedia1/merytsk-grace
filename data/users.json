@@ -179,6 +179,26 @@
       "referredBy": "Bizmedia",
       "createdAt": "2026-12-07T08:05:19.229Z",
       "activatedAt": "2026-12-07T08:06:04.137Z"
+    },
+    {
+      "id": "mt_user_1796633674616_ea6e66d17755",
+      "firstName": "Kaksnsns",
+      "lastName": "Jejewn",
+      "fullName": "Kaksnsns Jejewn",
+      "name": "Kaksnsns Jejewn",
+      "email": "jsjsjs@gmail.com",
+      "phone": "+23409151848484",
+      "username": "Pih",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$77a3b82dc3b475ddf6d3df65569aed44$d0ef7d084b62691a76f47ccd3c9e0ddc70c8780563cdfcc6db5e02550d4136ab72632006a4502791bd192ba6af0024b470ee322206b61756904d59588c461822",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1796633639008_b7fab7db8b99c855",
+      "referredBy": "",
+      "createdAt": "2026-12-07T08:15:05.311Z",
+      "activatedAt": "2026-12-07T08:54:34.616Z"
     }
   ]
 }
