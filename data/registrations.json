@@ -287,6 +287,23 @@
       "paymentId": "mt_1796641625430_2547fdd9e8eb2c17",
       "updatedAt": "2026-12-07T11:07:06.368Z",
       "activatedAt": "2026-12-07T11:08:33.702Z"
+    },
+    {
+      "id": "f0dcbbab-232e-49c3-bb30-08ef31e76468",
+      "firstName": "Look",
+      "lastName": "You",
+      "fullName": "Look You",
+      "email": "lookatyou@gmail.com",
+      "phone": "+23408121548181",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Lookatyou",
+      "referredBy": "",
+      "passwordHash": "scrypt$d0ea7ac7f8739c1209758417900525d4$46aa0365cbddb0e51c8e60a652c7f3e2270b76e6306c3c3329707c51a154f041d2b9320ef644373e46ce767883a32ec53113c4a58c8371dad361b290bc64ac40",
+      "registrationTokenHash": "47e7f47561bc6297b8c4e68ec95147398f0b03a6de806cb2bb7322eaa9038d76",
+      "status": "pending",
+      "createdAt": "2026-12-07T13:29:42.727Z",
+      "expiresAt": 1796736582727
     }
   ]
 }
