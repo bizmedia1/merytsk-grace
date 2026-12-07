@@ -322,12 +322,13 @@
       "referredBy": "Lookatyou",
       "passwordHash": "scrypt$ca59cb0a99ff29814bc6b62ff1cb8f82$6a6c1012ee1e534ee17426b3ebe017cad5ea2c258b429b3870f1365dde5aa3e692b882e432656a542b52312a1ecc2142d0e4e9bd22b4f492fae8337e1f820977",
       "registrationTokenHash": "355e604b140614ae01585b92856c72fd6ce17cdeaa8416e14279d7db37613f7d",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-07T13:44:14.300Z",
       "expiresAt": 1796737454300,
       "selectedPackage": "creator",
       "paymentId": "mt_1796651057270_6aa7525978888ed0",
-      "updatedAt": "2026-12-07T13:44:18.118Z"
+      "updatedAt": "2026-12-07T13:44:18.118Z",
+      "activatedAt": "2026-12-07T13:44:50.030Z"
     }
   ]
 }
