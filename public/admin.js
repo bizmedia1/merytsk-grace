@@ -560,59 +560,68 @@ const processed=normalizedStatus!=="pending";
 
 const avatar=payout.profileImage
 ? `<img class="ma-payout-avatar" src="${escapeHTML(payout.profileImage)}" alt="">`
-: `<div class="ma-payout-avatar ma-payout-avatar-fallback">${escapeHTML(String(payout.username||"U").charAt(0).toUpperCase())}</div>`;
+: `<div class="ma-payout-avatar ma-payout-avatar-placeholder">${escapeHTML(String(payout.username||"U").charAt(0).toUpperCase())}</div>`;
+
+const statusColor=
+normalizedStatus==="approved"?"#16A36A":
+normalizedStatus==="rejected"?"#D34B55":
+"var(--ma-muted)";
 
 return `
 <article class="ma-request-card">
 
-<div class="ma-payout-user">
-${avatar}
-<div class="ma-payout-user-info">
-<strong>${escapeHTML(payout.username||"User")}</strong>
-<p>${escapeHTML(payout.email||"")}</p>
-<p>${escapeHTML(formatPayoutDate(payout.createdAt))}</p>
-<p class="ma-payout-amount">${escapeHTML(money(payout.amount))}</p>
-</div>
-</div>
+  <div class="ma-payout-profile">
+    ${avatar}
 
-<div class="ma-payout-bank">
-<strong>${escapeHTML(payout.accountNumber||"")}</strong>
-<span>${escapeHTML(payout.bank||"")}</span>
-<span>${escapeHTML(payout.accountName||"")}</span>
-<button
-type="button"
-class="ma-btn ma-btn-secondary"
-data-copy-account="${escapeHTML(payout.accountNumber||"")}"
->
-COPY ACCOUNT
-</button>
-</div>
+    <div class="ma-payout-user-info">
+      <strong>${escapeHTML(payout.username||"User")}</strong>
+      <p>${escapeHTML(payout.email||"")}</p>
+      <p class="ma-payout-date">${escapeHTML(formatPayoutDate(payout.createdAt))}</p>
+      <strong class="ma-payout-amount">${escapeHTML(money(payout.amount))}</strong>
+    </div>
+  </div>
 
-<div class="ma-payout-actions">
-<span class="ma-payout-status" data-status="${escapeHTML(normalizedStatus)}">
-${escapeHTML(status)}
-</span>
+  <div class="ma-payout-bank">
+    <strong>${escapeHTML(payout.accountNumber||"Account number unavailable")}</strong>
+    <span>${escapeHTML(payout.bank||"Bank unavailable")}</span>
+    <span>${escapeHTML(payout.accountName||"Account name unavailable")}</span>
 
-${processed?"":`
-<button
-type="button"
-class="ma-btn ma-btn-primary"
-data-payout-action="approve"
-data-payout-id="${escapeHTML(payout.id)}"
->
-APPROVE
-</button>
+    <button
+      type="button"
+      class="ma-payout-copy"
+      data-copy-account="${escapeHTML(payout.accountNumber||"")}"
+      aria-label="Copy account number"
+      title="Copy account number">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+        <rect x="8" y="8" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
 
-<button
-type="button"
-class="ma-btn ma-btn-secondary"
-data-payout-action="reject"
-data-payout-id="${escapeHTML(payout.id)}"
->
-REJECT
-</button>
-`}
-</div>
+  <div class="ma-payout-actions">
+    <span class="ma-payout-status" style="color:${statusColor};">
+      ${escapeHTML(status)}
+    </span>
+
+    ${processed?"":`
+      <button
+        type="button"
+        class="ma-payout-approve"
+        data-payout-action="approve"
+        data-payout-id="${escapeHTML(payout.id)}">
+        APPROVE
+      </button>
+
+      <button
+        type="button"
+        class="ma-payout-reject"
+        data-payout-action="reject"
+        data-payout-id="${escapeHTML(payout.id)}">
+        REJECT
+      </button>
+    `}
+  </div>
 
 </article>
 `;
