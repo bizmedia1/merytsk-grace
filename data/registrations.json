@@ -329,6 +329,23 @@
       "paymentId": "mt_1796651057270_6aa7525978888ed0",
       "updatedAt": "2026-12-07T13:44:18.118Z",
       "activatedAt": "2026-12-07T13:44:50.030Z"
+    },
+    {
+      "id": "6a1bc985-1682-478d-b256-1e3e8ed4e493",
+      "firstName": "Prosperity",
+      "lastName": "Digital",
+      "fullName": "Prosperity Digital",
+      "email": "prosperity12@gmail.com",
+      "phone": "+23408123232323",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "prosperity",
+      "referredBy": "",
+      "passwordHash": "scrypt$e20dcfe984422d09a2cd95e98e2af718$64085368ba67aa030a2a295f9a8085e31da869e1d6f5736641ad76cbde8f7412b883d3c8b09ac92ba31d0fa2c89b2f9305935fca915f054ceffa063b785462a2",
+      "registrationTokenHash": "628be567c8edba32ad32e2062454c580b5068e6b240a508ce12f9fe5f44dc2ca",
+      "status": "pending",
+      "createdAt": "2026-12-07T14:17:08.600Z",
+      "expiresAt": 1796739428600
     }
   ]
 }
