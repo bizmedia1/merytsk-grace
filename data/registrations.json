@@ -364,9 +364,12 @@
       "referredBy": "",
       "passwordHash": "scrypt$18a8a0c8590a8a3b7cc421912467a634$6a4ede75c0d09d67cd5f2b14ad4d57ecaf4a1bf24fdd15d323ae778c0291b14742bd127d159f8e04390e1509bd64a696b9f3eb01b394faaa1ff9520575509395",
       "registrationTokenHash": "27f0a338229129e27c62fa22a5382f46b9f2de9387e27a84ee0e54b6c25a31f5",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-07T16:11:01.344Z",
-      "expiresAt": 1796746261344
+      "expiresAt": 1796746261344,
+      "selectedPackage": "creator",
+      "paymentId": "mt_1796659865874_634849d8d624007a",
+      "updatedAt": "2026-12-07T16:11:06.820Z"
     }
   ]
 }
