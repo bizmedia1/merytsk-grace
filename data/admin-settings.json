@@ -17,8 +17,9 @@
   "raffle": {
     "min": 800,
     "max": 4800,
-    "winningAmount": 1500
+    "winningAmount": 2700
   },
   "referralPayouts": {},
-  "loanSettings": {}
+  "loanSettings": {},
+  "withdrawalEnabled": true
 }
