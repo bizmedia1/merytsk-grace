@@ -555,38 +555,65 @@ return;
 
 container.innerHTML=list.map(payout=>{
 const status=String(payout.status||"Pending");
-const processed=status.toLowerCase()!=="pending";
+const normalizedStatus=status.toLowerCase();
+const processed=normalizedStatus!=="pending";
 
 const avatar=payout.profileImage
-? `<img src="${escapeHTML(payout.profileImage)}" alt="" style="width:42px;height:42px;border-radius:50%;object-fit:cover;flex-shrink:0;">`
-: `<div style="width:42px;height:42px;border-radius:50%;background:var(--ma-purple-card);display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0;">${escapeHTML(String(payout.username||"U").charAt(0).toUpperCase())}</div>`;
+? `<img class="ma-payout-avatar" src="${escapeHTML(payout.profileImage)}" alt="">`
+: `<div class="ma-payout-avatar ma-payout-avatar-fallback">${escapeHTML(String(payout.username||"U").charAt(0).toUpperCase())}</div>`;
 
 return `
-<article class="ma-request-card" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(145px,1fr) auto;gap:16px;align-items:center;">
-<div style="display:flex;align-items:center;gap:10px;min-width:0;">
+<article class="ma-request-card">
+
+<div class="ma-payout-user">
 ${avatar}
-<div style="min-width:0;">
-<strong style="display:block;overflow-wrap:anywhere;">${escapeHTML(payout.username||"User")}</strong>
-<p style="margin:4px 0;font-size:12px;color:var(--ma-muted);overflow-wrap:anywhere;">${escapeHTML(payout.email||"")}</p>
-<p style="margin:0;font-size:11px;color:var(--ma-muted);">${escapeHTML(formatPayoutDate(payout.createdAt))}</p>
-<p style="margin:5px 0 0;font-weight:700;">${escapeHTML(money(payout.amount))}</p>
+<div class="ma-payout-user-info">
+<strong>${escapeHTML(payout.username||"User")}</strong>
+<p>${escapeHTML(payout.email||"")}</p>
+<p>${escapeHTML(formatPayoutDate(payout.createdAt))}</p>
+<p class="ma-payout-amount">${escapeHTML(money(payout.amount))}</p>
 </div>
 </div>
 
-<div style="min-width:0;font-size:12px;display:flex;flex-direction:column;gap:6px;">
-<strong style="overflow-wrap:anywhere;">${escapeHTML(payout.accountNumber||"")}</strong>
-<span style="color:var(--ma-muted);">${escapeHTML(payout.bank||"")}</span>
-<span style="color:var(--ma-muted);overflow-wrap:anywhere;">${escapeHTML(payout.accountName||"")}</span>
-<button type="button" class="ma-btn ma-btn-secondary" data-copy-account="${escapeHTML(payout.accountNumber||"")}" style="width:max-content;padding:5px 10px;font-size:11px;">COPY ACCOUNT</button>
+<div class="ma-payout-bank">
+<strong>${escapeHTML(payout.accountNumber||"")}</strong>
+<span>${escapeHTML(payout.bank||"")}</span>
+<span>${escapeHTML(payout.accountName||"")}</span>
+<button
+type="button"
+class="ma-btn ma-btn-secondary"
+data-copy-account="${escapeHTML(payout.accountNumber||"")}"
+>
+COPY ACCOUNT
+</button>
 </div>
 
-<div style="display:flex;flex-direction:column;align-items:stretch;gap:7px;min-width:85px;">
-<span style="font-size:11px;font-weight:700;text-align:center;color:${status.toLowerCase()==="approved"?"#16A36A":status.toLowerCase()==="rejected"?"#D34B55":"var(--ma-muted)"};">${escapeHTML(status)}</span>
-${processed?"":
-`<button type="button" class="ma-btn ma-btn-primary" data-payout-action="approve" data-payout-id="${escapeHTML(payout.id)}" style="padding:8px 10px;font-size:11px;">APPROVE</button>
-<button type="button" class="ma-btn ma-btn-secondary" data-payout-action="reject" data-payout-id="${escapeHTML(payout.id)}" style="padding:8px 10px;font-size:11px;">REJECT</button>`
-}
+<div class="ma-payout-actions">
+<span class="ma-payout-status" data-status="${escapeHTML(normalizedStatus)}">
+${escapeHTML(status)}
+</span>
+
+${processed?"":`
+<button
+type="button"
+class="ma-btn ma-btn-primary"
+data-payout-action="approve"
+data-payout-id="${escapeHTML(payout.id)}"
+>
+APPROVE
+</button>
+
+<button
+type="button"
+class="ma-btn ma-btn-secondary"
+data-payout-action="reject"
+data-payout-id="${escapeHTML(payout.id)}"
+>
+REJECT
+</button>
+`}
 </div>
+
 </article>
 `;
 }).join("");
