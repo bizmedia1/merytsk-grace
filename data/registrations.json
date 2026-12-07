@@ -203,6 +203,23 @@
       "paymentId": "mt_1796621622007_041a0db8e657f59f",
       "updatedAt": "2026-12-07T05:33:42.899Z",
       "activatedAt": "2026-12-07T05:34:45.277Z"
+    },
+    {
+      "id": "e6bb34e3-9b09-416f-afcd-f5a61c4c2ec6",
+      "firstName": "Ayomide",
+      "lastName": "Khaleed",
+      "fullName": "Ayomide Khaleed",
+      "email": "khalid@gmail.com",
+      "phone": "+23409068996368",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kha",
+      "referredBy": "Bizmedia",
+      "passwordHash": "scrypt$7fb825d521eaef2ba53361f04c18952c$919e39cebdf84861b29a84664542d3af39cf0a1e97565d4911296a146671f4a62ef6791f576bd29dbb5a351693c3caf9c33c3d1c5a2be82e9ec9c0f6bfdb8355",
+      "registrationTokenHash": "d890968001300da87b541bab100e2d03d36f9cfc029ff7ae44e68fc860628a7a",
+      "status": "pending",
+      "createdAt": "2026-12-07T08:05:19.229Z",
+      "expiresAt": 1796717119229
     }
   ]
 }
