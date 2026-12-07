@@ -40,6 +40,19 @@
       "accountName": "Kaka. Sns",
       "status": "Pending",
       "createdAt": "2026-12-07T12:29:09.824Z"
+    },
+    {
+      "id": "MTP_1796651144346_566a3827",
+      "email": "lookatyou@gmail.com",
+      "username": "Lookatyou",
+      "fullName": "Look You",
+      "profileImage": "",
+      "amount": 5100,
+      "bank": "Globus Bank",
+      "accountNumber": "8541818101",
+      "accountName": "Ananasnsnwnen",
+      "status": "Pending",
+      "createdAt": "2026-12-07T13:45:44.346Z"
     }
   ]
 }
