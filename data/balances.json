@@ -1,0 +1,15 @@
+{
+  "users": {
+    "mt_user_1796580426335_0c37b50374e7": {
+      "dashboardBalance": 800,
+      "earningsBalance": 0,
+      "raffleBalance": 0,
+      "referralEarnings": 0,
+      "updatedAt": "2026-12-07T04:01:49.398Z"
+    }
+  },
+  "processedEvents": [
+    "mt_user_1796580426335_0c37b50374e7:daily-checkin_bizmedia539_gmail_com_2026-12-06"
+  ],
+  "processedClaims": []
+}
