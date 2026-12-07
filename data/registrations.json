@@ -245,6 +245,23 @@
       "paymentId": "mt_1796633639008_b7fab7db8b99c855",
       "updatedAt": "2026-12-07T08:53:59.963Z",
       "activatedAt": "2026-12-07T08:54:34.616Z"
+    },
+    {
+      "id": "cc4f6f2d-a844-45d3-8941-077565fd11a3",
+      "firstName": "Lainy",
+      "lastName": "Wilson",
+      "fullName": "Lainy Wilson",
+      "email": "katesharon317@gmail.com",
+      "phone": "+23408187878404",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "khjh",
+      "referredBy": "Pih",
+      "passwordHash": "scrypt$be2f9bc9f45c8238777dee302ebcf6bc$fe0a8cfbd03f0a1902c4271ff8686d3e160e2ade939e4bb870ac10172099a29935fd832af4380111994ae0e05b3ece6cf9561fc6ad1d911564a79a36dbee2f22",
+      "registrationTokenHash": "40cd2be5cf7f256c992599b55d96ae8d68e9b6d03f0e349ec16655595171a08d",
+      "status": "pending",
+      "createdAt": "2026-12-07T08:56:59.006Z",
+      "expiresAt": 1796720219006
     }
   ]
 }
