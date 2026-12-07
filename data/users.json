@@ -139,6 +139,26 @@
       "referredBy": "",
       "createdAt": "2026-12-07T04:21:13.565Z",
       "activatedAt": "2026-12-07T04:22:11.437Z"
+    },
+    {
+      "id": "mt_user_1796621685277_f83bc4c0fbea",
+      "firstName": "Amama",
+      "lastName": "Chu",
+      "fullName": "Amama Chu",
+      "name": "Amama Chu",
+      "email": "chu@gmail.com",
+      "phone": "+23408124644804",
+      "username": "Chu",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$25b570f7ce735797dda3b34bccc150c4$41e17b24fac8f0095677fe82096467891cfc2a19f81470629e46b0af4135931da34cd87ef27de8728f53a9d56fce0ac94cb66be92b4a83329edd4b756cf02a27",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796621622007_041a0db8e657f59f",
+      "referredBy": "Bizmedia",
+      "createdAt": "2026-12-07T05:32:55.540Z",
+      "activatedAt": "2026-12-07T05:34:45.277Z"
     }
   ]
 }
