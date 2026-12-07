@@ -1,3 +1,4 @@
+
 {
   "rewrites": [
     {
@@ -43,6 +44,10 @@
     {
       "source": "/api/balances",
       "destination": "/api?route=balances"
+    },
+    {
+      "source": "/api/referral-payouts",
+      "destination": "/api?route=referral-payouts"
     },
     {
       "source": "/admin",
