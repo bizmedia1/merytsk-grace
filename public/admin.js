@@ -35,7 +35,7 @@ creator:20500
 },
 telegramUrl:"",
 raffle:{min:800,max:4800,winningAmount:800},
-referralPayouts:{},
+referralPayouts:{enabled:true},
 loanSettings:{}
 };
 
@@ -257,6 +257,8 @@ renderPaymentMethods(
 settings.paymentMethods||DEFAULT_SETTINGS.paymentMethods
 );
 
+renderReferralPayoutToggle();
+
 const fees=settings.activationFees||{};
 
 ["trial","novice","director","master","creator"].forEach(key=>{
@@ -277,6 +279,47 @@ slider.value=raffle.winningAmount??800;
 updateRaffleDisplay();
 }
 }
+
+/* REFERRAL PAYOUT TOGGLE */
+
+function renderReferralPayoutToggle(){
+const toggle=$("ma-referral-payout-toggle");
+if(!toggle)return;
+
+const enabled=settings.referralPayouts?.enabled!==false;
+
+toggle.checked=enabled;
+toggle.setAttribute("aria-checked",String(enabled));
+}
+
+$("ma-referral-payout-toggle")?.addEventListener("change",async event=>{
+const toggle=event.currentTarget;
+const previous=settings.referralPayouts?.enabled!==false;
+const enabled=toggle.checked;
+
+toggle.disabled=true;
+
+const saved=await saveSettings({
+referralPayouts:{
+...(settings.referralPayouts||{}),
+enabled
+}
+},null,"");
+
+toggle.disabled=false;
+
+if(!saved){
+toggle.checked=previous;
+toggle.setAttribute("aria-checked",String(previous));
+return;
+}
+
+notify(
+enabled
+?"Referral withdrawals enabled."
+:"Referral withdrawals locked."
+);
+});
 
 async function saveSettings(updates,button,label){
 setButtonLoading(button,true,label);
