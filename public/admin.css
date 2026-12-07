@@ -106,86 +106,181 @@
 @media(min-width:601px){#merrytask-admin .ma-header{min-height:72px;padding:13px 24px}#merrytask-admin .ma-header h1{font-size:19px}#merrytask-admin .ma-main{padding:25px 24px 40px}#merrytask-admin .ma-stats-grid{gap:14px}#merrytask-admin .ma-stat-card{min-height:135px;padding:19px}#merrytask-admin .ma-payment-card{min-height:83px;padding:14px}#merrytask-admin .ma-form-card{padding:22px}#merrytask-admin .ma-footer{max-width:900px;left:50%;right:auto;transform:translateX(-50%);border-left:1px solid var(--ma-border);border-right:1px solid var(--ma-border)}}
 @media(max-width:360px){#merrytask-admin .ma-header{padding-left:12px;padding-right:12px}#merrytask-admin .ma-main{padding-left:13px;padding-right:13px}#merrytask-admin .ma-stat-card{padding:12px 10px}#merrytask-admin .ma-stat-card>strong{font-size:25px}#merrytask-admin .ma-payment-card{gap:7px;padding:9px}#merrytask-admin .ma-payment-icon{width:36px;height:36px;flex-basis:36px}}
 
-/* MERRYTASK — REFERRAL PAYOUT CARD FIX */
+/* MERRYTASK — REFERRAL PAYOUTS */
 
-#merrytask-admin .ma-request-card {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(145px, 1fr) auto;
-  align-items: center;
-  gap: 14px;
-  width: 100%;
-  min-width: 0;
-  box-sizing: border-box;
+#merrytask-admin .ma-request-card{
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(145px,1fr) 105px;
+  align-items:center;
+  gap:16px;
+  width:100%;
+  min-width:0;
+  padding:16px;
+  border:1px solid var(--ma-border);
+  border-radius:15px;
+  background:var(--ma-bg);
 }
 
-#merrytask-admin .ma-request-card > * {
-  min-width: 0;
+#merrytask-admin .ma-payout-profile{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  min-width:0;
 }
 
-#merrytask-admin .ma-request-card > :first-child {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-width: 0;
+#merrytask-admin .ma-payout-avatar{
+  width:46px;
+  height:46px;
+  flex:0 0 46px;
+  border-radius:50%;
+  object-fit:cover;
 }
 
-#merrytask-admin .ma-request-card > :first-child > * {
-  min-width: 0;
+#merrytask-admin .ma-payout-avatar-placeholder{
+  display:grid;
+  place-items:center;
+  background:var(--ma-purple-card);
+  color:var(--ma-purple);
+  font-size:17px;
+  font-weight:850;
 }
 
-#merrytask-admin .ma-request-card > :nth-child(2) {
-  min-width: 0;
-  text-align: center;
-  overflow-wrap: anywhere;
+#merrytask-admin .ma-payout-user-info{
+  flex:1 1 0;
+  min-width:0;
 }
 
-#merrytask-admin .ma-request-card > :last-child {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  justify-content: center;
-  gap: 10px;
-  min-width: 105px;
+#merrytask-admin .ma-payout-user-info>strong:first-child{
+  display:block;
+  color:var(--ma-heading);
+  font-size:13px;
+  font-weight:850;
+  overflow-wrap:anywhere;
 }
 
-#merrytask-admin .ma-request-card button {
-  max-width: 100%;
-  white-space: nowrap;
+#merrytask-admin .ma-payout-user-info p{
+  margin:4px 0 0;
+  color:var(--ma-muted);
+  font-size:11px;
+  line-height:1.45;
+  overflow-wrap:anywhere;
+}
+
+#merrytask-admin .ma-payout-user-info .ma-payout-date{
+  margin-top:6px;
+  font-size:10px;
+}
+
+#merrytask-admin .ma-payout-user-info .ma-payout-amount{
+  display:block;
+  margin-top:8px;
+  color:var(--ma-heading);
+  font-size:15px;
+  font-weight:900;
+}
+
+#merrytask-admin .ma-payout-bank{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:7px;
+  min-width:0;
+}
+
+#merrytask-admin .ma-payout-bank>strong{
+  color:var(--ma-heading);
+  font-size:13px;
+  font-weight:850;
+  overflow-wrap:anywhere;
+}
+
+#merrytask-admin .ma-payout-bank>span{
+  color:var(--ma-muted);
+  font-size:12px;
+  overflow-wrap:anywhere;
+}
+
+#merrytask-admin .ma-payout-copy{
+  max-width:100%;
+  padding:8px 11px;
+  border:0;
+  border-radius:20px;
+  background:var(--ma-purple-card);
+  color:var(--ma-purple);
+  font-size:10px;
+  font-weight:850;
+  white-space:nowrap;
+}
+
+#merrytask-admin .ma-payout-actions{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  gap:9px;
+  min-width:0;
+}
+
+#merrytask-admin .ma-payout-status{
+  margin-bottom:2px;
+  font-size:12px;
+  font-weight:850;
+  text-align:center;
+}
+
+#merrytask-admin .ma-payout-actions button{
+  width:100%;
+  min-height:39px;
+  padding:8px 5px;
+  border:0;
+  border-radius:22px;
+  font-size:10px;
+  font-weight:850;
+  white-space:nowrap;
+}
+
+#merrytask-admin .ma-payout-actions button:disabled{
+  opacity:.55;
+  cursor:not-allowed;
 }
 
 /* MOBILE */
-@media (max-width: 640px) {
-  #merrytask-admin .ma-request-card {
-    grid-template-columns: minmax(0, 1fr) 100px;
-    gap: 14px 10px;
-    padding: 14px;
+
+@media(max-width:640px){
+
+  #merrytask-admin .ma-request-card{
+    grid-template-columns:minmax(0,1fr) 100px;
+    gap:15px 12px;
+    padding:15px;
   }
 
-  #merrytask-admin .ma-request-card > :first-child {
-    grid-column: 1 / -1;
-    width: 100%;
+  #merrytask-admin .ma-payout-profile{
+    grid-column:1/-1;
+    width:100%;
   }
 
-  #merrytask-admin .ma-request-card > :first-child > * {
-    overflow-wrap: anywhere;
-    word-break: normal;
+  #merrytask-admin .ma-payout-user-info{
+    flex:1 1 0;
   }
 
-  #merrytask-admin .ma-request-card > :nth-child(2) {
-    grid-column: 1;
-    text-align: left;
-    align-self: center;
+  #merrytask-admin .ma-payout-bank{
+    grid-column:1;
+    align-self:center;
   }
 
-  #merrytask-admin .ma-request-card > :last-child {
-    grid-column: 2;
-    min-width: 0;
-    width: 100%;
+  #merrytask-admin .ma-payout-actions{
+    grid-column:2;
+    align-self:center;
+    width:100%;
   }
 
-  #merrytask-admin .ma-request-card button {
-    width: 100%;
-    padding: 10px 5px;
-    font-size: 12px;
+  #merrytask-admin .ma-payout-actions button{
+    min-height:39px;
+    padding:8px 3px;
+    font-size:10px;
+  }
+
+  #merrytask-admin .ma-payout-copy{
+    white-space:normal;
+    text-align:center;
   }
 }
