@@ -238,12 +238,13 @@
       "referredBy": "",
       "passwordHash": "scrypt$77a3b82dc3b475ddf6d3df65569aed44$d0ef7d084b62691a76f47ccd3c9e0ddc70c8780563cdfcc6db5e02550d4136ab72632006a4502791bd192ba6af0024b470ee322206b61756904d59588c461822",
       "registrationTokenHash": "436006a3e9b40a8e89f5a8dbf049c20c3f8a83ca3130e0c73ed0765da331756c",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-07T08:15:05.311Z",
       "expiresAt": 1796717705311,
       "selectedPackage": "master",
       "paymentId": "mt_1796633639008_b7fab7db8b99c855",
-      "updatedAt": "2026-12-07T08:53:59.963Z"
+      "updatedAt": "2026-12-07T08:53:59.963Z",
+      "activatedAt": "2026-12-07T08:54:34.616Z"
     }
   ]
 }
