@@ -199,6 +199,26 @@
       "referredBy": "",
       "createdAt": "2026-12-07T08:15:05.311Z",
       "activatedAt": "2026-12-07T08:54:34.616Z"
+    },
+    {
+      "id": "mt_user_1796634180734_27777df40c6f",
+      "firstName": "Lainy",
+      "lastName": "Wilson",
+      "fullName": "Lainy Wilson",
+      "name": "Lainy Wilson",
+      "email": "katesharon317@gmail.com",
+      "phone": "+23408187878404",
+      "username": "khjh",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$be2f9bc9f45c8238777dee302ebcf6bc$fe0a8cfbd03f0a1902c4271ff8686d3e160e2ade939e4bb870ac10172099a29935fd832af4380111994ae0e05b3ece6cf9561fc6ad1d911564a79a36dbee2f22",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1796633829443_0b1a9b6e12090e6d",
+      "referredBy": "Pih",
+      "createdAt": "2026-12-07T08:56:59.006Z",
+      "activatedAt": "2026-12-07T09:03:00.734Z"
     }
   ]
 }
