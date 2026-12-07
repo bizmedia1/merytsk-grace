@@ -53,6 +53,19 @@
       "accountName": "Ananasnsnwnen",
       "status": "Pending",
       "createdAt": "2026-12-07T13:45:44.346Z"
+    },
+    {
+      "id": "MTP_1796652283566_3769a3b9",
+      "email": "lookatyou@gmail.com",
+      "username": "Lookatyou",
+      "fullName": "Look You",
+      "profileImage": "",
+      "amount": 5000,
+      "bank": "Globus Bank",
+      "accountNumber": "8541818101",
+      "accountName": "Ananasnsnwnen",
+      "status": "Pending",
+      "createdAt": "2026-12-07T14:04:43.566Z"
     }
   ]
 }
