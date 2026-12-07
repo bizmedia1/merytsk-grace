@@ -1,0 +1,18 @@
+{
+  "users": {
+    "mt_user_1796580426335_0c37b50374e7": {
+      "transactions": [
+        {
+          "id": "earn_recommendation_1796626740510_zpjklf0eu0",
+          "reference": "recommendation_2026-12-07_2026-12-07-product-170-177",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-07T06:59:02.242Z"
+        }
+      ],
+      "total": 1050,
+      "updatedAt": "2026-12-07T06:59:02.242Z"
+    }
+  }
+}
