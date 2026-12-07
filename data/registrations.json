@@ -217,12 +217,13 @@
       "referredBy": "Bizmedia",
       "passwordHash": "scrypt$7fb825d521eaef2ba53361f04c18952c$919e39cebdf84861b29a84664542d3af39cf0a1e97565d4911296a146671f4a62ef6791f576bd29dbb5a351693c3caf9c33c3d1c5a2be82e9ec9c0f6bfdb8355",
       "registrationTokenHash": "d890968001300da87b541bab100e2d03d36f9cfc029ff7ae44e68fc860628a7a",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-07T08:05:19.229Z",
       "expiresAt": 1796717119229,
       "selectedPackage": "creator",
       "paymentId": "mt_1796630723117_d39858b30d1cc11d",
-      "updatedAt": "2026-12-07T08:05:24.179Z"
+      "updatedAt": "2026-12-07T08:05:24.179Z",
+      "activatedAt": "2026-12-07T08:06:04.137Z"
     }
   ]
 }
