@@ -301,12 +301,13 @@
       "referredBy": "",
       "passwordHash": "scrypt$d0ea7ac7f8739c1209758417900525d4$46aa0365cbddb0e51c8e60a652c7f3e2270b76e6306c3c3329707c51a154f041d2b9320ef644373e46ce767883a32ec53113c4a58c8371dad361b290bc64ac40",
       "registrationTokenHash": "47e7f47561bc6297b8c4e68ec95147398f0b03a6de806cb2bb7322eaa9038d76",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-07T13:29:42.727Z",
       "expiresAt": 1796736582727,
       "selectedPackage": "creator",
       "paymentId": "mt_1796650189115_18a110ff4325bbf0",
-      "updatedAt": "2026-12-07T13:29:50.014Z"
+      "updatedAt": "2026-12-07T13:29:50.014Z",
+      "activatedAt": "2026-12-07T13:30:28.120Z"
     }
   ]
 }
