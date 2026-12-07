@@ -631,7 +631,6 @@
       "username": "Pih",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$77a3b82dc3b475ddf6d3df65569aed44$d0ef7d084b62691a76f47ccd3c9e0ddc70c8780563cdfcc6db5e02550d4136ab72632006a4502791bd192ba6af0024b470ee322206b61756904d59588c461822",
       "packageId": "master",
       "amount": 15500,
       "amountKobo": 1550000,
@@ -640,11 +639,11 @@
       "accountNumber": "0703195645",
       "accountName": "VMEDIA",
       "bankName": "Paga",
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "05256f04853c45b83a0b710c2932b6b60b82e1d234c6c76b59162f01adc6c37c",
       "activation": true,
       "createdAt": "2026-12-07T08:53:59.963Z",
-      "processedAt": null,
+      "processedAt": "2026-12-07T08:54:34.616Z",
       "activationExpiresAt": "2026-12-07T09:23:59.000Z"
     }
   ]
