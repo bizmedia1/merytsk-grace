@@ -12,7 +12,9 @@ const handlers = {
   "admin-settings": require("../lib/api-handlers/admin-settings"),
   "my-referrals": require("../lib/api-handlers/my-referrals"),
   "recommendation-tasks": require("../lib/api-handlers/recommendation-tasks"),
-  "balances": require("../lib/api-handlers/balances")
+  "balances": require("../lib/api-handlers/balances"),
+"referral-payouts": require("../lib/api-handlers/referral-payouts")
+ 
 };
 
 function send(res, status, data) {
