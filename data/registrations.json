@@ -161,6 +161,23 @@
       "paymentId": "mt_1796590919138_5e36d73a6fbe1e7f",
       "updatedAt": "2026-12-06T21:01:59.947Z",
       "activatedAt": "2026-12-06T21:03:01.492Z"
+    },
+    {
+      "id": "31c36dc6-c93b-4468-83b0-f09f781885d1",
+      "firstName": "Osone",
+      "lastName": "Na",
+      "fullName": "Osone Na",
+      "email": "osone@gmail.com",
+      "phone": "+23409064548484",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ozone",
+      "referredBy": "",
+      "passwordHash": "scrypt$6bf3642708e415c50c241f7e4526a765$b18a96b051fa07e3ccd135d37c19cbe2529334d96d05f66e35edc3e41c2da063b9e37e4d027bb0dcd9dd44509fd05e40d62cd2811de5599209afb9a4971e6155",
+      "registrationTokenHash": "e476c39869a51eb90eb0554447d3f5d2e944a81bf4134b0bc71170d12aed0508",
+      "status": "pending",
+      "createdAt": "2026-12-07T04:21:13.565Z",
+      "expiresAt": 1796703673565
     }
   ]
 }
