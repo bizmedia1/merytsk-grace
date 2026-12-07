@@ -753,6 +753,34 @@
       "createdAt": "2026-12-07T13:44:18.118Z",
       "processedAt": "2026-12-07T13:44:50.030Z",
       "activationExpiresAt": "2026-12-07T14:14:18.000Z"
+    },
+    {
+      "id": "mt_1796653060688_26234bb4f5ae2e76",
+      "registrationId": "6a1bc985-1682-478d-b256-1e3e8ed4e493",
+      "reference": "MVTPGC20261207151740535b89c0",
+      "customerName": "Prosperity Digital",
+      "firstName": "Prosperity",
+      "lastName": "Digital",
+      "email": "prosperity12@gmail.com",
+      "phone": "+23408123232323",
+      "username": "prosperity",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e20dcfe984422d09a2cd95e98e2af718$64085368ba67aa030a2a295f9a8085e31da869e1d6f5736641ad76cbde8f7412b883d3c8b09ac92ba31d0fa2c89b2f9305935fca915f054ceffa063b785462a2",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "0076730889",
+      "accountName": "VMEDIA",
+      "bankName": "Paga",
+      "status": "pending",
+      "statusTokenHash": "7d05d1b078de5d76b374785048dc9cb63b9e8d0ecd5525afe3ebf62b35870241",
+      "activation": true,
+      "createdAt": "2026-12-07T14:17:41.548Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-07T14:47:41.000Z"
     }
   ]
 }
