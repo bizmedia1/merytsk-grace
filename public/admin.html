@@ -10,6 +10,7 @@
 </head>
 <body>
 <div id="merrytask-admin">
+
 <header class="ma-header">
 <button class="ma-menu-btn" id="ma-menu-open" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 <h1>Admin Dashboard</h1>
@@ -18,7 +19,9 @@
 <svg class="ma-moon" viewBox="0 0 24 24" fill="none"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z" stroke="currentColor" stroke-width="1.8"/></svg>
 </button>
 </header>
+
 <div class="ma-overlay" id="ma-overlay"></div>
+
 <aside class="ma-drawer" id="ma-drawer">
 <div class="ma-drawer-head">
 <div class="ma-brand">
@@ -27,6 +30,7 @@
 </div>
 <button id="ma-menu-close" aria-label="Close menu">×</button>
 </div>
+
 <nav class="ma-drawer-nav">
 <button data-page="home" class="active"><svg viewBox="0 0 24 24" fill="none"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>Dashboard</span></button>
 <button data-page="users"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3.5" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 20v-1.5A5.5 5.5 0 0 1 8 13h2a5.5 5.5 0 0 1 5.5 5.5V20ZM16 4.8a3.5 3.5 0 0 1 0 6.4M17 14h1a4 4 0 0 1 4 4v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Users</span></button>
@@ -38,10 +42,12 @@
 <button data-page="payouts"><svg viewBox="0 0 24 24" fill="none"><path d="M7 7h13l-3-3m3 3-3 3M17 17H4l3 3m-3-3 3-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Referral Payouts</span></button>
 <button data-page="loans"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="3" width="16" height="18" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Loan Settings</span></button>
 </nav>
+
 <button class="ma-contact-btn" id="ma-contact-dev">CONTACT DEV</button>
 </aside>
 
 <main class="ma-main">
+
 <div class="ma-search-wrap" id="ma-search-wrap">
 <svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
 <input id="ma-search" type="search" placeholder="Search users by username or email">
@@ -55,6 +61,7 @@
 <article class="ma-stat-card ma-stat-yellow"><span>Referral Activations</span><strong id="ma-referral-activations">—</strong><small>Activated through referrals</small></article>
 <article class="ma-stat-card"><span>Platform Status</span><strong class="ma-live-status">LIVE</strong><small>Admin panel</small></article>
 </div>
+
 <div class="ma-section">
 <div class="ma-section-title"><div><h3>Payment Methods</h3><p>Only one payment method can be active</p></div><span class="ma-live-indicator">CONTROL</span></div>
 <div class="ma-payment-list">
@@ -67,6 +74,7 @@
 </section>
 
 <section class="ma-page" id="ma-page-users"><div class="ma-heading"><h2>Users</h2><p>Manage activated Merrytask accounts</p></div><div id="ma-users-list" class="ma-data-list"><p class="ma-loading">Loading users...</p></div></section>
+
 <section class="ma-page" id="ma-page-affiliates"><div class="ma-heading"><h2>Active Affiliates</h2><p>Users who have successfully referred activated accounts</p></div><div id="ma-affiliates-list" class="ma-data-list"><p class="ma-loading">Loading affiliates...</p></div></section>
 
 <section class="ma-page" id="ma-page-accounts">
@@ -101,11 +109,45 @@
 
 <section class="ma-page" id="ma-page-raffle">
 <div class="ma-heading"><h2>Raffle Draw Controller</h2><p>Control the raffle winning amount</p></div>
-<div class="ma-form-card"><div class="ma-raffle-value"><span>Winning Amount</span><strong id="ma-raffle-display">₦800</strong></div><input id="ma-raffle-slider" type="range" min="800" max="4800" step="100" value="800"><div class="ma-range-labels"><span>₦800</span><span>₦4,800</span></div><button class="ma-primary-btn" id="ma-save-raffle">SAVE RAFFLE SETTINGS</button></div>
+<div class="ma-form-card">
+<div class="ma-raffle-value"><span>Winning Amount</span><strong id="ma-raffle-display">₦800</strong></div>
+<input id="ma-raffle-slider" type="range" min="800" max="4800" step="100" value="800">
+<div class="ma-range-labels"><span>₦800</span><span>₦4,800</span></div>
+<button class="ma-primary-btn" id="ma-save-raffle">SAVE RAFFLE SETTINGS</button>
+</div>
 </section>
 
-<section class="ma-page" id="ma-page-payouts"><div class="ma-heading"><h2>Referral Payouts</h2><p>Review and manage referral withdrawal requests</p></div><div id="ma-payouts-list" class="ma-data-list"><p class="ma-empty">No payout requests loaded.</p></div></section>
-<section class="ma-page" id="ma-page-loans"><div class="ma-heading"><h2>Loan Settings</h2><p>Manage loan requests and approval settings</p></div><div id="ma-loans-list" class="ma-data-list"><p class="ma-empty">Loan management will be connected here.</p></div></section>
+<section class="ma-page" id="ma-page-payouts">
+
+<div class="ma-heading" style="display:flex;align-items:center;justify-content:space-between;gap:14px;">
+<div style="min-width:0;flex:1;">
+<h2>Referral Payouts</h2>
+<p>Review and manage referral withdrawal requests</p>
+</div>
+
+<label class="ma-switch" style="flex:0 0 43px;margin-right:2px;" title="Enable or disable referral withdrawals">
+<input
+type="checkbox"
+id="ma-referral-payout-toggle"
+checked
+aria-label="Enable referral withdrawals"
+aria-checked="true"
+role="switch">
+<span></span>
+</label>
+</div>
+
+<div id="ma-payouts-list" class="ma-data-list">
+<p class="ma-empty">No payout requests loaded.</p>
+</div>
+
+</section>
+
+<section class="ma-page" id="ma-page-loans">
+<div class="ma-heading"><h2>Loan Settings</h2><p>Manage loan requests and approval settings</p></div>
+<div id="ma-loans-list" class="ma-data-list"><p class="ma-empty">Loan management will be connected here.</p></div>
+</section>
+
 </main>
 
 <footer class="ma-footer">
@@ -114,8 +156,11 @@
 <button data-page="fees"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M17 7.5c0-1.7-2-2.5-5-2.5S7 6 7 8s2 3 5 4 5 2 5 4-2 3-5 3-5-.8-5-2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><small>Fee Settings</small></button>
 <button data-page="affiliates"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="9" r="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 20v-1a6.5 6.5 0 0 1 13 0v1ZM16 14a5 5 0 0 1 5.5 5v1" stroke="currentColor" stroke-width="1.8"/></svg><small>Affiliates</small></button>
 </footer>
+
 <div class="ma-toast" id="ma-toast" role="status" aria-live="polite"></div>
+
 </div>
+
 <script src="/admin.js" defer></script>
 </body>
 </html>
