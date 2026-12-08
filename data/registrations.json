@@ -390,6 +390,23 @@
       "selectedPackage": "master",
       "paymentId": "mt_1796668292953_f9e75731e745cc42",
       "updatedAt": "2026-12-07T18:31:33.797Z"
+    },
+    {
+      "id": "c1f9a22e-384d-4a04-9be8-f9546362b078",
+      "firstName": "BbnnnN",
+      "lastName": "Mamssmsn",
+      "fullName": "BbnnnN Mamssmsn",
+      "email": "osjsjwgabak@gmail.com",
+      "phone": "+23409164848418",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Msksmmssme",
+      "referredBy": "",
+      "passwordHash": "scrypt$c5d3f93a796219444d918d5dfa36f92c$020db4d074aa92f01792b7a965c435db9559e95f4a7221446ea285f02d3eae72e59ebde595b11ed8c9a1256f69233a0bfafd16c537b5cb9acffee104c0443001",
+      "registrationTokenHash": "dfa01c340361bd205fd2c6ef5c96adaec3430926ecfa98c1e2e67bb93a247d37",
+      "status": "pending",
+      "createdAt": "2026-12-08T20:06:07.238Z",
+      "expiresAt": 1796846767238
     }
   ]
 }
