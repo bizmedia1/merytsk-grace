@@ -412,6 +412,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-08T20:08:07.784Z",
       "activatedAt": "2026-12-08T20:09:28.047Z"
+    },
+    {
+      "id": "5daf05cd-fa36-4219-9120-0a72bd3fe093",
+      "firstName": "Parker",
+      "lastName": "Allen",
+      "fullName": "Parker Allen",
+      "email": "parker.allen85@mx-mailsrv.com",
+      "phone": "+23408023987654",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "parkeralle",
+      "referredBy": "",
+      "passwordHash": "scrypt$c1ef848f271083b490d6600e6580781d$f51688f72ea633281dbbf929a3ec9527c8cd8e5230d91b0bd587a43efd5a342e93aeb76db79cc2b51bbfa8bc3c2f34246a9c6a4d659d9c8667bbfa743fd5fe2e",
+      "registrationTokenHash": "26012b0ac55725c31d84ea8a10a3245dcf3fdf92879c88e9750fb774480c74cc",
+      "status": "pending",
+      "createdAt": "2026-12-09T15:05:24.578Z",
+      "expiresAt": 1796915124578
     }
   ]
 }
