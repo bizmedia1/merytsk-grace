@@ -429,6 +429,23 @@
       "status": "pending",
       "createdAt": "2026-12-09T15:05:24.578Z",
       "expiresAt": 1796915124578
+    },
+    {
+      "id": "8e22793d-bf21-496b-bd3d-caaee096bdce",
+      "firstName": "Kalshi",
+      "lastName": "Jansen",
+      "fullName": "Kalshi Jansen",
+      "email": "iaishsbs@gmail.com",
+      "phone": "+23408124544646",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nansnssnsn",
+      "referredBy": "",
+      "passwordHash": "scrypt$a8eb05069317fcbda300c024d908cff1$95cb7c41cb6565460478c18353a1283e0461755aa375bd5d9908efcb318b7b01c0056435822a083dbd688f213488dd4bcad9906c129aac16be551b3757a63e22",
+      "registrationTokenHash": "6508ff9117157bf153bd97240729e9f1ca17db901c75f918ceec5abac4401dd2",
+      "status": "pending",
+      "createdAt": "2026-12-09T21:33:03.600Z",
+      "expiresAt": 1796938383600
     }
   ]
 }
