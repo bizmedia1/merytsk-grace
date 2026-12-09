@@ -902,6 +902,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 10000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1796851989233_aebf64eb0291a051",
+      "registrationId": "8e22793d-bf21-496b-bd3d-caaee096bdce",
+      "reference": "mt_1796851989233_de98838763",
+      "customerName": "Kalshi Jansen",
+      "firstName": "Kalshi",
+      "lastName": "Jansen",
+      "email": "iaishsbs@gmail.com",
+      "phone": "+23408124544646",
+      "username": "Nansnssnsn",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a8eb05069317fcbda300c024d908cff1$95cb7c41cb6565460478c18353a1283e0461755aa375bd5d9908efcb318b7b01c0056435822a083dbd688f213488dd4bcad9906c129aac16be551b3757a63e22",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0597148316",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "bdefee108c2e174fda380eb02816d4f31031fde2ae74f35a994a8764d59ef544",
+      "activation": true,
+      "createdAt": "2026-12-09T21:33:10.601Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-09T22:03:10.000Z"
     }
   ]
 }
