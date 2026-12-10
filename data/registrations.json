@@ -615,6 +615,23 @@
       "status": "pending",
       "createdAt": "2026-12-10T21:13:37.601Z",
       "expiresAt": 1797023617601
+    },
+    {
+      "id": "153423a7-c77d-47df-998f-d0bea9f3e357",
+      "firstName": "Winnie",
+      "lastName": "Winifred",
+      "fullName": "Winnie Winifred",
+      "email": "justindogan82@gmail.com",
+      "phone": "+23408147684214",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Winifred",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$71e6679f6e06c395b082dc5d78cca688$bc15624c809444a43a50ca73c35d2a5e597edb96d5e5fd7cc28d2731c857efbb19b5fcec3dc375c3809ef8b405ed5afccad2247882c1dc5d4ca6efc4b73684fc",
+      "registrationTokenHash": "5912bc722f5c773f3f0e0b06771dd6040b4c1ab98165038e790578f625c9f29d",
+      "status": "pending",
+      "createdAt": "2026-12-10T21:22:07.453Z",
+      "expiresAt": 1797024127453
     }
   ]
 }
