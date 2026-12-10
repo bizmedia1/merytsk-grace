@@ -876,6 +876,23 @@
       "paymentId": "mt_1796942605863_4042e51b742ae504",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-10T22:43:27.058Z"
+    },
+    {
+      "id": "46390a09-81a5-4320-8a91-114f4f8c851b",
+      "firstName": "Adeyinka",
+      "lastName": "Modupe",
+      "fullName": "Adeyinka Modupe",
+      "email": "adeyinkamodupe845@gmail.com",
+      "phone": "+23408156983144",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Modupe12",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$c0e0199e5989b4d52604c9298510ce19$dae2e073f236bb04b40a27bf7c84aad028cedd8670e5f343239833faa3210b1f50734927a90081a9611038d7d1ff9e3cde306b5badd8d08eb9d53e515b262ab2",
+      "registrationTokenHash": "9bf70616889af89b600c7e4c7fb0c84234340dcd18ecef156335467daa45681a",
+      "status": "pending",
+      "createdAt": "2026-12-10T22:44:22.609Z",
+      "expiresAt": 1797029062609
     }
   ]
 }
