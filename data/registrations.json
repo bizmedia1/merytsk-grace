@@ -516,6 +516,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-10T11:17:07.883Z",
       "activatedAt": "2026-12-10T11:17:59.993Z"
+    },
+    {
+      "id": "bd009b5f-8857-4ad0-829b-7c04e3d7b0a9",
+      "firstName": "Boluwatife",
+      "lastName": "Ajoke",
+      "fullName": "Boluwatife Ajoke",
+      "email": "bajoke055@gmail.com",
+      "phone": "+23409012312337",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "netife",
+      "referredBy": "",
+      "passwordHash": "scrypt$e3f0e1fec022201c46b4ca978064fdb5$5f272c8989f64fc07dfa47ee71a00b188e19b8c7374694eb156aff5f8fefb545194be3cd45f18eedf83a10ac3ddf8b70ee28ec8a5d5952d98e3c46dcbbf2cc2c",
+      "registrationTokenHash": "0001453ff66efdd379163d28f81ff3bab37f58cbdad6ac454491522466769c63",
+      "status": "pending",
+      "createdAt": "2026-12-10T19:53:04.230Z",
+      "expiresAt": 1797018784230
     }
   ]
 }
