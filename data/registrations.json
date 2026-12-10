@@ -653,6 +653,23 @@
       "status": "pending",
       "createdAt": "2026-12-10T21:25:05.574Z",
       "expiresAt": 1797024305574
+    },
+    {
+      "id": "693e5fdb-ea3b-4afe-be58-27dcafbc08b3",
+      "firstName": "Temi",
+      "lastName": "tope",
+      "fullName": "Temi tope",
+      "email": "akinolatemitope092@gmail.com",
+      "phone": "+23407046254774",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Temmy",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$2d7a98b7100c01ca885e0c75e04e89e2$b11d19c29b0982cf405233d994d13d83c722ce699a9648b429acf8505d47a25b2f79ed8815b61c6ed1bd61f5c9803457968c801afa90de1233843fecacb9ae6b",
+      "registrationTokenHash": "3f324afcfe4bbe06ad4db23a0367d11216e3ba6c9a20ada6ff20476b29141d5f",
+      "status": "pending",
+      "createdAt": "2026-12-10T21:26:04.942Z",
+      "expiresAt": 1797024364942
     }
   ]
 }
