@@ -914,6 +914,23 @@
       "status": "pending",
       "createdAt": "2026-12-10T23:10:31.222Z",
       "expiresAt": 1797030631222
+    },
+    {
+      "id": "f1b1b98f-2eab-487c-9d0d-8f95246741d0",
+      "firstName": "Adisa",
+      "lastName": "Alimat",
+      "fullName": "Adisa Alimat",
+      "email": "adisaalimat586@gmail.com",
+      "phone": "+23409050263542",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Eniola",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$fe8dba2b7faf376a1b22aaabbb0d82ba$a8924d0fdacee179e08abbeec901862131612ad53e2e77ac4e5e6d540689043c1d1c89664c043fee8e58c61a52c09b5ecfbcc3aad235a5ce6ec86b21992aab76",
+      "registrationTokenHash": "a7aafa40a49a4df6f02810092742b89fb5ed11c4174bddaf962b694fc6f217d1",
+      "status": "pending",
+      "createdAt": "2026-12-10T23:19:03.758Z",
+      "expiresAt": 1797031143758
     }
   ]
 }
