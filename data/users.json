@@ -359,6 +359,26 @@
       "referredBy": "Emma12",
       "createdAt": "2026-12-10T09:52:08.179Z",
       "activatedAt": "2026-12-10T09:55:10.409Z"
+    },
+    {
+      "id": "mt_user_1796901479993_a3e3f0f9b67c",
+      "firstName": "Wealth",
+      "lastName": "Wealth",
+      "fullName": "Wealth Wealth",
+      "name": "Wealth Wealth",
+      "email": "wealth12@gmail.com",
+      "phone": "+23408012454780",
+      "username": "Wealth12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$da44c073d1c6c03f5f2175dca4642d6d$0eb26d2fe4cc3961066545cc37df4b8ed77f9f39042fd18d788a63c349ccd08994ff52e4af64c922bae56d4d33128f154cca08594cf09ffe5c89ea9049da29a7",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1796901426657_a8ec412255915f88",
+      "referredBy": "Emma12",
+      "createdAt": "2026-12-10T11:16:11.828Z",
+      "activatedAt": "2026-12-10T11:17:59.993Z"
     }
   ]
 }
