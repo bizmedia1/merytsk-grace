@@ -508,9 +508,13 @@
       "referredBy": "Emma12",
       "passwordHash": "scrypt$da44c073d1c6c03f5f2175dca4642d6d$0eb26d2fe4cc3961066545cc37df4b8ed77f9f39042fd18d788a63c349ccd08994ff52e4af64c922bae56d4d33128f154cca08594cf09ffe5c89ea9049da29a7",
       "registrationTokenHash": "60d8d20ed5b1858f471ac05c63d72995fbb2e7b042fcacde2f844330f17d8c55",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-10T11:16:11.828Z",
-      "expiresAt": 1796987771828
+      "expiresAt": 1796987771828,
+      "selectedPackage": "trial",
+      "paymentId": "mt_1796901426657_a8ec412255915f88",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-10T11:17:07.883Z"
     }
   ]
 }
