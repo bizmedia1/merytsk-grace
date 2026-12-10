@@ -419,6 +419,26 @@
       "referredBy": "",
       "createdAt": "2026-12-10T20:09:42.172Z",
       "activatedAt": "2026-12-10T20:11:01.409Z"
+    },
+    {
+      "id": "mt_user_1796945432302_50fd5b28919d",
+      "firstName": "Nehemiah",
+      "lastName": "Ogbechie",
+      "fullName": "Nehemiah Ogbechie",
+      "name": "Nehemiah Ogbechie",
+      "email": "ogbechienehemiah@gmail.com",
+      "phone": "+23408071633352",
+      "username": "awele001",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$827faf8a20bb8707fba86e7e491e9865$c89ca936281cc5e52fccb292dde4aeb42b0607aa89d2ed07b5fe0d695907d5bd4d92d0e96e9aa5fa1c78c01f7b505004c0e4a59175ad800c2530cb85cc7f103a",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796945272179_42fa0543e259d499",
+      "referredBy": "netife",
+      "createdAt": "2026-12-10T23:27:39.976Z",
+      "activatedAt": "2026-12-10T23:30:32.302Z"
     }
   ]
 }
