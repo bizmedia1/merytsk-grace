@@ -598,6 +598,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-10T20:09:51.065Z",
       "activatedAt": "2026-12-10T20:11:01.409Z"
+    },
+    {
+      "id": "5a500d59-32db-44d1-93bc-5a2d5bc80c1a",
+      "firstName": "Latifat",
+      "lastName": "Owolabi",
+      "fullName": "Latifat Owolabi",
+      "email": "ajokeboluwatife12@gmail.com",
+      "phone": "+23408138045456",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Tife",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$604aa1b04649234ee215c724a6d7cacd$e0a3e0aaf097005ff08dde01a0ca08dbce6e7e41f5a2f93cc23f522b08fc2223338f386a1201a3e8f309368109aab8a023b6d340da04d681ab709e3252320ec2",
+      "registrationTokenHash": "9e4c1dfbb7a89f9533b6544d7f79a7e4b202bee26f6379f5b14be2a8b121bf12",
+      "status": "pending",
+      "createdAt": "2026-12-10T21:13:37.601Z",
+      "expiresAt": 1797023617601
     }
   ]
 }
