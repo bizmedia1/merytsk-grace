@@ -538,6 +538,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-10T19:53:53.394Z",
       "activatedAt": "2026-12-10T19:58:17.080Z"
+    },
+    {
+      "id": "7d43e550-3ea6-443e-bcea-4d944c6c69d4",
+      "firstName": "Ogochukwu",
+      "lastName": "Oge",
+      "fullName": "Ogochukwu Oge",
+      "email": "ogochukwu@gmail.com",
+      "phone": "+23409032325478",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ogooge1",
+      "referredBy": "",
+      "passwordHash": "scrypt$a8dbd1f7b825a6aafa0530e24f1a962b$9a3c19f89f35c568fd13b35954ea8322e3cdc7788dabd7b2983597a0f56d166524fd0b0c2037924dcd9ed182706823e74b17c4f2ed98be6e2fe1339e817ca9fd",
+      "registrationTokenHash": "3ce5e3dc3380d18f79345c095887d88f7c37662fec77bf4d1e37719e535b923b",
+      "status": "pending",
+      "createdAt": "2026-12-10T20:04:35.459Z",
+      "expiresAt": 1797019475459
     }
   ]
 }
