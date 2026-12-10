@@ -38,8 +38,9 @@
       "bank": "Globus Bank",
       "accountNumber": "9015454844",
       "accountName": "Kaka. Sns",
-      "status": "Pending",
-      "createdAt": "2026-12-07T12:29:09.824Z"
+      "status": "Rejected",
+      "createdAt": "2026-12-07T12:29:09.824Z",
+      "processedAt": "2026-12-10T20:38:50.748Z"
     },
     {
       "id": "MTP_1796651144346_566a3827",
