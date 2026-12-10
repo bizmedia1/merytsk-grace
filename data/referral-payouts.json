@@ -51,8 +51,9 @@
       "bank": "Globus Bank",
       "accountNumber": "8541818101",
       "accountName": "Ananasnsnwnen",
-      "status": "Pending",
-      "createdAt": "2026-12-07T13:45:44.346Z"
+      "status": "Approved",
+      "createdAt": "2026-12-07T13:45:44.346Z",
+      "processedAt": "2026-12-10T20:38:42.289Z"
     },
     {
       "id": "MTP_1796652283566_3769a3b9",
