@@ -935,6 +935,23 @@
       "paymentId": "mt_1796944759150_1a670188d46cb7be",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-10T23:19:20.878Z"
+    },
+    {
+      "id": "91588163-f948-4a10-9c6f-eb3fdefac2fe",
+      "firstName": "Nehemiah",
+      "lastName": "Ogbechie",
+      "fullName": "Nehemiah Ogbechie",
+      "email": "ogbechienehemiah@gmail.com",
+      "phone": "+23408071633352",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "awele001",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$827faf8a20bb8707fba86e7e491e9865$c89ca936281cc5e52fccb292dde4aeb42b0607aa89d2ed07b5fe0d695907d5bd4d92d0e96e9aa5fa1c78c01f7b505004c0e4a59175ad800c2530cb85cc7f103a",
+      "registrationTokenHash": "5ae52edf65c5485c9a4ba50c4e9567cdcf45b6e189432944a85b3186c38fb6ac",
+      "status": "pending",
+      "createdAt": "2026-12-10T23:27:39.976Z",
+      "expiresAt": 1797031659976
     }
   ]
 }
