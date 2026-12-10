@@ -737,6 +737,23 @@
       "paymentId": "mt_1796938591803_fb72e3970256677a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-10T21:36:33.049Z"
+    },
+    {
+      "id": "cb08f9ed-afab-496c-8507-fccc39b08d71",
+      "firstName": "Ibrahim",
+      "lastName": "Mariam",
+      "fullName": "Ibrahim Mariam",
+      "email": "mope9600@gmail.com",
+      "phone": "+23408144756928",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mimi",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$c288f87ac808f5a92e1a48315ebf58ce$53d9707a67906529cb85500207a9a0653b44e90b6ea4bf423bce5304135dc4c967feac4b5e1e02db1e4fa4f8dfa564f640533a9e722a8c8ec803ca91d6d44b08",
+      "registrationTokenHash": "459b250936085b5f9ceb7e15364476d875ad9d6f13f2c9d8853e80856658b9bc",
+      "status": "pending",
+      "createdAt": "2026-12-10T21:39:04.220Z",
+      "expiresAt": 1797025144220
     }
   ]
 }
