@@ -339,6 +339,26 @@
       "referredBy": "",
       "createdAt": "2026-12-10T09:44:26.089Z",
       "activatedAt": "2026-12-10T09:46:23.853Z"
+    },
+    {
+      "id": "mt_user_1796896510409_636066c58f54",
+      "firstName": "Queen",
+      "lastName": "Digital",
+      "fullName": "Queen Digital",
+      "name": "Queen Digital",
+      "email": "queendigital@gmail.com",
+      "phone": "+23409124245465",
+      "username": "Queen12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cdb88a5e56eaac5cff8c7f5edb98d977$dad9571128fd92cd4db0c5986829ba4f70b89fac441b1be5e3fbfabe173c81776b54ec0b596da0e899b82db0e4dd1385182d2e46b13808ebc8aebaf9305f7522",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1796896411008_43f5e726b8655925",
+      "referredBy": "Emma12",
+      "createdAt": "2026-12-10T09:52:08.179Z",
+      "activatedAt": "2026-12-10T09:55:10.409Z"
     }
   ]
 }
