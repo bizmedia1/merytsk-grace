@@ -716,6 +716,23 @@
       "status": "pending",
       "createdAt": "2026-12-10T21:34:30.468Z",
       "expiresAt": 1797024870468
+    },
+    {
+      "id": "cc893bb4-9dd4-4169-80eb-4c7eadb0078f",
+      "firstName": "Ayobami",
+      "lastName": "Mary",
+      "fullName": "Ayobami Mary",
+      "email": "babatopeayobami38@gmail.com",
+      "phone": "+23409157712812",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayobabe",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$254c2f526b095c08ecccdfc15e92a6fb$99cbc496c0a2a1370609b7951e427408925ad4ced3641ddbff4b4b02ccb838e37d09df046985c05f5d9e8eb0c1b957c69770808aeaec691d7f68959702d28f35",
+      "registrationTokenHash": "bf8e96d5ca35dda4915664826d6cc5b4087cf781cdd8ec5a228cb76d4af8348d",
+      "status": "pending",
+      "createdAt": "2026-12-10T21:36:22.482Z",
+      "expiresAt": 1797024982482
     }
   ]
 }
