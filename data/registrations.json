@@ -472,6 +472,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-10T09:44:42.767Z",
       "activatedAt": "2026-12-10T09:46:23.853Z"
+    },
+    {
+      "id": "ca808488-0ff8-4da7-b2c3-972a4ae7a2fb",
+      "firstName": "Queen",
+      "lastName": "Digital",
+      "fullName": "Queen Digital",
+      "email": "queendigital@gmail.com",
+      "phone": "+23409124245465",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Queen12",
+      "referredBy": "Emma12",
+      "passwordHash": "scrypt$cdb88a5e56eaac5cff8c7f5edb98d977$dad9571128fd92cd4db0c5986829ba4f70b89fac441b1be5e3fbfabe173c81776b54ec0b596da0e899b82db0e4dd1385182d2e46b13808ebc8aebaf9305f7522",
+      "registrationTokenHash": "8c5a0d41f0247d2ed6d889adb648fa5fea0400738d6cb6f8c51690d39092e8c7",
+      "status": "pending",
+      "createdAt": "2026-12-10T09:52:08.179Z",
+      "expiresAt": 1796982728179
     }
   ]
 }
