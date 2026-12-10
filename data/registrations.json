@@ -678,6 +678,23 @@
       "paymentId": "mt_1796937974803_037bf2bc441159b4",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-10T21:26:15.937Z"
+    },
+    {
+      "id": "7abe0f08-d3d3-4939-8162-c5dbec5bcf24",
+      "firstName": "Veekee",
+      "lastName": "Tola",
+      "fullName": "Veekee Tola",
+      "email": "tola55@gmail.com",
+      "phone": "+23408165882451",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Veekee",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$88520f48e7ad10c1e3eca06f4c1c2cba$2e84eea57f00a51765768528c8f0082a0a70e210a9ed2976297e9cc816734be21e833e8c806eaa74d2abffd5f98770b4decac761f27c8e31ea479ecaa22d2fdb",
+      "registrationTokenHash": "d702cc4dab69e12e784c6b4d299b990f37ce1705d9956bcca8e66006b29d33a0",
+      "status": "pending",
+      "createdAt": "2026-12-10T21:29:22.802Z",
+      "expiresAt": 1797024562802
     }
   ]
 }
