@@ -1469,6 +1469,36 @@
       "createdAt": "2026-12-10T22:37:03.243Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-10T23:07:03.000Z"
+    },
+    {
+      "id": "mt_1796942605863_4042e51b742ae504",
+      "registrationId": "bbe2ca1d-0f40-4eb1-9090-1afa94a26daf",
+      "reference": "mt_1796942605863_feb94dc268",
+      "customerName": "Samuel Earnest",
+      "firstName": "Samuel",
+      "lastName": "Earnest",
+      "email": "tailorsammyblaq@gmail.com",
+      "phone": "+23407080236010",
+      "username": "sammyblaq",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c1eb258c1d1aafb023515dddb14e343e$22584ec2df4622ab17ff17cb5b952a3eba6c1c08281a07787bff4e2388060f416ae4bc78cb3f638be353c3f89c64c43397c74df69c3172f368c379917de2390d",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2575843837",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "dd38dc5a18eba76b40bac6c32aaca39eb1398422b1e3d7dde56356143e854809",
+      "activation": true,
+      "createdAt": "2026-12-10T22:43:27.058Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-10T23:13:26.000Z"
     }
   ]
 }
