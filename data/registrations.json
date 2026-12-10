@@ -555,6 +555,23 @@
       "status": "pending",
       "createdAt": "2026-12-10T20:04:35.459Z",
       "expiresAt": 1797019475459
+    },
+    {
+      "id": "8c903a7e-867e-4312-b352-d70bdb13ec87",
+      "firstName": "Shaken",
+      "lastName": "MAMMAN",
+      "fullName": "Shaken MAMMAN",
+      "email": "oajajs@gmail.com",
+      "phone": "+23408124646484",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Iajajwnwwn",
+      "referredBy": "",
+      "passwordHash": "scrypt$db649a6c4b087367b869af66ee0c9a1e$3ee31224f3d163b85ffea6e8b5effb79d2c17ba9e730d12dacce570b465b5b1aa058e44570a0860abcb5756f393e1d7172265600c055f9f2d23078118657e97a",
+      "registrationTokenHash": "f2d62aa1f05d883a0d2738d2b44736c83991350b4cb5fcbcf3390a7b17a463d9",
+      "status": "pending",
+      "createdAt": "2026-12-10T20:08:46.699Z",
+      "expiresAt": 1797019726699
     }
   ]
 }
