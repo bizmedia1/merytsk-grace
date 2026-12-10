@@ -897,6 +897,23 @@
       "paymentId": "mt_1796942672048_bdc4161f0f4878cf",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-10T22:44:33.315Z"
+    },
+    {
+      "id": "34617606-6da8-4134-a6a5-619c4a5a5b0d",
+      "firstName": "Eniola-Collins",
+      "lastName": "Precious",
+      "fullName": "Eniola-Collins Precious",
+      "email": "eniolacollinsprecious@gmail.com",
+      "phone": "+23408050482113",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "xoxo",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$3af31b4f56ec3e01290101a5df38c74d$3ef65b5b174570ba9085647bf3f7ace8c5f8555ddc719e86d29d57f72cbe166234a7f39c03d9b854da84bb38e971a32ca10c3ed4f5c1149d527e9be91818fc76",
+      "registrationTokenHash": "93dfa3241dba1638a39c579ecdd74b88ea6e7c9d1722a41e0007df73df21e25a",
+      "status": "pending",
+      "createdAt": "2026-12-10T23:10:31.222Z",
+      "expiresAt": 1797030631222
     }
   ]
 }
