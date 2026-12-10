@@ -758,6 +758,23 @@
       "status": "pending",
       "createdAt": "2026-12-10T21:39:04.220Z",
       "expiresAt": 1797025144220
+    },
+    {
+      "id": "0e2f1e12-a1de-4cab-816c-bf0265256006",
+      "firstName": "Abike",
+      "lastName": "Akindele",
+      "fullName": "Abike Akindele",
+      "email": "oyinamso68@gmail.com",
+      "phone": "+23409160819581",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "nifemi",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$18b8e21b46f58951bd3e30846d00f38c$6c80771acc38add90ab5d4d4c74a856af949d18f6764ec380664594c293c85b7a160dd48cce1fa8184021fabf33d0fe3a18b2483a4c59b757bc552589fc2e6c6",
+      "registrationTokenHash": "667bbaf3f3ac68e747b0066c960d87d2c044410eaaac19837cd54491578ecc52",
+      "status": "pending",
+      "createdAt": "2026-12-10T22:19:39.607Z",
+      "expiresAt": 1797027579607
     }
   ]
 }
