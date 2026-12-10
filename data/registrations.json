@@ -775,6 +775,23 @@
       "status": "pending",
       "createdAt": "2026-12-10T22:19:39.607Z",
       "expiresAt": 1797027579607
+    },
+    {
+      "id": "801bcdbc-a31a-4de2-a019-a16534915762",
+      "firstName": "Adeyinka",
+      "lastName": "Gathia",
+      "fullName": "Adeyinka Gathia",
+      "email": "adeyinkafathia04@gmain.com",
+      "phone": "+23407044711178",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "adeyinkafa",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$8416d014d1519d2071925fa1276096f5$f826f9aabd8f1a80654ffb4e7e3095b4cf5db7981e38bf09db49d0b361b29690cecac552f223b7913144fb0d9db85114083c80a7ba2e766e580c31fbfd4f3603",
+      "registrationTokenHash": "75c747c2f2c8536c265a049605edd376cb4b9abdcd801d2422d5fec6f8c33ab5",
+      "status": "pending",
+      "createdAt": "2026-12-10T22:19:49.809Z",
+      "expiresAt": 1797027589809
     }
   ]
 }
