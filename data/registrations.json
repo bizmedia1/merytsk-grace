@@ -3096,9 +3096,13 @@
       "referredBy": "Queen01",
       "passwordHash": "scrypt$606903ef8d8f7833de07ed9e26bd73c7$9bed1044c10bd0c70000d197ff40abb97f6ad42238ed451f7c69267e2ec6f645b300dca0959032cc68cf1a5fd34c40f55d744aabfd190e8851d864892b0e0c2c",
       "registrationTokenHash": "cdcb0ec867e1e66b47f44273f606fb1e7a197759a89fb7ad6676b91aa2eb9dbc",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-11T11:08:54.654Z",
-      "expiresAt": 1797073734654
+      "expiresAt": 1797073734654,
+      "selectedPackage": "trial",
+      "paymentId": "mt_1796987383496_ab39d9d7af7a65b6",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-11T11:09:44.782Z"
     },
     {
       "id": "ca684deb-0619-49b6-92bc-f1da74132185",
