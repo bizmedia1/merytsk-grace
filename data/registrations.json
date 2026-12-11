@@ -2600,6 +2600,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:34:14.282Z",
       "expiresAt": 1797071654282
+    },
+    {
+      "id": "91404610-7baf-4487-a783-0fa5e606758e",
+      "firstName": "vivian",
+      "lastName": "sunday",
+      "fullName": "vivian sunday",
+      "email": "viviansunday1122@gmail.com",
+      "phone": "+23409159382376",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "vinny",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$9a4563a2503dfd947fd2af1c6ecd0ed0$a606f41324ed89a159c4a21721c585250056f3ec7a197a709adab8ddac29f5fa30cf4da3df04ac886dc4ab47eb4faef4a2dab5aba61aaaba10a6ad6471486bbd",
+      "registrationTokenHash": "4fcabd90f4f290f4dfa68a6d0982833ec5e25252f2efd28db5b784d456bcdb6b",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:39:34.793Z",
+      "expiresAt": 1797071974793
     }
   ]
 }
