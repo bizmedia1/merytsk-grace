@@ -11289,6 +11289,36 @@
       "createdAt": "2026-12-11T18:33:32.713Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T19:03:32.000Z"
+    },
+    {
+      "id": "mt_1797014061519_3d07a866b5017a47",
+      "registrationId": "c530bc21-b0a0-4788-b010-945af01b90ca",
+      "reference": "mt_1797014061519_1504b3f17b",
+      "customerName": "AMAH CHIBUZOR",
+      "firstName": "AMAH",
+      "lastName": "CHIBUZOR",
+      "email": "emperordaniel10@gmail.com",
+      "phone": "+23408126009346",
+      "username": "EVILBANDIT",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$03c819e88dfcc8a8ed3c48ff970fb5ab$9b006837459b14661480c3df6d370f34feb59e61deffbac45bcac6f2207c0c4afac493e95eb548eebdd7f6524f61feefc1525159017183156260fcdaa2f3899a",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2463251711",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "0a854381df1bcafa20effeb9936d60a14925561eab1ccdd36d9803368255514e",
+      "activation": true,
+      "createdAt": "2026-12-11T18:34:22.835Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T19:04:22.000Z"
     }
   ]
 }
