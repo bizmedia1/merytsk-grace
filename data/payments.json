@@ -9554,6 +9554,36 @@
       "createdAt": "2026-12-11T14:23:55.195Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:53:54.000Z"
+    },
+    {
+      "id": "mt_1796999135603_e7c71444ed43d906",
+      "registrationId": "1a2bb63e-a481-4413-b6d1-acce0e44cb46",
+      "reference": "mt_1796999135603_df2e2add51",
+      "customerName": "Special Columba",
+      "firstName": "Special",
+      "lastName": "Columba",
+      "email": "specialdelicious983@gmail.com",
+      "phone": "+23407037261089",
+      "username": "Special",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0486cbeea669d07256e31e2e9ce60b36$a14afc7dd2a0ee9b63fbf511c4c65ce42c564e45711a23c46d71e32a03fe09acb7f1618a9d2c8e88ad32f59e3da458050132a3e4737a71ad9af1361da4fd700f",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0647357145",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "7270c244ff23ca347e92bc01441fbba22145cc052d0c60e52b3980a343ea4f7e",
+      "activation": true,
+      "createdAt": "2026-12-11T14:25:37.675Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:55:37.000Z"
     }
   ]
 }
