@@ -1029,6 +1029,23 @@
       "paymentId": "mt_1796974669062_e58fe5aef1692634",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T07:37:50.397Z"
+    },
+    {
+      "id": "ae142776-cdfe-4ff6-a1b9-55562c187344",
+      "firstName": "Wonuola",
+      "lastName": "Fathia",
+      "fullName": "Wonuola Fathia",
+      "email": "fathiasheu16@gmail.com",
+      "phone": "+23407019004373",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ola001",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$88420a368816897bcedecd7b774a23fa$2fdd42a6c26c7f10b6e041111eda51050deac8086a711fb3b7ee1e3cc9ecaadea63aaa443256c18dd2a31b48b37622e4bf38ce91dbc1d7bad4ac38aed04a6162",
+      "registrationTokenHash": "e01dffcdc15a8118eefe2ba91f2561e6eb444012448154ab721c9faaec71b004",
+      "status": "pending",
+      "createdAt": "2026-12-11T07:38:45.911Z",
+      "expiresAt": 1797061125911
     }
   ]
 }
