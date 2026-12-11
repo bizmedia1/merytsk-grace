@@ -4568,6 +4568,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:56:32.355Z",
       "expiresAt": 1797076592355
+    },
+    {
+      "id": "97ea3679-6c30-465a-a762-ba044c5b4094",
+      "firstName": "Bolly",
+      "lastName": "Bee",
+      "fullName": "Bolly Bee",
+      "email": "beebolly203@gmail.com",
+      "phone": "+23407071971328",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayoola",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$856789cf42c9d12afe4def6e86715557$0ac799f509d11f8568c93295a13bf2aa7d80c8411d8d4b3e11279c913487c1182575f372cb2ce78e61f4b056bd6e289a0954d308ec01c4886172b50e13f0d561",
+      "registrationTokenHash": "f5ed7e8dd3ce6560b696e89dca5a2bde2ce4fb5f2d2c66d684c399d203f96c88",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:56:54.271Z",
+      "expiresAt": 1797076614271
     }
   ]
 }
