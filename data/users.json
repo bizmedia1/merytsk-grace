@@ -1199,6 +1199,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T13:13:10.534Z",
       "activatedAt": "2026-12-11T13:38:38.665Z"
+    },
+    {
+      "id": "mt_user_1796996637972_43a0f501881f",
+      "firstName": "Afolabi",
+      "lastName": "Serah",
+      "fullName": "Afolabi Serah",
+      "name": "Afolabi Serah",
+      "email": "abikes382@gmail.com",
+      "phone": "+23407078607207",
+      "username": "Abikeade",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a90af91b9f16da802be976dadcba864b$a653fb0d248c7f6bb720a76fa2939023bbb65b46998ab30b219d7ad672a3a54dd9af2d1d84988732ccf57651ed0ff4e2e68fd6d6079f917f299ed0b891642e5b",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796996547580_2e54016d7c5d2fb1",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T13:42:04.004Z",
+      "activatedAt": "2026-12-11T13:43:57.972Z"
     }
   ]
 }
