@@ -8234,6 +8234,23 @@
       "paymentId": "mt_1797018100504_1550e05476e270d9",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T19:41:41.836Z"
+    },
+    {
+      "id": "42f59b31-c37c-4676-95e9-f5ea2be14749",
+      "firstName": "Emilia",
+      "lastName": "Agbo",
+      "fullName": "Emilia Agbo",
+      "email": "ifebucheemilia10@gmail.com",
+      "phone": "+23409041895221",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "emill",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$5a364e2a77003650b245989fa87f1a7d$c89441fe0e40ec3ef4eccd36ba0632ee168b47a55cb400f21121ad17960c374c2bead83ae8ac1226b58818a24a0991b522ef5047e4ff73da9a4f9e1736a656e8",
+      "registrationTokenHash": "162bf807011a315e8a3e107a7e275525eebf98dca2879e3b23b64114b5e48d2b",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:44:45.367Z",
+      "expiresAt": 1797104685367
     }
   ]
 }
