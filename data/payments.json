@@ -5231,12 +5231,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "23f8c8a586b86d33a87b3399f916ee4863856f84d9b7243ec92092a41667a496",
       "activation": true,
       "createdAt": "2026-12-11T11:22:12.748Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T11:52:12.000Z"
+      "activationExpiresAt": "2026-12-11T11:52:12.000Z",
+      "supersededAt": "2026-12-11T16:26:30.644Z"
     },
     {
       "id": "mt_1796988227535_a0f7876c19db7a22",
@@ -10643,6 +10644,36 @@
       "createdAt": "2026-12-11T16:24:05.954Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T16:54:05.000Z"
+    },
+    {
+      "id": "mt_1797006389283_4091b507a2bf9ea5",
+      "registrationId": "e98c0fff-94c9-4d73-9120-25c1ba4ed631",
+      "reference": "mt_1797006389283_8379de7b83",
+      "customerName": "DINMA Great",
+      "firstName": "DINMA",
+      "lastName": "Great",
+      "email": "basiratbakare54@gmail.com",
+      "phone": "+23409132284707",
+      "username": "DINMA",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9472871725b80acc4681f8186d2c947c$b7fb8eaced478941e1fd9cd84fefa8a40f1c8068128ab931da4aef21d905cded993dd56393d3bbb0551135e7ca443b72d3ea35ad5212c9b17b470c9a5e8de5f0",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1703662913",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "47a756b76df853abe9219eeab932652bb271e935f898e3a5c3e55053af57c26f",
+      "activation": true,
+      "createdAt": "2026-12-11T16:26:30.644Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T16:56:30.000Z"
     }
   ]
 }
