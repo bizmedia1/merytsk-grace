@@ -7186,6 +7186,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T15:48:27.266Z",
       "expiresAt": 1797090507266
+    },
+    {
+      "id": "c53f8456-1aa1-4b23-82aa-d8331454fe2d",
+      "firstName": "Oriyomi",
+      "lastName": "Samad",
+      "fullName": "Oriyomi Samad",
+      "email": "skylerallison68@gmail.com",
+      "phone": "+23408149713479",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Oriyomi",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$c06f3c2e1ff5e29e11ac156a214611d8$1a7fd6532973658c2f9c8df8a6378d3fc7de966726d416d411b4ff7e9fb4485e376ee28219459c9374743510775e0382da563b0d9b65259bcd0ddec7ab277905",
+      "registrationTokenHash": "27f38015b018ba03ebc4db9988a70b3197d4e0caf8c79731a5569c36c5efa48e",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:51:45.475Z",
+      "expiresAt": 1797090705475
     }
   ]
 }
