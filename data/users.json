@@ -939,6 +939,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T12:07:28.174Z",
       "activatedAt": "2026-12-11T12:10:50.983Z"
+    },
+    {
+      "id": "mt_user_1796991151348_50ea1274064f",
+      "firstName": "Ademola",
+      "lastName": "Mariam🌺",
+      "fullName": "Ademola Mariam🌺",
+      "name": "Ademola Mariam🌺",
+      "email": "omowonuolamariam1@icloud.com",
+      "phone": "+23409029523279",
+      "username": "Mariamxx14",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$46859698589c5adea5d15a8de32e9a3a$b0e99aba92ff233f313f3dcfe7337eab054437bec1b4bd0eaddc793fb40d27eb6d626e9bf9febc05664f7fd4d1be7980fb6660ba4e3e8f12b755f74e9fd0b8b6",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796991088821_1187b9ca1bf80324",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T11:57:19.652Z",
+      "activatedAt": "2026-12-11T12:12:31.348Z"
     }
   ]
 }
