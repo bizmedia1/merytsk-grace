@@ -12678,7 +12678,6 @@
       "username": "Imolayo08",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$54207b40ef316b8031e3656ffbace79c$597c6589ee211280b7e731b45e7ac7aa92b7f32e0329bc388a21ea1a34705dfb7d492b78f1853f7f095cd54d3d519f7211f6118aa7d3cc17c169798f8458fdf3",
       "packageId": "novice",
       "amount": 5500,
       "amountKobo": 550000,
@@ -12689,11 +12688,11 @@
       "bankName": "Paga",
       "feeKobo": 0,
       "netKobo": 0,
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "f13d417a031842864bfdbf134b52afd05c4e12590a4334fd21d2ff9ecebcf0c8",
       "activation": true,
       "createdAt": "2026-12-11T22:04:27.522Z",
-      "processedAt": null,
+      "processedAt": "2026-12-11T22:05:33.597Z",
       "activationExpiresAt": "2026-12-11T22:34:27.000Z"
     }
   ]
