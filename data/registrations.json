@@ -1376,6 +1376,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:29:41.269Z",
       "expiresAt": 1797064181269
+    },
+    {
+      "id": "726b5efd-7e57-478e-92c0-caaa3e1b9567",
+      "firstName": "Mary",
+      "lastName": "Mata",
+      "fullName": "Mary Mata",
+      "email": "marymata@gmail.com",
+      "phone": "+23408124252452",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Marymata",
+      "referredBy": "",
+      "passwordHash": "scrypt$417ec0f63ca84dae62cc45b15c258896$b07cccddc61d4efc9b7eda9be12151280815fbdf8fe258c5150aea6aca85cec6e477b9e6237c2ce674e4e2de85a186e677977a99b9c448de7ae60521521123ab",
+      "registrationTokenHash": "f3fbb6db096848c998f659e40beba3f607baf7b968d96d203f6370fb16c7e02c",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:29:52.112Z",
+      "expiresAt": 1797064192112
     }
   ]
 }
