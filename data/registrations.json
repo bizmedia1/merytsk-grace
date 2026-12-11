@@ -4547,6 +4547,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:56:13.918Z",
       "expiresAt": 1797076573918
+    },
+    {
+      "id": "1d46d8ed-5751-423b-8ab7-7706a3b1f8c1",
+      "firstName": "Nini",
+      "lastName": "Nini",
+      "fullName": "Nini Nini",
+      "email": "oluwanifemialaro@gmail.com",
+      "phone": "+23409078302831",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Oyinade",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$9fed763ec2c4baa53a5d23e5635a7ed5$8bc05330e0657526f84edd0f99655e89aec4822c2538324a8c2b3e297a9d02eb9a18e52803f093460b99f6368abc068e072be64a717ee29fb2fefda14d755f36",
+      "registrationTokenHash": "b96f4d776cc6a72e7a9e6243684614dd758b77a257ea5d499e8adbcf3c87eb5e",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:56:32.355Z",
+      "expiresAt": 1797076592355
     }
   ]
 }
