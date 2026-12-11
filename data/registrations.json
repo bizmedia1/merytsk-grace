@@ -1874,6 +1874,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:53:46.763Z",
       "expiresAt": 1797065626763
+    },
+    {
+      "id": "b059b5eb-fdfd-45ab-aa81-938a047c039e",
+      "firstName": "Joy",
+      "lastName": "Sunday",
+      "fullName": "Joy Sunday",
+      "email": "sundayjoy2028@gmail.com",
+      "phone": "+23408139183539",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Jocy",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$9a6db11bd3861541d60f1f9c57853894$f22a2a965ec684d631ce5e48530d4d4d6fd9818329ac8cb75e09c27b17449326cc7dd27a04cd652f7f7254b31d91415363734a63000a82f31a4e8964528420b2",
+      "registrationTokenHash": "3297c85410eac348193f3d515896e4b86635fd2c2c34d9b709ea0cb7f3303bb2",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:54:15.985Z",
+      "expiresAt": 1797065655985
     }
   ]
 }
