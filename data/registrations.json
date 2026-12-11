@@ -4035,6 +4035,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:31:10.455Z",
       "expiresAt": 1797075070455
+    },
+    {
+      "id": "5da8e8f0-721a-4aba-838a-6ec457cd60cc",
+      "firstName": "Promise",
+      "lastName": "Okon",
+      "fullName": "Promise Okon",
+      "email": "pb444329@gmail.com",
+      "phone": "+23408111312937",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Presh",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$cc89916987ac3b7f8cdd57490f5cace0$1a05d557652a35c1fd943da9fca14f33e56adca67fdc3cdd7bf648bad04d3e12a3c8bfb4eb20d2d51b54dc877c342b2db70a76b61690fe70e4d73a007db122af",
+      "registrationTokenHash": "a9cd9c15c0183e7872c184a0bcf462e0522a79857922194568b3d109e1b7e156",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:31:19.637Z",
+      "expiresAt": 1797075079637
     }
   ]
 }
