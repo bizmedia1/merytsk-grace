@@ -6672,6 +6672,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:32:25.297Z",
       "expiresAt": 1797085945297
+    },
+    {
+      "id": "f6967e5a-bc01-44f4-911f-3c692e3721a3",
+      "firstName": "Oluwanifemi",
+      "lastName": "Eniola",
+      "fullName": "Oluwanifemi Eniola",
+      "email": "ayomide2ifeoluwa@gmail.com",
+      "phone": "+23409163008926",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "eniola",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$e7a3c9865a4cb127392a3e3edf647bcc$182a0ca976ed358847879c28dffde735635a603df6725d42f41998f211931dcc97571f5a24e238b2469f040e313564f7de7b555368135bfe0226068d6e8b2de7",
+      "registrationTokenHash": "2e6682b454cef48d985204378948cf417b45739d4960f67eb6ccbbcf406efab1",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:32:55.432Z",
+      "expiresAt": 1797085975432
     }
   ]
 }
