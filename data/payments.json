@@ -1844,6 +1844,36 @@
       "createdAt": "2026-12-11T08:11:36.876Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T08:41:36.000Z"
+    },
+    {
+      "id": "mt_1796976703974_c4f6298bf2707a21",
+      "registrationId": "07ddaf84-81d9-45a0-9744-fc10fefb9067",
+      "reference": "mt_1796976703974_e158e1483a",
+      "customerName": "Nkechi Chioma",
+      "firstName": "Nkechi",
+      "lastName": "Chioma",
+      "email": "adewumiaduke57@gmail.com",
+      "phone": "+23407072517495",
+      "username": "chioma12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ad5b97a496e4449aeaebeeac5fc4f3c4$3d6b432a2829b392fdf5e63d38895fc532e984da19b22dc81809a38d58d83a2a048a54b053675da21fdb265e0a54a977c69352e6fd8573d5aca353e5d49d03b5",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1015768121",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "005813bdaaa1e08ed5adf7553c00d5b851253d8f594975f29c10918303c098f4",
+      "activation": true,
+      "createdAt": "2026-12-11T08:11:45.114Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T08:41:44.000Z"
     }
   ]
 }
