@@ -4355,6 +4355,23 @@
       "paymentId": "mt_1796989666968_6ac12104a393b2d3",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:47:48.485Z"
+    },
+    {
+      "id": "1bdf5321-607b-4e73-ae23-482bd2930ea5",
+      "firstName": "Imoh",
+      "lastName": "Ogadimma",
+      "fullName": "Imoh Ogadimma",
+      "email": "lyndachristy10@gmail.com",
+      "phone": "+23409160064998",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Lyndachris",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$bf2fcde0ed6cc520ca0eac63701145e8$5328d7091419a0f4a5cbfb7d52e45b88c36b8ac4b2fc13e0acb33e9b7649cf95512c03c4fca7bac7ee1980f5f0580ab0a1b420632fa509c8b54d035a270eafba",
+      "registrationTokenHash": "75612083131ec2d68b7df9fda2ed52491403d9ea3c1c8e8e91cbbfd2124e4d73",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:48:22.364Z",
+      "expiresAt": 1797076102364
     }
   ]
 }
