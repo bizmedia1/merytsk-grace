@@ -1279,6 +1279,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T15:32:23.198Z",
       "activatedAt": "2026-12-11T15:43:39.122Z"
+    },
+    {
+      "id": "mt_user_1797003844843_6e96950bf0a4",
+      "firstName": "Anjaajsj",
+      "lastName": "Ksnsnsns",
+      "fullName": "Anjaajsj Ksnsnsns",
+      "name": "Anjaajsj Ksnsnsns",
+      "email": "isjsjsjssjj@gmail.com",
+      "phone": "+23408121451818",
+      "username": "Kakskwkwwk",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3ca3a5cf2b31f634215771b5d5ead803$fc5fe8a69f9545ad361edec8d3325c3ac8f4206894b1f36bd94879a8b74a0ac66ef8fa0d239fcf6d66e55879932b334c5d27f2dfe503659f00a664675051c819",
+      "packageId": "trial",
+      "activationAmount": 100,
+      "status": "active",
+      "paymentId": "mt_1797003744388_77689a8fbb38d971",
+      "referredBy": "",
+      "createdAt": "2026-12-11T15:42:18.600Z",
+      "activatedAt": "2026-12-11T15:44:04.843Z"
     }
   ]
 }
