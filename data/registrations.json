@@ -4129,9 +4129,30 @@
       "referredBy": "netife",
       "passwordHash": "scrypt$714b06a6281b47b362563b41b727cb78$0cd279b71c05e224849082a705ba3592f548d954bc6d97ff3a005d720decaaf0745aa6f0c2bf8842ab9834ba37d83e2907ab3554038716190d9f24f30f1fc669",
       "registrationTokenHash": "bfa6d71c67fb26298e1009e5f82853d1482738a447078f035c2fbc191b26f3ed",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-11T11:34:03.683Z",
-      "expiresAt": 1797075243683
+      "expiresAt": 1797075243683,
+      "selectedPackage": "director",
+      "paymentId": "mt_1796988866275_7a11a253c9b7f507",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-11T11:34:27.359Z"
+    },
+    {
+      "id": "1539739d-1042-4485-a622-d644473db065",
+      "firstName": "Favour",
+      "lastName": "Paul",
+      "fullName": "Favour Paul",
+      "email": "favourpaul335@gmail.com",
+      "phone": "+23409116437194",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "beykay46",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$1280ca026882a91bc493426ce9b907fb$1792a9ab0477a48aa4fd856ad80cfe493dbd8544d2975bd3c9ba6f276123c1e691f1aef492f0ce0b258ae97f709c3a9b3b62931896508efe4551aae6198d02e9",
+      "registrationTokenHash": "b47df393400e1392cf73ada0b4a0ae197c1fb05a1f1bb6a8a51945338cd6a86d",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:34:27.720Z",
+      "expiresAt": 1797075267720
     }
   ]
 }
