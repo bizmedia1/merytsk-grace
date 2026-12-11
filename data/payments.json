@@ -6771,6 +6771,36 @@
       "createdAt": "2026-12-11T12:09:27.618Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:39:26.000Z"
+    },
+    {
+      "id": "mt_1796991012700_ff542ece66413233",
+      "registrationId": "a80356a8-427e-4d06-a47d-1d188dc62876",
+      "reference": "mt_1796991012700_19d4afa045",
+      "customerName": "Lucky Catherine",
+      "firstName": "Lucky",
+      "lastName": "Catherine",
+      "email": "catherinelucky814@gmail.com",
+      "phone": "+23408085972129",
+      "username": "luckychild",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d3a8fe701e3ecb69b0bafd2a5099fb4d$dfa99d80509efeb9b844f10550ed65b80bf434eb3c9126b0a2921e8a47ea1e5e6d7050f7ce33377bacb0247b3efba8b7c87e52ec377d4e5f40fef2519b5fc50a",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0870336881",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "9b950e3b06de1e54d11cc5dc7879a2fbb5028301aa7bde83cfb268bb609e7b7a",
+      "activation": true,
+      "createdAt": "2026-12-11T12:10:14.570Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:40:13.000Z"
     }
   ]
 }
