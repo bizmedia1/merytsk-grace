@@ -1299,6 +1299,26 @@
       "referredBy": "",
       "createdAt": "2026-12-11T15:42:18.600Z",
       "activatedAt": "2026-12-11T15:44:04.843Z"
+    },
+    {
+      "id": "mt_user_1797003950650_04a6101cb39e",
+      "firstName": "Eunice",
+      "lastName": "Adebisi",
+      "fullName": "Eunice Adebisi",
+      "name": "Eunice Adebisi",
+      "email": "akinladeeunice5@gmail.com",
+      "phone": "+23408162460739",
+      "username": "Eunice93",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$34d9033078db9966ec48a76cd5a89c46$ffaba23d5286d39082daf9ed9aa10ab4cdf0b36be8fcb8559e18b83292b3ce49dc0f69094a7b0ead174876d7080cb25836d04e25b757b2c99d724678a14aafaf",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797003890554_c6d0428a3462c78c",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-11T14:26:02.304Z",
+      "activatedAt": "2026-12-11T15:45:50.650Z"
     }
   ]
 }
