@@ -5637,6 +5637,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:52:20.652Z",
       "expiresAt": 1797079940652
+    },
+    {
+      "id": "b49528ee-25f9-4d58-95a3-88cf9d3aedfc",
+      "firstName": "Florence",
+      "lastName": "Bolu",
+      "fullName": "Florence Bolu",
+      "email": "florenceboluwatife002@gmail.com",
+      "phone": "+23407073612899",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Tifeh",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$90b279bc4080c4b26163cfb5c1dc8a4f$328ca7bdfe3a9cfe6b456ae142f4ee8b0b161c613152a10f77010e7f2fa18729dc67d3a3e9fe6db31fe0ce9e421215e10e671103b172d18d37078b2b784f698a",
+      "registrationTokenHash": "032e0f39d6551c2d4ebef24069efaf20d55b3523ae343650dfcc33743994439f",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:52:51.066Z",
+      "expiresAt": 1797079971066
     }
   ]
 }
