@@ -6254,6 +6254,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:55:52.174Z",
       "expiresAt": 1797083752174
+    },
+    {
+      "id": "94941070-dfc7-4269-80eb-bdb608f86fc5",
+      "firstName": "Ome",
+      "lastName": "Ukiri",
+      "fullName": "Ome Ukiri",
+      "email": "omeukiri18@gmail.com",
+      "phone": "+23408139187448",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ukiri",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$efd014d1fd13244cfbfa449eebf9c85f$5b5f33c1993575c81623f734358103f11e2827bb173dfb31ff773918b51ab6ee4295674d94409b8d21987191b750fa65f414eac7f0e9931b8ed2cd4740c69500",
+      "registrationTokenHash": "68dea86fb3323f4152152f7ca66c9ad56c7941e366790bc38decf27f68314dd0",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:55:59.559Z",
+      "expiresAt": 1797083759559
     }
   ]
 }
