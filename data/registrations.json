@@ -7947,6 +7947,23 @@
       "paymentId": "mt_1797015052168_38b9b5e05b93d167",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T18:50:53.401Z"
+    },
+    {
+      "id": "c4a6c7e8-4afb-4c3d-b2a1-3aca44209c9e",
+      "firstName": "Jago",
+      "lastName": "Money",
+      "fullName": "Jago Money",
+      "email": "jagohoney475@gmail.com",
+      "phone": "+23408078678862",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "jago",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$3803c82a4819730cfbf752dd223d4c92$2c823c9f5757205ebdb6e38e46f94615cd628cef08546b01d00e1d774136bdf4d996ebf9b4afb44fb75095b44f15da6e5a24160087363110b76e1e8106adc0bf",
+      "registrationTokenHash": "f1d0c9e8f247a81155595723e9a84dbd7ce55bd5d9abc1f461f8c3a7826187d5",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:00:01.163Z",
+      "expiresAt": 1797102001163
     }
   ]
 }
