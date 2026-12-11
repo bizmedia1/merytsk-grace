@@ -2291,6 +2291,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:50:11.933Z",
       "expiresAt": 1797069011933
+    },
+    {
+      "id": "53936a4d-5c33-46a9-a80e-87670bb04346",
+      "firstName": "Fizzy",
+      "lastName": "Ayomi",
+      "fullName": "Fizzy Ayomi",
+      "email": "fizzyayomi@gmail.com",
+      "phone": "+23408065395575",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "fizzyx",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$6dc99db36174fb6d4fd7f1f6bae12511$4c9b287b2fc71a554b65d373cac531d46260f91f2a62f2388ffd9627ed188a452d48d7c0325b71dabe31c40909c88ce56eb78ffe4cb31f316eaa34fe74ce9c5e",
+      "registrationTokenHash": "dadc28367a71a8c96668a30cfccab45e21c2bce895847fa034eb593afd5108f4",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:50:18.412Z",
+      "expiresAt": 1797069018412
     }
   ]
 }
