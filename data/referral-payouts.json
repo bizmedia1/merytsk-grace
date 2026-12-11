@@ -136,8 +136,9 @@
       "bank": "OPay",
       "accountNumber": "9114376217",
       "accountName": "Zainab Ayomide Muritala",
-      "status": "Pending",
-      "createdAt": "2026-12-11T08:56:19.697Z"
+      "status": "Approved",
+      "createdAt": "2026-12-11T08:56:19.697Z",
+      "processedAt": "2026-12-11T09:07:15.573Z"
     }
   ]
 }
