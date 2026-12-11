@@ -7665,6 +7665,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T17:41:35.188Z",
       "expiresAt": 1797097295188
+    },
+    {
+      "id": "f82b9284-cd37-4a5f-a008-3f4a2b81e03f",
+      "firstName": "Emmanuel",
+      "lastName": "Moraine",
+      "fullName": "Emmanuel Moraine",
+      "email": "pinkeygift99@gmail.com",
+      "phone": "+23409131326892",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gift",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$9cc316f0a069275fce85f7621a953d7a$bed4b1428218085096eb125a816382d35fa5170cac597553c1ea21e99b49dad0c8b9b39955aa31ee51f606e77425b6962f337d3f5b0b5c083b5e39b307a3b937",
+      "registrationTokenHash": "a445acbf8f181d6973b57ab5a4233e64d4ce2d99a524cf0a299fcc248ae814fc",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:54:26.965Z",
+      "expiresAt": 1797098066965
     }
   ]
 }
