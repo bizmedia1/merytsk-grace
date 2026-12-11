@@ -5776,6 +5776,23 @@
       "paymentId": "mt_1796994200398_7bb78a3a3b0fcca0",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:03:23.153Z"
+    },
+    {
+      "id": "ff3ba21c-0542-443b-980e-cb71f8ae7278",
+      "firstName": "Samuel",
+      "lastName": "Blessing",
+      "fullName": "Samuel Blessing",
+      "email": "maber9714@gmail.com",
+      "phone": "+23407042693734",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Blessing",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$cb73c6c1e079e701c2bcf2e7a94908b6$e4db4dd0b5c92c436bdd194c02100ebc33c8ce6cf38a053aee88db7438c7b4a1c45f9944e94c14a333a8794566e4aa1353b52ce3b3da05586033ab3801d9c380",
+      "registrationTokenHash": "bff7cedbaa05bc8b0a67e2bf75b016764c42ca62f478d70a959f1133a3525635",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:06:40.196Z",
+      "expiresAt": 1797080800196
     }
   ]
 }
