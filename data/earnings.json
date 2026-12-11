@@ -755,10 +755,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-11T10:20:10.839Z"
+        },
+        {
+          "id": "earn_upload_1797020654671_texxn18nst",
+          "reference": "upload_2026-12-11_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-11T20:24:14.609Z"
         }
       ],
-      "total": 4280,
-      "updatedAt": "2026-12-11T10:20:10.839Z"
+      "total": 5370,
+      "updatedAt": "2026-12-11T20:24:14.609Z"
     },
     "mt_user_1796985979230_721b40e0ff22": {
       "transactions": [
