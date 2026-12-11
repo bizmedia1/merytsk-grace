@@ -1351,10 +1351,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-11T12:36:36.050Z"
+        },
+        {
+          "id": "earn_upload_1796992615394_z58apx8gom",
+          "reference": "upload_2026-12-11_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-11T12:36:56.439Z"
         }
       ],
-      "total": 3190,
-      "updatedAt": "2026-12-11T12:36:36.050Z"
+      "total": 4280,
+      "updatedAt": "2026-12-11T12:36:56.439Z"
     },
     "mt_user_1796992183838_0e578496dc33": {
       "transactions": [
@@ -1373,10 +1381,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-11T12:36:56.192Z"
+        },
+        {
+          "id": "earn_upload_1796992628745_gcmosmh1an",
+          "reference": "upload_2026-12-11_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-11T12:37:09.200Z"
         }
       ],
-      "total": 2180,
-      "updatedAt": "2026-12-11T12:36:56.192Z"
+      "total": 3270,
+      "updatedAt": "2026-12-11T12:37:09.200Z"
     }
   }
 }
