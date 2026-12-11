@@ -2800,6 +2800,23 @@
       "paymentId": "mt_1796986189853_81690473d47117fd",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:49:52.496Z"
+    },
+    {
+      "id": "bb787ec7-9f23-49e3-bb7f-11112aa6489b",
+      "firstName": "Ade",
+      "lastName": "Olami",
+      "fullName": "Ade Olami",
+      "email": "eritunmise562@gmail.com",
+      "phone": "+23409163414944",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ademi",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$bb2a5c6fdb3d127c5800a411c54deb4d$b5d5182e72f5940689d4fc26f02a133fb284ceb6a0304c769b045c147b4ed4659d620926c3f3aeef0eeb3e3819d8dd70ff99abfdbedf585e3fc628d1478b33da",
+      "registrationTokenHash": "857b38030bd1e94bf377fb64002964dbbd271f2c2f6dfad511e7bcf13e9541cc",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:54:02.602Z",
+      "expiresAt": 1797072842602
     }
   ]
 }
