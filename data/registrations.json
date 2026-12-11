@@ -5105,6 +5105,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:15:02.845Z",
       "expiresAt": 1797077702845
+    },
+    {
+      "id": "f2c709f8-c1df-4815-8509-aa52c928d652",
+      "firstName": "Oluwatosin",
+      "lastName": "Isreal",
+      "fullName": "Oluwatosin Isreal",
+      "email": "billytolley2342@gmail.com",
+      "phone": "+23408052189459",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Oluwatosin",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$dc673449f8c1b57c668e47d13095f480$af87167e523e37fa979dbe4448a9e68b461fb97cfbb31efd0170637e1dd7698aa232a33725850d181649996f44db60958b4d630782517a16ef5c44cb9938fde2",
+      "registrationTokenHash": "2a8c2ba50fe989f133bc85ea5769fa997120901ba7269c70072e5762cf22e820",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:15:13.423Z",
+      "expiresAt": 1797077713423
     }
   ]
 }
