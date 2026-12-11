@@ -8793,6 +8793,23 @@
       "paymentId": "mt_1797026394710_c04092b63fe572c6",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-11T21:59:55.600Z"
+    },
+    {
+      "id": "870dfcf9-307f-4b8c-90bd-3ccdd83fa882",
+      "firstName": "Iweka",
+      "lastName": "Joy",
+      "fullName": "Iweka Joy",
+      "email": "iwekajoy51@gmail.com",
+      "phone": "+23408146830031",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "joy001",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$c0e1bcb0d71eeeabd98b9b9e917ffbb2$9468c3c45bcd84ee64ddb68de57cc94f4144fc8e0b77e4886dec20cc86e8cbf65f1fef246c4c29d63a0d146a4d79a810f156c31eae8212c520bea94659bddf37",
+      "registrationTokenHash": "b835d2d59ccb03ef9a0b206d0ed4d924fd44ef43a19fa7eb7c897af6812cd071",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:03:47.834Z",
+      "expiresAt": 1797113027834
     }
   ]
 }
