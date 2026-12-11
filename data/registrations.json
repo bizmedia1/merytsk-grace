@@ -2236,6 +2236,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:45:02.964Z",
       "activatedAt": "2026-12-11T09:46:15.990Z"
+    },
+    {
+      "id": "3f6adb16-cd5f-475d-834d-0347477684de",
+      "firstName": "Oluyide",
+      "lastName": "Bright",
+      "fullName": "Oluyide Bright",
+      "email": "brightoluyide@gmail.com",
+      "phone": "+23408111935790",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Boss",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$b534c8ab3f24e81227ebd547a1226aca$11d2db0724d10f5f3c354531c836781715a31b7ae24a5494eb4ae046bb71c2448e9afd3e1af6a20bb30d0e01b62ee9cc379f2d84a00525010ba66f60ae77f802",
+      "registrationTokenHash": "43857c080d140e7d0d3ed084f6051b68d67091885cca8a50b19cd327f7e78cb3",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:47:17.896Z",
+      "expiresAt": 1797068837896
     }
   ]
 }
