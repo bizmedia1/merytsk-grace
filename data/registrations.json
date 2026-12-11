@@ -6710,6 +6710,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:33:38.218Z",
       "expiresAt": 1797086018218
+    },
+    {
+      "id": "091e4aad-a164-413c-9c8a-bd93e09c03f6",
+      "firstName": "Eniola",
+      "lastName": "Olubuade",
+      "fullName": "Eniola Olubuade",
+      "email": "sikemiokedara@gmail.com",
+      "phone": "+23408126992640",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ennymama",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$fca390a261f7e0eab389e4204e831941$e019f3f4b4896b521af73409f0e55c7323cd0c63737d63b5d7791764e5e82d7c0569e9e80838757e113480fd54bd25cd85d17cc504e9c113658447c03fd505e5",
+      "registrationTokenHash": "815095874c7df67097fd1baaf346f463281246ac20abaff2bcd89640afe53133",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:33:48.689Z",
+      "expiresAt": 1797086028689
     }
   ]
 }
