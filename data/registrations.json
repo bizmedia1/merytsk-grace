@@ -3502,6 +3502,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:19:27.907Z",
       "expiresAt": 1797074367907
+    },
+    {
+      "id": "7150c28c-ec70-4ffb-bec2-08f616089365",
+      "firstName": "Olatunde",
+      "lastName": "Tosin",
+      "fullName": "Olatunde Tosin",
+      "email": "oluwatosinolaniyi894@gmail.com",
+      "phone": "+23407043693973",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Prophet285",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$46e755eafd3fde888daa2133b4b45fcf$15b61e5c67775bf0c051251a946f2c8b9b0635f92a19a5f46d03addaa431d03db2cfb592f74619f74bba946379ca0a8a21add917952c541deeafa079f35dc5f1",
+      "registrationTokenHash": "47a79ab543306213b33cda64fa2cec72afab11e80100dc586d0571ac23b9fe91",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:19:33.387Z",
+      "expiresAt": 1797074373387
     }
   ]
 }
