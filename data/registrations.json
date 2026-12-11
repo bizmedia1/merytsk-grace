@@ -6512,10 +6512,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T14:07:21.882Z",
       "expiresAt": 1797084441882,
-      "selectedPackage": "master",
-      "paymentId": "mt_1796998063861_890f4cc7e256f566",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1796998097657_8ae454d18032017e",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T14:07:45.061Z"
+      "updatedAt": "2026-12-11T14:08:19.052Z"
     }
   ]
 }
