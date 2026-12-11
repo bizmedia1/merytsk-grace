@@ -5458,10 +5458,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T12:35:21.302Z",
       "expiresAt": 1797078921302,
-      "selectedPackage": "trial",
-      "paymentId": "mt_1796993040813_b2bde3ac1dda5551",
+      "selectedPackage": "creator",
+      "paymentId": "mt_1796993048728_c774d747f7f59e3f",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T12:44:02.390Z"
+      "updatedAt": "2026-12-11T12:44:10.268Z"
     },
     {
       "id": "2b164d04-790c-4cc7-b670-470566d905b0",
