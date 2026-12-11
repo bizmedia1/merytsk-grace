@@ -1532,6 +1532,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:35:56.610Z",
       "expiresAt": 1797064556610
+    },
+    {
+      "id": "ca45801d-139d-44f8-8998-487afa2cab82",
+      "firstName": "Selifat",
+      "lastName": "Eniola",
+      "fullName": "Selifat Eniola",
+      "email": "akinradewoselifat01@gmail.com",
+      "phone": "+23409161255231",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Eniola",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$3000ecb2a81e16e0497352224ef99fd7$47bdf3a84958d294b5d2d6583d2f067352266789a94b94992579b40aab9aa380d06eb400b5da77309639e5ef41e28e35047ed8c1910fe32697b0295acfc6c78e",
+      "registrationTokenHash": "aa07f203038efd3a01cbca88a92f25cfd45c7af9d44f322ad145f8b14c31a243",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:37:08.198Z",
+      "expiresAt": 1797064628198
     }
   ]
 }
