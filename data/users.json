@@ -879,6 +879,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T11:57:44.979Z",
       "activatedAt": "2026-12-11T12:01:26.312Z"
+    },
+    {
+      "id": "mt_user_1796990722621_fa30ed7f8c1a",
+      "firstName": "Fathia",
+      "lastName": "Olawumi",
+      "fullName": "Fathia Olawumi",
+      "name": "Fathia Olawumi",
+      "email": "dollarzluxury12@gmail.com",
+      "phone": "+23408107864160",
+      "username": "Fathia123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$271734ed8ac31c1179f5610cd2176e17$cf44e9a9738521e95b7e71e940c685621be6f0af23135f37bf2f9c9ed16bc06e6c881c83fd9f6bfc71c4e2709969867133db339a6badba6593e02a147e558003",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796990320880_a4636693510df0e2",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T11:57:23.629Z",
+      "activatedAt": "2026-12-11T12:05:22.621Z"
     }
   ]
 }
