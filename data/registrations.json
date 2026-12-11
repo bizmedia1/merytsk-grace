@@ -1241,6 +1241,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:16:59.501Z",
       "expiresAt": 1797063419501
+    },
+    {
+      "id": "68bdff8a-70cb-4b3e-acf3-f36203b2779f",
+      "firstName": "Owolabi",
+      "lastName": "Deborah",
+      "fullName": "Owolabi Deborah",
+      "email": "deborahowolabi062@gmail.com",
+      "phone": "+23408083718014",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Debbydarby",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$9234203a0cd8b071aa0619199d77d029$62632e478ad2ca4d007cba6def9c0db2100135d753a1b6ead8b1d78db70aad206ebf517e121e945b786dc0ea98b7822bf8bfa61090bbf73d2f0d1d370c614ea8",
+      "registrationTokenHash": "b5c26df836915abbc4a78931a294392d00b7abdbe2de87d80b522e6e22a7ee29",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:18:06.051Z",
+      "expiresAt": 1797063486051
     }
   ]
 }
