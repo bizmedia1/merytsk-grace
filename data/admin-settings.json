@@ -1,9 +1,9 @@
 {
   "paymentMethods": {
-    "dynamicPaga": true,
+    "dynamicPaga": false,
     "virtualPaga": false,
     "dynamicPalmpay": false,
-    "movantraCheckout": false
+    "movantraCheckout": true
   },
   "accountDetails": {},
   "activationFees": {
