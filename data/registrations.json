@@ -2617,6 +2617,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:39:34.793Z",
       "expiresAt": 1797071974793
+    },
+    {
+      "id": "a8248afa-4940-41f8-85a2-4c42cb546396",
+      "firstName": "Coach",
+      "lastName": "Dimma",
+      "fullName": "Coach Dimma",
+      "email": "enochchidinma1@gmail.com",
+      "phone": "+23409167047821",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "coachDimma",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$6c1779628553d708fa67c6a746c4b141$35f0ae264c924bfaa76af04c437c46421c84f855d44b5e84c8e4199f922f11c5285bf2f367412a2161540a5363d637d88edab7bc9afdbfcf1e58a27988b9a4c9",
+      "registrationTokenHash": "ad98879292d09fc9b77e335940d1ac663aa85270a2b4a44dfca6496da3e60f6e",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:39:38.164Z",
+      "expiresAt": 1797071978164
     }
   ]
 }
