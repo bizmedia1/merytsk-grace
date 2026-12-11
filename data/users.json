@@ -1419,6 +1419,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-11T21:02:08.017Z",
       "activatedAt": "2026-12-11T21:06:09.102Z"
+    },
+    {
+      "id": "mt_user_1797025743817_f8193d4177d5",
+      "firstName": "Faith",
+      "lastName": "Akinyomi",
+      "fullName": "Faith Akinyomi",
+      "name": "Faith Akinyomi",
+      "email": "abimbolaakinyomi5@gmail.com",
+      "phone": "+23407032896124",
+      "username": "Faith12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9bcac791b3ee09db5a23a361abf55cca$5759b7359604139136d93b1270ec54fddd87839d8f6cc03cf69effc10680f97c3314486bb8031f22d84cbc911bc9e7ea42d26b9918edf5ca495a28b19f98b049",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797025644509_88ef378294e70b21",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-11T21:46:50.957Z",
+      "activatedAt": "2026-12-11T21:49:03.817Z"
     }
   ]
 }
