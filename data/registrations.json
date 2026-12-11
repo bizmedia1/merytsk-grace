@@ -5289,6 +5289,23 @@
       "paymentId": "mt_1796991668634_45916e72c9b0d9d0",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:21:09.572Z"
+    },
+    {
+      "id": "b9ea9c10-857a-4b6b-9531-f95024f920c8",
+      "firstName": "Alex",
+      "lastName": "Favour",
+      "fullName": "Alex Favour",
+      "email": "favouregharevba379@gmail.com",
+      "phone": "+23408074388407",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sunflower",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$edabe956fad82ec27a1bb99bef0c70d7$1bcd9e83691f1ad53cdada5279955525a765fb60b4cdefe80051ea411695457e7231537ec95caec7d34129f32b38cc203af285bf84f5d4c61da23c44f35e6f65",
+      "registrationTokenHash": "62b5a8d38badeceabf13fa56906c7ef39969d0e84c0d01b8fe8c56b48a3e69cc",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:22:59.065Z",
+      "expiresAt": 1797078179065
     }
   ]
 }
