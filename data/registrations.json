@@ -8031,6 +8031,23 @@
       "paymentId": "mt_1797016021400_4c1f03bc538e10d2",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T19:07:02.825Z"
+    },
+    {
+      "id": "b3182357-dc04-487f-af59-c60628b46c33",
+      "firstName": "Ochuko",
+      "lastName": "Endurance",
+      "fullName": "Ochuko Endurance",
+      "email": "ochukoendurance1@gmail.com",
+      "phone": "+23408078859263",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "End80",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$4a47c63219fa10cff3faf70a765fcaab$c47d52dcc1f08c746e73508d495d6c9d88ff95c21e93da8b8a3cd465a9ef99fd582ddb0614589a1be04d2af155818e2d8ac7d444be1976a368392b421b0ef7eb",
+      "registrationTokenHash": "fc7b7020613653d028ffc5e54b976967e0c23e651ceadf9c731ac2a6678a67f4",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:11:18.538Z",
+      "expiresAt": 1797102678538
     }
   ]
 }
