@@ -4827,6 +4827,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:04:38.705Z",
       "expiresAt": 1797077078705
+    },
+    {
+      "id": "90db9cb6-ce29-4ad0-b854-5d47d77009be",
+      "firstName": "Omonigho",
+      "lastName": "Marvellous",
+      "fullName": "Omonigho Marvellous",
+      "email": "omonighomarvellous22@gmail.com",
+      "phone": "+23407040427920",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "prisha",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$94f35bd6817fa56cfb6ab6be151fa823$b8f98ac7e7604707bb51061817e96a2f853641db6f292c84ecc3dc9eabcebde09ab596930dc255e626ef0e9810bd4ecfb48c96882441835c09b70ef9e10c3375",
+      "registrationTokenHash": "ea0490ced527f0afc1d7ea959a5a001f11a97332f8bf0562b49cf6bfa093cde3",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:04:50.509Z",
+      "expiresAt": 1797077090509
     }
   ]
 }
