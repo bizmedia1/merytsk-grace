@@ -7861,12 +7861,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "ac366fd57bc490c158333567a90e997c2b4e050d59543d41fc6ea2bd7345eeda",
       "activation": true,
       "createdAt": "2026-12-11T12:39:13.819Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T13:09:13.000Z"
+      "activationExpiresAt": "2026-12-11T13:09:13.000Z",
+      "supersededAt": "2026-12-11T12:42:48.036Z"
     },
     {
       "id": "mt_1796992818173_fbc5a90bba7e06cb",
@@ -7989,6 +7990,36 @@
       "createdAt": "2026-12-11T12:42:16.512Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T13:12:16.000Z"
+    },
+    {
+      "id": "mt_1796992967117_98a74aaf9298129c",
+      "registrationId": "789ed134-bb26-48c2-84d4-494807758da1",
+      "reference": "mt_1796992967117_bcd4836a6f",
+      "customerName": "Oyoh Kehinde",
+      "firstName": "Oyoh",
+      "lastName": "Kehinde",
+      "email": "oyohkehinde@gmail.com",
+      "phone": "+23407046550054",
+      "username": "FENDEX",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0d1ea86f443a5c889169a54cd0210edf$354bd120a1f7fa35aea632d0ceb6a2ec827e58565b8161121e6c9809e59211f677e7cf328f17aedb9ac99241966f1fe40b6df4adf8e2a35fac8fe94920b96bde",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1525493704",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "48c27086f84488e587167e6df1cdc0d30c711b24af603327749b67b108355ba1",
+      "activation": true,
+      "createdAt": "2026-12-11T12:42:48.036Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T13:12:47.000Z"
     }
   ]
 }
