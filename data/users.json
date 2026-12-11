@@ -1359,6 +1359,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T16:26:21.649Z",
       "activatedAt": "2026-12-11T16:28:03.255Z"
+    },
+    {
+      "id": "mt_user_1797008658259_8fa02d02f483",
+      "firstName": "Nifemi",
+      "lastName": "Korede",
+      "fullName": "Nifemi Korede",
+      "name": "Nifemi Korede",
+      "email": "aremuakorede209@gmail.com",
+      "phone": "+23409117696741",
+      "username": "Nifemixx",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0e3e79707acde9c09c0ef492bdeec3b9$d381b91fd77740efc7804bfaa3618d24ca05ef8f7f641f4f7b1e889e0c105e4983e1d460cbbfcb81a2144c70deaf5e8fd8ce99f4d17d04c9071a6782532d7124",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797008579333_cf6c23aaf7a4c56d",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T17:02:50.989Z",
+      "activatedAt": "2026-12-11T17:04:18.259Z"
     }
   ]
 }
