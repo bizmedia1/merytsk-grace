@@ -799,6 +799,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T11:08:36.819Z",
       "activatedAt": "2026-12-11T11:18:41.978Z"
+    },
+    {
+      "id": "mt_user_1796988005401_215f49d2cf07",
+      "firstName": "John",
+      "lastName": "Chinese",
+      "fullName": "John Chinese",
+      "name": "John Chinese",
+      "email": "johnchinese070765@gmail.com",
+      "phone": "+23409011702025",
+      "username": "Chinese3",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$019800deee16af1085ce64cfa57294b3$f153163ecb211b0de2ef149472bd27297652857711382d1af3f12f19b39ca9f8aa426e86aeb296971fb05d0d26d37b3159a86473308183cae5e5c504243a1ff5",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1796987682359_f73ca40d351ada37",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-11T11:06:37.927Z",
+      "activatedAt": "2026-12-11T11:20:05.401Z"
     }
   ]
 }
