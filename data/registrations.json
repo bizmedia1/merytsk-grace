@@ -3693,6 +3693,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:20:56.656Z",
       "expiresAt": 1797074456656
+    },
+    {
+      "id": "8c017d80-69a0-41a0-af12-d9d1c87e1db4",
+      "firstName": "Gift",
+      "lastName": "Gift",
+      "fullName": "Gift Gift",
+      "email": "giftg9387@gmail.com",
+      "phone": "+23409168534233",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "giftlove",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$485fe7b2494db9893ed9761246478bc6$47f354b3786c08160f4bc1c13ddde804e4e42d2615ca5e947bd484e7d1a3a18cad31ff99900125a1ca38c53444f6475e4f53039a34164f941e1b3ee1b7fba4e9",
+      "registrationTokenHash": "46a1b90c2ff1a4881ef9a215f1ea5ea08c65717f19039f1839948b902c1561f1",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:21:35.885Z",
+      "expiresAt": 1797074495885
     }
   ]
 }
