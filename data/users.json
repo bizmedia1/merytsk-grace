@@ -779,6 +779,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-11T11:08:14.101Z",
       "activatedAt": "2026-12-11T11:14:29.683Z"
+    },
+    {
+      "id": "mt_user_1796987921978_8fdfb4f7ef98",
+      "firstName": "Imoleayo",
+      "lastName": "Al-ameen",
+      "fullName": "Imoleayo Al-ameen",
+      "name": "Imoleayo Al-ameen",
+      "email": "olukogadoyin@gmail.com",
+      "phone": "+23408050259800",
+      "username": "Ashake",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$daf1221550968ffb9727d4b2cc4e33c5$508b35c8fa97290700750cf7cae859cfa896786ce4f2799f1201de2a6fbfd753caf55458b110c0e7fa6d565627cbf064c597c6d3851afecfdde2f394b289b3ce",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796987796045_fb6541f488e5f00e",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T11:08:36.819Z",
+      "activatedAt": "2026-12-11T11:18:41.978Z"
     }
   ]
 }
