@@ -5143,6 +5143,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:15:52.945Z",
       "expiresAt": 1797077752945
+    },
+    {
+      "id": "64269681-8f0f-4867-8408-49c2fb5685aa",
+      "firstName": "Gabriella",
+      "lastName": "Eze",
+      "fullName": "Gabriella Eze",
+      "email": "ezegabriella640@gmail.com",
+      "phone": "+23408141837413",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ella",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$62f9c287a78883212d0408ef8beaefe1$70a596322910fa1b987ad68277d31f18161533bbcf72e7492ea20c7fe97fa53cf30c8c4cc45dab8e6369d4361f2a33fdff28f04c46c36e6f5aa6dc9d32659844",
+      "registrationTokenHash": "bfa16d94a21e49f84fe56ea83216957f286f864cc818a09a04ed6e74ed419629",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:16:04.947Z",
+      "expiresAt": 1797077764947
     }
   ]
 }
