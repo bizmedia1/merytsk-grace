@@ -8103,6 +8103,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:29:52.856Z",
       "expiresAt": 1797103792856
+    },
+    {
+      "id": "e33faffb-307c-4a4c-93d3-300c5a7da79f",
+      "firstName": "Semilore",
+      "lastName": "Mary",
+      "fullName": "Semilore Mary",
+      "email": "semilorem7@gmail.com",
+      "phone": "+23409164125096",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "SEMMY",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$df483bab5cd8c4b4af5967d5e6043c49$69599c2c6e8df0fe68b93ce9bbeae6d0ab30f40bfcf352f02f5cc365f8d8e2d1a6b6fe3b43352b6c7e39b23923c552cdab7d196e6635c12b77bcdc20c5935f87",
+      "registrationTokenHash": "79536af3b993dfcf06e7d82a5cf995e9268687ddd4596356c419dffa311aea24",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:31:08.118Z",
+      "expiresAt": 1797103868118
     }
   ]
 }
