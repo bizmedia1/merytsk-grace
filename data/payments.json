@@ -1343,12 +1343,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "93c4cd091315ad3414144476a300c64d0f4b45fed751602d9a24da9d74f7d2dd",
       "activation": true,
       "createdAt": "2026-12-10T22:18:29.994Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-10T22:48:29.000Z"
+      "activationExpiresAt": "2026-12-10T22:48:29.000Z",
+      "supersededAt": "2026-12-11T09:52:18.830Z"
     },
     {
       "id": "mt_1796941262571_e0e0d988720bcd63",
@@ -3256,6 +3257,36 @@
       "createdAt": "2026-12-11T09:50:23.339Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T10:20:23.000Z"
+    },
+    {
+      "id": "mt_1796982737551_52b0dd5f54b5ecca",
+      "registrationId": "153423a7-c77d-47df-998f-d0bea9f3e357",
+      "reference": "mt_1796982737551_a611be5e86",
+      "customerName": "Winnie Winifred",
+      "firstName": "Winnie",
+      "lastName": "Winifred",
+      "email": "justindogan82@gmail.com",
+      "phone": "+23408147684214",
+      "username": "Winifred",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$71e6679f6e06c395b082dc5d78cca688$bc15624c809444a43a50ca73c35d2a5e597edb96d5e5fd7cc28d2731c857efbb19b5fcec3dc375c3809ef8b405ed5afccad2247882c1dc5d4ca6efc4b73684fc",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0766503980",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "9e64059be41183e016641029a62538c742c9268732306f639b3341c78c8aaa8a",
+      "activation": true,
+      "createdAt": "2026-12-11T09:52:18.830Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T10:22:18.000Z"
     }
   ]
 }
