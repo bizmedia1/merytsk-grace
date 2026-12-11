@@ -5381,6 +5381,36 @@
       "createdAt": "2026-12-11T11:26:27.058Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:56:26.000Z"
+    },
+    {
+      "id": "mt_1796988473135_3841f99938693b0c",
+      "registrationId": "8a35a663-6256-46ed-adc9-e8f1edea3436",
+      "reference": "mt_1796988473135_32d0ad6734",
+      "customerName": "Favour Chukwu",
+      "firstName": "Favour",
+      "lastName": "Chukwu",
+      "email": "loval4737@gmail.com",
+      "phone": "+23408101394075",
+      "username": "lovalova",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6a9b0b3eadc232be21c82e0e03c38b61$d6a84457622ede0c0c43d28fd57fc27024a4a91e8a1f4160d155a025e6a14145587810b083bc839c3e6cc23cb4cdf92f7507c0dbbed3cc6a788a5e3657c6a9f9",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1170140972",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "8ce81a607aa0be5c93d99f5376bd600298f2293607a28316a336eaa4158452c0",
+      "activation": true,
+      "createdAt": "2026-12-11T11:27:54.284Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:57:54.000Z"
     }
   ]
 }
