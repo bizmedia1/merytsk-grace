@@ -8552,6 +8552,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T21:12:42.006Z",
       "expiresAt": 1797109962006
+    },
+    {
+      "id": "9637ff81-bb20-4507-8790-206499e921bc",
+      "firstName": "Ayomide",
+      "lastName": "Amosu",
+      "fullName": "Ayomide Amosu",
+      "email": "ayomidehorpeyemy04@gmail.com",
+      "phone": "+23408087091378",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayomide04",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$979c4299eeb2a6d9f9b08521bf67c56c$ee1befa6ac59584386ff63546a40f70fb633e135a5e7a62f70789ce804a659118b33988ac7f23ffdb25fbb2ed3f986e51c49f92db3bce540825d9dfec982631c",
+      "registrationTokenHash": "a68a9497945e946c3c950fd01d41cd5edd3e6175c80fbf1d57b7e18f7faa13dc",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:20:02.474Z",
+      "expiresAt": 1797110402474
     }
   ]
 }
