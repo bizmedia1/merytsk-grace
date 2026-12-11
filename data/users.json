@@ -1239,6 +1239,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-11T13:58:28.708Z",
       "activatedAt": "2026-12-11T14:03:51.535Z"
+    },
+    {
+      "id": "mt_user_1797002221580_506946a66c5d",
+      "firstName": "Ajifa",
+      "lastName": "Achile",
+      "fullName": "Ajifa Achile",
+      "name": "Ajifa Achile",
+      "email": "ajifaachile8@gmail.com",
+      "phone": "+23408056493795",
+      "username": "Ajifa30",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d25a3cc6ae3e21094e5384b186671464$f44074ac14c205d3c2b35f8f28d7afd2716dc4de1dfc39a0a5a828178f568e4dab889b1cc8e72783d3790133f06b9528acc0d99de6fbdbd934294428ae76fdd5",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797002112300_6c890b9dc18310e9",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-11T14:19:34.800Z",
+      "activatedAt": "2026-12-11T15:17:01.580Z"
     }
   ]
 }
