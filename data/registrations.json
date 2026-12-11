@@ -3959,6 +3959,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:29:10.152Z",
       "expiresAt": 1797074950152
+    },
+    {
+      "id": "6f46d4a1-2194-4fdb-a480-11230c4a70cd",
+      "firstName": "Rejoice",
+      "lastName": "Chieloka",
+      "fullName": "Rejoice Chieloka",
+      "email": "alumonarejoicechiamaka@gmail.com",
+      "phone": "+23409079925476",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "decker",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$4025c493c783af672ca9d27812e0ca47$ae12b67a1b25889b9e9f585b2a8bb86c97fbf1f6c9cce982bf810005252cfb7fab2ab202cb90edf77d0f94a4d7939da8c26919f73e77581920a1ba1e8ad6fc55",
+      "registrationTokenHash": "d057def744326ac96b5b376f5afa7da5c2e7c3abdcc75af0c6a79ea270eb1d0f",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:29:30.129Z",
+      "expiresAt": 1797074970129
     }
   ]
 }
