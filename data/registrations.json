@@ -1775,6 +1775,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:49:27.067Z",
       "expiresAt": 1797065367067
+    },
+    {
+      "id": "1732cab4-6bd7-4583-9777-8449b62c10f9",
+      "firstName": "Sukurat",
+      "lastName": "Akande",
+      "fullName": "Sukurat Akande",
+      "email": "akande65@gmail.com",
+      "phone": "+23409156025390",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mimisola",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$d66a64af0207256bcb8906cbdb9425ea$f00405389ed90db31afa4ed5486f826f2868773fb4f8d57c88f3332ea51ae4e0b7a3df782a222ac03e0f3240b43bd46edf03bc411329f422060cd6b27ccb47dd",
+      "registrationTokenHash": "c995a9a64a5935dd19d4b8d0c2d5dd105f77d0aca4c1a3d4e86c94c1f3332bdf",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:49:44.013Z",
+      "expiresAt": 1797065384013
     }
   ]
 }
