@@ -6275,6 +6275,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:55:59.559Z",
       "expiresAt": 1797083759559
+    },
+    {
+      "id": "ef058f16-0ba4-4a1e-9dfc-8c4e6b70f91e",
+      "firstName": "Okechukwu",
+      "lastName": "Princess",
+      "fullName": "Okechukwu Princess",
+      "email": "op632951@gmail.com",
+      "phone": "+23409131179206",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "okechukwu",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$106763d879ab577ba3524d863266505a$4b251b28ea223c316a89943cb27157b35fec323b88236b6ef5c2af7355bf4c9ffb93f88806317a34f8edf18c1825a630046db3d6dc9b26a661549b5f4163829c",
+      "registrationTokenHash": "5643b0215b2cc4c0994f6a0e87ecec5701d9a4ef3a4411e622219f2d23ad8432",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:58:21.158Z",
+      "expiresAt": 1797083901158
     }
   ]
 }
