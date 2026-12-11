@@ -5565,6 +5565,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:46:42.812Z",
       "expiresAt": 1797079602812
+    },
+    {
+      "id": "c9ad471a-8531-4df9-9149-8d0bed032717",
+      "firstName": "Issy",
+      "lastName": "Paul",
+      "fullName": "Issy Paul",
+      "email": "issypaul46@gmail.com",
+      "phone": "+23408132919481",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Issy46",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$006e790d351d98b736598e720b4c4cee$0957761680348063e1ce2879b1e84cc99425d8a2a5c260e2db9067028c5e3d29f5b51a223597b6ff785822a8c3839c9d1edf46216e0932348014223c79922d5d",
+      "registrationTokenHash": "cab3751b38a540fb5f98ba878689c78af4700e04247ae2c973b98b699b7078a8",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:47:22.094Z",
+      "expiresAt": 1797079642094
     }
   ]
 }
