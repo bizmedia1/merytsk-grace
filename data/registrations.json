@@ -4935,6 +4935,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:07:28.174Z",
       "expiresAt": 1797077248174
+    },
+    {
+      "id": "726b446d-f791-486d-986e-56188bb1416b",
+      "firstName": "Gbemisola",
+      "lastName": "Ajoke",
+      "fullName": "Gbemisola Ajoke",
+      "email": "fagbemigbemisola706@gmail.com",
+      "phone": "+23408117457584",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gbemisola1",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$0aa6f3164baa10dfb99a8e789f9626e8$e3664f165acef17ca96b9c40216f13f9c101aa77a1c296beac0048b8c8012a6c04877c2b8927974a4c5059df9f0416a80692d8e7707889fd6c11966bf0f2ce73",
+      "registrationTokenHash": "e8879baf84db49e4a7fbe532716ff001870597307387cfb6e8708bce79429b95",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:07:40.898Z",
+      "expiresAt": 1797077260898
     }
   ]
 }
