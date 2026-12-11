@@ -7462,6 +7462,23 @@
       "paymentId": "mt_1797007857489_6a8081fd1300d0aa",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T16:50:58.790Z"
+    },
+    {
+      "id": "996125fe-3fe9-433a-8252-a39f23ff56b2",
+      "firstName": "Ikharehon",
+      "lastName": "Favour",
+      "fullName": "Ikharehon Favour",
+      "email": "jjohnlucky92@gmail.com",
+      "phone": "+23408159479676",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "favourblac",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$7acfeac3f2fecaca4e32fa29989a72a4$64eef872e0c69cc40206d3429e8816044b213036789eda8985ad714971421987233730e89c196e0e6e42f4e376640f7e5e7e9eb263d14b01d6e149caa2b40f6e",
+      "registrationTokenHash": "b93feb93d4f33d001ebbda4fc537f8468106a2852d896b2ab732c87c5ec95ddc",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:54:36.185Z",
+      "expiresAt": 1797094476185
     }
   ]
 }
