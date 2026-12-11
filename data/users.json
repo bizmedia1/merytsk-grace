@@ -579,6 +579,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T08:48:31.632Z",
       "activatedAt": "2026-12-11T08:50:16.142Z"
+    },
+    {
+      "id": "mt_user_1796979201097_4c0d196b0185",
+      "firstName": "Oluwa",
+      "lastName": "Nisola",
+      "fullName": "Oluwa Nisola",
+      "name": "Oluwa Nisola",
+      "email": "adeoyeadijat911@gmail.com",
+      "phone": "+23409054494743",
+      "username": "Haramiide1",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6d2f544d7889086c06f6e01e20cb0aa3$c0650d61eff92157ec8060b0118d99e947d6fefac30012f8af82f96879a71ecd05ba365eb993c1f0233ebe50a3181909b4052708bbbb281004cc9b24c5af993c",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796979147415_8e333e6a06319e88",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T08:52:21.829Z",
+      "activatedAt": "2026-12-11T08:53:21.097Z"
     }
   ]
 }
