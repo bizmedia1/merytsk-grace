@@ -6132,6 +6132,23 @@
       "paymentId": "mt_1796996637239_ec3be368bb612c83",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:43:58.743Z"
+    },
+    {
+      "id": "1661f7c9-78df-4c10-90c7-412978d32676",
+      "firstName": "Ola",
+      "lastName": "Jummy",
+      "fullName": "Ola Jummy",
+      "email": "olanrewajuzainab971@gmail.com",
+      "phone": "+23408053018184",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ola12",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$2d154c4ea8eaeaf3dd2d5e0fbb7b6e81$36a4cca76560828c9d38bf2b0ba74206453128fabda10c08546b2a1591a5bd073f6350abbc6775f4d4dc4fc9ac2c5dc77d1647790a744dfb6f808654f3d5cd0f",
+      "registrationTokenHash": "075103cf094f7af651dcf81d892b5cc4bd8d69bbe4a7c5e5dda7e03a3bbe3e6a",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:46:58.095Z",
+      "expiresAt": 1797083218095
     }
   ]
 }
