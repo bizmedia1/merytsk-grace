@@ -3058,13 +3058,14 @@
       "referredBy": "Queen01",
       "passwordHash": "scrypt$5ebc6104bbd1c861623a5840eb887486$c90633af5aee96cdd4a0df5efc4880027d60e60728a55bdb14e62dd1715164a70514310ef2dc93f95d5259c4d4c48864b6784469f886df1ac557aef9278a177f",
       "registrationTokenHash": "fb3c39e9726fe84be0aba169c921caaae8e29618cf7f7ef9865932285d37eeba",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-11T11:08:14.101Z",
       "expiresAt": 1797073694101,
       "selectedPackage": "trial",
       "paymentId": "mt_1796987515677_9e655677e5b65d82",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T11:11:57.097Z"
+      "updatedAt": "2026-12-11T11:11:57.097Z",
+      "activatedAt": "2026-12-11T11:14:29.683Z"
     },
     {
       "id": "482e7a43-2162-493d-9e51-5e28d93922c1",
@@ -3403,6 +3404,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:13:49.540Z",
       "expiresAt": 1797074029540
+    },
+    {
+      "id": "4c248855-b350-4cd2-910f-fcfa7250ee4f",
+      "firstName": "Abakhe",
+      "lastName": "Dasola",
+      "fullName": "Abakhe Dasola",
+      "email": "omowumizainab816@gmail.com",
+      "phone": "+23409036831252",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Dasola123",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$202296789d463021ca54731993c03419$3e177517ad4ce35acf9bed9d551b5ccbfb5cb4b3070fbc508746e3018cd5eb653793c0470a6393d7d3465963023a0920e0d9a56204545155fda6c2cf8199610a",
+      "registrationTokenHash": "7f5211085a686d8a21a2302841a2cb3e1f56f16fe2bd9abe157ff0aecfbabd44",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:14:30.761Z",
+      "expiresAt": 1797074070761
     }
   ]
 }
