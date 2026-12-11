@@ -1093,6 +1093,23 @@
       "paymentId": "mt_1796975243316_8fb166ece47281d2",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T07:47:24.925Z"
+    },
+    {
+      "id": "16a0ee70-3ba9-4f4c-afb7-fb12db71a70a",
+      "firstName": "Rita",
+      "lastName": "Richard",
+      "fullName": "Rita Richard",
+      "email": "ochuwarita38@gmail.com",
+      "phone": "+23409030400417",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Riri",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$81e5d48c50acbf8cc21f56343050de7d$a48ad6ecdd9f30ecf48c49186f6699784b3c0569a0990586d0e212651b5dec4528b8b841fec7ca14cccffb07c20d7190477422416811c36a7b2f18bb964c08a7",
+      "registrationTokenHash": "ff55681f260ee7742531c3f2d20631668dd6e1a64ef25507b287f16e40694bc3",
+      "status": "pending",
+      "createdAt": "2026-12-11T07:49:18.871Z",
+      "expiresAt": 1797061758871
     }
   ]
 }
