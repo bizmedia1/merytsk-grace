@@ -7360,6 +7360,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T16:20:57.621Z",
       "expiresAt": 1797092457621
+    },
+    {
+      "id": "3bf1b6a8-3228-47ce-878d-a67ab48111d8",
+      "firstName": "Abubakar",
+      "lastName": "Bawa",
+      "fullName": "Abubakar Bawa",
+      "email": "abubakarbawa0811@gmail.com",
+      "phone": "+23408119010144",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bawa",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$3f132a054b2b18d21b28a1f04c6efd0c$dca7a471833c5655bcdfaeba07b97af9cd448eab9a7b85496870ae82d291c2f77e477675b6ffa9110e6f5b4395851d85c64c17551c6e87cc3677f7b972292d69",
+      "registrationTokenHash": "101380a8c56f6c071bddbfcee6330ab2adc6285727f73723eafea3b5d40c8556",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:22:13.050Z",
+      "expiresAt": 1797092533050
     }
   ]
 }
