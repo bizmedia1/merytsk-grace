@@ -2241,6 +2241,36 @@
       "createdAt": "2026-12-11T08:36:46.175Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T09:06:45.000Z"
+    },
+    {
+      "id": "mt_1796978221141_4587f0068d8780a8",
+      "registrationId": "3839c8d0-8dbd-49cd-a008-4fadf6653a8f",
+      "reference": "mt_1796978221141_6088ace65f",
+      "customerName": "Arike Ade",
+      "firstName": "Arike",
+      "lastName": "Ade",
+      "email": "akamedawn194@gmail.com",
+      "phone": "+23407085567739",
+      "username": "mamacita",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$af783ebecfe5bb3966b95ff5a09f84d8$b10e57aa5dc26accb2d9a1aaa42dc47db38ab366de27157f6e68c586e3020809e8cfb5442d04f36421850625cdbffb22cf476d9df837ea0314471ec62804abe8",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2926841772",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "1f13ab19637b696b4d4072fcb3adf5080368eb795c8d08fb1488c9869ee27739",
+      "activation": true,
+      "createdAt": "2026-12-11T08:37:02.443Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T09:07:02.000Z"
     }
   ]
 }
