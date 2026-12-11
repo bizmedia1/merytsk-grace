@@ -5046,12 +5046,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "dadd3354a6b3bbee6f24fd3ffaaa54be07cb7fea22edde71250e39604c42d18a",
       "activation": true,
       "createdAt": "2026-12-11T11:20:32.223Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T11:50:32.000Z"
+      "activationExpiresAt": "2026-12-11T11:50:32.000Z",
+      "supersededAt": "2026-12-11T12:33:43.835Z"
     },
     {
       "id": "mt_1796988034226_2dd9b09209e8c381",
@@ -7613,6 +7614,36 @@
       "createdAt": "2026-12-11T12:33:11.508Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T13:03:10.000Z"
+    },
+    {
+      "id": "mt_1796992422629_b35b905abb817131",
+      "registrationId": "2bb5d0cb-e472-41b8-afc8-9f43444ac9d6",
+      "reference": "mt_1796992422629_fbee931f0a",
+      "customerName": "Raheem Islamiyyah",
+      "firstName": "Raheem",
+      "lastName": "Islamiyyah",
+      "email": "ayomideajolayo23@gmail.com",
+      "phone": "+23409057781093",
+      "username": "Ajolayo",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$55bfb5317e3f8ed781cc1a983ebfd68b$afcd08131bf60e7e9fb33adbec4a982a81e10841a228142720ecb02d8a7da2777f4901c8255db5aabffc2703654b14a645f1137db8d12e26f19139dfeb7daeea",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3814768160",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "7567ad9c088e00ebde1218d8bc65d1718719a43ddd2cb3190e0ed3321a54fceb",
+      "activation": true,
+      "createdAt": "2026-12-11T12:33:43.835Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T13:03:43.000Z"
     }
   ]
 }
