@@ -9373,6 +9373,36 @@
       "createdAt": "2026-12-11T14:05:37.403Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:35:37.000Z"
+    },
+    {
+      "id": "mt_1796998063861_890f4cc7e256f566",
+      "registrationId": "c78badeb-ff7c-488f-9295-7c3d40647d95",
+      "reference": "mt_1796998063861_14a5caf2b8",
+      "customerName": "Barakat Aliyah",
+      "firstName": "Barakat",
+      "lastName": "Aliyah",
+      "email": "akingbeile@gmail.com",
+      "phone": "+23407086972906",
+      "username": "Barakat",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$51db11d31e1ce675561fa57e9387822a$c1fcc4d2bc14f51571a654251f0908cb3b3b83a273c85da87a2813b994ad18ce86c6db8329ae2b258008f60a7d126d43e8f98f38097be22a26edc7c81d9d6209",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1529114089",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "7c1c527ecb101ec9492c608060d20f3e8feb81e0e0562032745d96ace3d57f71",
+      "activation": true,
+      "createdAt": "2026-12-11T14:07:45.061Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:37:44.000Z"
     }
   ]
 }
