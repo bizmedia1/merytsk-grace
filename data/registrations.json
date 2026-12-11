@@ -7905,6 +7905,23 @@
       "paymentId": "mt_1797014381912_59bfac7521de6404",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T18:39:43.026Z"
+    },
+    {
+      "id": "4c67aaf0-0206-4f3f-95d4-79ae5b014711",
+      "firstName": "Daniel",
+      "lastName": "EKEJI",
+      "fullName": "Daniel EKEJI",
+      "email": "ike721883@gmail.com",
+      "phone": "+23408121282165",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ikechukwu2",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$eddfe7d4a7199b3cfd47f97135dca992$2aadd50b2eab76025c57af4cc0fa1fc6d5ee5c2b47340479af7f14790667993d9fd366d3fb2453c54877cfa8d3d06aa0c5b626b04742bfa9da60500ae8baaef9",
+      "registrationTokenHash": "2f22bcf0380a79a2901c525803f25c9686c304ad8daaece2e380124b3d4eabb5",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:42:42.931Z",
+      "expiresAt": 1797100962931
     }
   ]
 }
