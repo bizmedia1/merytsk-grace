@@ -6904,6 +6904,23 @@
       "paymentId": "mt_1797001190192_cbcb8fba9a45a34f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:59:52.020Z"
+    },
+    {
+      "id": "173965ee-dd87-44f8-9a25-c4972b0626b2",
+      "firstName": "Patrick",
+      "lastName": "Osinachi",
+      "fullName": "Patrick Osinachi",
+      "email": "osinachigracious0@gmail.com",
+      "phone": "+23409066491408",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "sugarblack",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$b03110a96a2e645d9b17073eeefed7c5$7bc4c25a11d273bf9b1ee5f13a8e768672980a5a0873c31ec23dcbe185ddcea53e52a69c3499478de21624238c68f71a9b06a4c3939237293e912742a3afc0b7",
+      "registrationTokenHash": "18233ac9edc51c6c8091f04e5d358bc7dcd23e022beef56c0cce135d4c0a36f7",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:01:50.215Z",
+      "expiresAt": 1797087710215
     }
   ]
 }
