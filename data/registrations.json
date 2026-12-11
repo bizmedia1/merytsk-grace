@@ -3053,6 +3053,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:08:14.101Z",
       "expiresAt": 1797073694101
+    },
+    {
+      "id": "482e7a43-2162-493d-9e51-5e28d93922c1",
+      "firstName": "Imoleayo",
+      "lastName": "Al-ameen",
+      "fullName": "Imoleayo Al-ameen",
+      "email": "olukogadoyin@gmail.com",
+      "phone": "+23408050259800",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ashake",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$daf1221550968ffb9727d4b2cc4e33c5$508b35c8fa97290700750cf7cae859cfa896786ce4f2799f1201de2a6fbfd753caf55458b110c0e7fa6d565627cbf064c597c6d3851afecfdde2f394b289b3ce",
+      "registrationTokenHash": "0148420bbc55956402e4248882063c6abf067e192dc629d829ba7d5b8aaf798b",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:08:36.819Z",
+      "expiresAt": 1797073716819
     }
   ]
 }
