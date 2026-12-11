@@ -7084,12 +7084,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "33cebcceca74dd714aaa77c5a6bea2d45bd4db93330683f4f7839eb632d4a6a9",
       "activation": true,
       "createdAt": "2026-12-11T12:15:41.306Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T12:45:40.000Z"
+      "activationExpiresAt": "2026-12-11T12:45:40.000Z",
+      "supersededAt": "2026-12-11T12:18:27.911Z"
     },
     {
       "id": "mt_1796991393442_7a0734ad1321d9e8",
@@ -7273,6 +7274,36 @@
       "createdAt": "2026-12-11T12:18:00.295Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:47:59.000Z"
+    },
+    {
+      "id": "mt_1796991506830_80c5dc7009220118",
+      "registrationId": "f2c709f8-c1df-4815-8509-aa52c928d652",
+      "reference": "mt_1796991506830_33c2642674",
+      "customerName": "Oluwatosin Isreal",
+      "firstName": "Oluwatosin",
+      "lastName": "Isreal",
+      "email": "billytolley2342@gmail.com",
+      "phone": "+23408052189459",
+      "username": "Oluwatosin",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$dc673449f8c1b57c668e47d13095f480$af87167e523e37fa979dbe4448a9e68b461fb97cfbb31efd0170637e1dd7698aa232a33725850d181649996f44db60958b4d630782517a16ef5c44cb9938fde2",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0779558153",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "b5c560aac2aca86cdd252eba363274a095b25f0fbbd3c2ea6eb9e9b307e35a9b",
+      "activation": true,
+      "createdAt": "2026-12-11T12:18:27.911Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:48:27.000Z"
     }
   ]
 }
