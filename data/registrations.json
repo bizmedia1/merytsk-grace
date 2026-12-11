@@ -7602,10 +7602,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T17:20:49.321Z",
       "expiresAt": 1797096049321,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1797009659499_e26add7fb2ed994f",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797009696288_e28549207089dffc",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T17:21:00.455Z"
+      "updatedAt": "2026-12-11T17:21:37.432Z"
     }
   ]
 }
