@@ -5810,6 +5810,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:10:27.639Z",
       "expiresAt": 1797081027639
+    },
+    {
+      "id": "61e92a5e-b8f7-4b8e-9430-5c2d51060b1b",
+      "firstName": "Olusesi",
+      "lastName": "Esther",
+      "fullName": "Olusesi Esther",
+      "email": "olusesiesther748@gmail.com",
+      "phone": "+23409164729791",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Abosede",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$3e95f9263ebf9dbc00dba3a462863e8c$e0ec80e29b2a050d7f886ba204ca5f655adcf9461bd141c1bfc7ce3c9d86d533abee5d14845a721348583a73852a199a08bac7b555a2be9058793f77492fd3f8",
+      "registrationTokenHash": "080878a3efe035c27750a60e80cec4faa8d49c738b9f0f90799ef2df61d291ce",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:11:28.250Z",
+      "expiresAt": 1797081088250
     }
   ]
 }
