@@ -5844,6 +5844,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:13:10.534Z",
       "expiresAt": 1797081190534
+    },
+    {
+      "id": "be0db5e1-de1a-4565-a758-981961d9cfac",
+      "firstName": "Isaac",
+      "lastName": "Glory",
+      "fullName": "Isaac Glory",
+      "email": "isaacglory512@gmail.com",
+      "phone": "+23409131009593",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Smile123",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$54dba47fc15723f99e4113ed15dfa9a2$b02fb1b4aa70f4fdc53653695a677632642f8069f73de9be5849acf39ce397b743831ed503fe7e8972e04150735c4356d6d287022b87781d212c2a8cf606d84b",
+      "registrationTokenHash": "5ec49b97fb39adc6bc45c4a725d4821911a8da3fdcd70b4805116620a8aa2e0e",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:13:51.970Z",
+      "expiresAt": 1797081231970
     }
   ]
 }
