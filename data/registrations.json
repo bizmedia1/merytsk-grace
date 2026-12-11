@@ -6845,6 +6845,23 @@
       "paymentId": "mt_1797000480253_1cf2152334e3d3da",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:48:02.114Z"
+    },
+    {
+      "id": "2758702f-5530-40fa-9549-dcdf3890d6d4",
+      "firstName": "Omobude",
+      "lastName": "Princess",
+      "fullName": "Omobude Princess",
+      "email": "pr7766111@gmail.com",
+      "phone": "+23409136459252",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "shally",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$792d38aa4165cdfd3237dd5ee9a79da8$12892759b8e23a296814ede0918aa37b1fcaccb604b417ea0ee60e63604ff5b49d6a0e71309a8871b0e5e798d725ac67d16763c920525401ef8132c2c21919f9",
+      "registrationTokenHash": "a29fcc7bea0c9533b8d4df1618fd223704738cea29b458d249f34b488827858d",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:54:10.817Z",
+      "expiresAt": 1797087250817
     }
   ]
 }
