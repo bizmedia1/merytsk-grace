@@ -5161,6 +5161,40 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:16:04.947Z",
       "expiresAt": 1797077764947
+    },
+    {
+      "id": "69e42b8c-6d10-4382-b6ed-eacda55cc685",
+      "firstName": "AKANBI",
+      "lastName": "OMOBOSINUOLA",
+      "fullName": "AKANBI OMOBOSINUOLA",
+      "email": "aomobosinuola@gmail.com",
+      "phone": "+23408154108523",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bossy",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$ed7746b9bf786b48c1e264943ec96033$da3ac83bba7942922478a4313ef5a44b6e88901ddec92c17d85dfa974812d4e10b5a5fe536a602e0353368161d51e6a1ff611f21d4c282dc6a3f4d044680f51d",
+      "registrationTokenHash": "987ac5023bfae37432e0e4c8c968a38a9b79495b7badd01a4a8110c2deac2f6d",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:16:22.068Z",
+      "expiresAt": 1797077782068
+    },
+    {
+      "id": "038dad9d-6a53-4679-8f8a-50db01c111ab",
+      "firstName": "Emmy",
+      "lastName": "Wizzy",
+      "fullName": "Emmy Wizzy",
+      "email": "wizzyikechukwu5@gmail.com",
+      "phone": "+23409053968734",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "wizzy2789",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$a58244432530d1c2e586b6d501ad35e7$d8f63ac14f61f201a21eb6847daabb4f5ec40935702e85005e7b6ea031bc947e1ca26a99bad7b45703d0a74a7217032fe8baab374e12abb65027230dc8d97469",
+      "registrationTokenHash": "c7177f73480a229e8d861fd60680f165cf09c2f94706c0203cdc79bcd746ff08",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:16:26.213Z",
+      "expiresAt": 1797077786213
     }
   ]
 }
