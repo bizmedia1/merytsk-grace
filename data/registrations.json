@@ -6604,6 +6604,23 @@
       "paymentId": "mt_1796999135603_e7c71444ed43d906",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:25:37.675Z"
+    },
+    {
+      "id": "b1d8ef7c-dc03-43a7-8836-28e5623c7c80",
+      "firstName": "Eunice",
+      "lastName": "Adebisi",
+      "fullName": "Eunice Adebisi",
+      "email": "akinladeeunice5@gmail.com",
+      "phone": "+23408162460739",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Eunice93",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$34d9033078db9966ec48a76cd5a89c46$ffaba23d5286d39082daf9ed9aa10ab4cdf0b36be8fcb8559e18b83292b3ce49dc0f69094a7b0ead174876d7080cb25836d04e25b757b2c99d724678a14aafaf",
+      "registrationTokenHash": "fc1a65071b2ee09f148df67b811a4696e5d504986e86569b9557a2b80228f223",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:26:02.304Z",
+      "expiresAt": 1797085562304
     }
   ]
 }
