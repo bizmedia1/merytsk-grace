@@ -3361,6 +3361,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:13:20.414Z",
       "expiresAt": 1797074000414
+    },
+    {
+      "id": "ea3c99ee-983f-4818-b406-77b61dfae818",
+      "firstName": "Ifeyinwa",
+      "lastName": "Orji",
+      "fullName": "Ifeyinwa Orji",
+      "email": "ifeyinwaorji662@gmail.com",
+      "phone": "+23407046068166",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ifeyinwaor",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$590162efb73ecd3b8c65004acac10434$e1017dac4fc62f8b16ad6438fa6a2705bc3d6abc67740b35f8b5d635563dbea8b002bd1b0688b0e3b6dd2936e32158afda2e3767bc8327231f15de59c51fba1a",
+      "registrationTokenHash": "0c9bd6dd59e467340191eaf6448d525ddf8fb0fa82bf5f728f7a22215a740523",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:13:38.148Z",
+      "expiresAt": 1797074018148
     }
   ]
 }
