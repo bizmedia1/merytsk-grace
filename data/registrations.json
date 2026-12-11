@@ -6254,10 +6254,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T13:55:52.174Z",
       "expiresAt": 1797083752174,
-      "selectedPackage": "director",
-      "paymentId": "mt_1796997367378_cb9692f39f1b03dd",
+      "selectedPackage": "master",
+      "paymentId": "mt_1796997397046_2baa519fdb852faa",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T13:56:08.839Z"
+      "updatedAt": "2026-12-11T13:56:38.013Z"
     },
     {
       "id": "94941070-dfc7-4269-80eb-bdb608f86fc5",
