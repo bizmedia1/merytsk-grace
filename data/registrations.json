@@ -4733,6 +4733,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:00:59.450Z",
       "expiresAt": 1797076859450
+    },
+    {
+      "id": "fa76c0aa-944a-409e-91d2-75e8af500d76",
+      "firstName": "Theresa",
+      "lastName": "Nwaituen",
+      "fullName": "Theresa Nwaituen",
+      "email": "theresanwaituen@gmail.com",
+      "phone": "+23409067107664",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "theresa",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$e7666746ab9f0214109a2d34015e6e6a$b5dab19e4f89860aa4d9f096ecc00897bc20b4e8ea45a008fa960d6563af32a7a05ae727e6f2e7f87b0bfc09d389d453b0493c11377eaf3e1809cd52d1540cfa",
+      "registrationTokenHash": "368b8c029aa2d1cf48721bdbe0a6d375083c5d8291b4f1e7cc63f33e84e3dfa8",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:01:07.355Z",
+      "expiresAt": 1797076867355
     }
   ]
 }
