@@ -1647,6 +1647,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:43:20.907Z",
       "expiresAt": 1797065000907
+    },
+    {
+      "id": "7b569ec6-941e-49ad-981f-8ceb8a9163c4",
+      "firstName": "Precious",
+      "lastName": "Atang",
+      "fullName": "Precious Atang",
+      "email": "preciousatang17@gmail.com",
+      "phone": "+23409160670814",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nira",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$baa9a600f2717cd38fe719dac272aa65$912158f49aa3e30ab78d0d31b8661d53d762b17996d2a93b739951442c2e69aff17eedcd4e391547f151ee2a60745ec89dd0001200d75d976b9e275269323eeb",
+      "registrationTokenHash": "74cb87505d9fb1f3152fbd9e3f87f4a017523bd8d2648d2869b9f564963d0b63",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:44:15.721Z",
+      "expiresAt": 1797065055721
     }
   ]
 }
