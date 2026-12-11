@@ -3061,10 +3061,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T11:08:14.101Z",
       "expiresAt": 1797073694101,
-      "selectedPackage": "trial",
-      "paymentId": "mt_1796987461827_e63d36cf4769d937",
+      "selectedPackage": "creator",
+      "paymentId": "mt_1796987482325_eb5d6f31a0d45692",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T11:11:04.479Z"
+      "updatedAt": "2026-12-11T11:11:23.208Z"
     },
     {
       "id": "482e7a43-2162-493d-9e51-5e28d93922c1",
