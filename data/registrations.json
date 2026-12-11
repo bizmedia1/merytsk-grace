@@ -7279,6 +7279,23 @@
       "paymentId": "mt_1797004931001_76e2492e2f493cd9",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T16:02:12.410Z"
+    },
+    {
+      "id": "e50872b1-2bc3-479f-9445-0cc5fb7b9156",
+      "firstName": "Goodness",
+      "lastName": "Okafor",
+      "fullName": "Goodness Okafor",
+      "email": "goodnessokaforokafor@gmail.com",
+      "phone": "+23408069191538",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "goodness",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$95d298214caf3167dcda1162680b3e8b$0b39020fe0903a1d2896f39afab29f8a5f75b72b6c4d5c5e3650ee6a30d13daf93f0f494234c2b05194436fcc601d12d649a4d45046f482a145d2d7bb195da99",
+      "registrationTokenHash": "6e7df87ff65e583df1800e6a5355d3fa1db9e0a9c4003a6912dee41327030e62",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:05:41.359Z",
+      "expiresAt": 1797091541359
     }
   ]
 }
