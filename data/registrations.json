@@ -5620,6 +5620,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:51:20.162Z",
       "expiresAt": 1797079880162
+    },
+    {
+      "id": "d6c93932-ca59-49fa-9b69-18567fd6ef5e",
+      "firstName": "Sulemon",
+      "lastName": "Abdullah",
+      "fullName": "Sulemon Abdullah",
+      "email": "abdulsulemon76@gmail.com",
+      "phone": "+23409132918974",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "sulemon1",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$a2d92213340789e5994f69a340e44f88$5e2565bf02f2730d8e580f652d53843a46f358e40e5002512fe2863cb87d7200b61ce24bbd6ea7b76c73670da372f8117eab969d3340ae2ab4a24704e90da026",
+      "registrationTokenHash": "e76de4c24d488e30de4feeda8213537a6a89c5c9618384385c49a921d9c2dff3",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:52:20.652Z",
+      "expiresAt": 1797079940652
     }
   ]
 }
