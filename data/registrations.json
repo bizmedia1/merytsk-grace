@@ -5332,6 +5332,23 @@
       "paymentId": "mt_1796991895298_98b3b3ff02e4c29c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:24:56.491Z"
+    },
+    {
+      "id": "a586867d-ca45-4328-ac2c-c3ebf856f946",
+      "firstName": "Esther",
+      "lastName": "Adedeji",
+      "fullName": "Esther Adedeji",
+      "email": "amayahhoert@gmail.com",
+      "phone": "+23409035891766",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "esther",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$3e3a32359c7c130594a21859af468233$33a4fdf28d9aec1df52657a56e04d59cb7cfa19a2eb2d1872ccb8a66b20d7864024cfa1e5715d4acd5a41f52e59112bfd5dca3ce9a82d188bbfecdb7d48583fe",
+      "registrationTokenHash": "6951622c3718f4c89fd1e3bfb2d15317749efa15eaf2a704e3a6588a260dd285",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:26:28.834Z",
+      "expiresAt": 1797078388834
     }
   ]
 }
