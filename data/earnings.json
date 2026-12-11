@@ -1389,10 +1389,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-11T12:37:09.200Z"
+        },
+        {
+          "id": "earn_recommendation_1796992645419_umds5dl642",
+          "reference": "recommendation_2026-12-11_2026-12-11-product-183-163",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-11T12:37:25.977Z"
         }
       ],
-      "total": 3270,
-      "updatedAt": "2026-12-11T12:37:09.200Z"
+      "total": 4320,
+      "updatedAt": "2026-12-11T12:37:25.977Z"
     }
   }
 }
