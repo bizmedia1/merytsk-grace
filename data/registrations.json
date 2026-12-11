@@ -4115,6 +4115,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:33:56.717Z",
       "expiresAt": 1797075236717
+    },
+    {
+      "id": "386127d7-6866-43de-8690-aae8e006f96c",
+      "firstName": "Adoghe",
+      "lastName": "Grace",
+      "fullName": "Adoghe Grace",
+      "email": "verifytreasure11@gmail.com",
+      "phone": "+23407070410399",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gracy",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$714b06a6281b47b362563b41b727cb78$0cd279b71c05e224849082a705ba3592f548d954bc6d97ff3a005d720decaaf0745aa6f0c2bf8842ab9834ba37d83e2907ab3554038716190d9f24f30f1fc669",
+      "registrationTokenHash": "bfa6d71c67fb26298e1009e5f82853d1482738a447078f035c2fbc191b26f3ed",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:34:03.683Z",
+      "expiresAt": 1797075243683
     }
   ]
 }
