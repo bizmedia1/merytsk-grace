@@ -2698,6 +2698,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:43:45.568Z",
       "expiresAt": 1797072225568
+    },
+    {
+      "id": "0bd631e7-2a1f-400b-ae99-5608570601a5",
+      "firstName": "Akanni",
+      "lastName": "Toheebat",
+      "fullName": "Akanni Toheebat",
+      "email": "akannimoyosore08@gmail.com",
+      "phone": "+23408101940783",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mide",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$00616eceb99ba2022374eaf8e1b9b197$60184b87edde2d6851913cbd20ac76e5ecbe47f27a9813bbeacae5281ac50bb8fdb3870c2d690065e18b25a276d4f08c48189e51b6c3b5c8c1969968034e8194",
+      "registrationTokenHash": "063e6b77b17d5c3cd09d37be32f078dacc2ae8552d3d1e791ad57584b9db6abe",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:44:20.784Z",
+      "expiresAt": 1797072260784
     }
   ]
 }
