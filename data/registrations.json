@@ -5582,6 +5582,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:47:22.094Z",
       "expiresAt": 1797079642094
+    },
+    {
+      "id": "8b30ac2b-613f-4e70-8f0c-566e33d30a85",
+      "firstName": "Yekeen",
+      "lastName": "Zainab",
+      "fullName": "Yekeen Zainab",
+      "email": "yekeenzainab018@gmail.com",
+      "phone": "+23408111999969",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayomide",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$0fbe80d4a3bc4126ef8cb9ed4856fc7c$e134a69b35245c52cfa10f8d9e386c6fcd18b30c330bc0fbbb7f5e5778897ffa1dcb3c6d2e7bcf826854d98b3ebebc3111cc3c5d60650740ff13bf648cc4fbb9",
+      "registrationTokenHash": "3d7472b4a53bfd42e22682fd2f51604fdb7e0e12192608710602961ae159dc8a",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:47:29.928Z",
+      "expiresAt": 1797079649928
     }
   ]
 }
