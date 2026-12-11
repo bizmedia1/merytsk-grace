@@ -3425,6 +3425,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:14:30.761Z",
       "expiresAt": 1797074070761
+    },
+    {
+      "id": "8a35a663-6256-46ed-adc9-e8f1edea3436",
+      "firstName": "Favour",
+      "lastName": "Chukwu",
+      "fullName": "Favour Chukwu",
+      "email": "loval4737@gmail.com",
+      "phone": "+23408101394075",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "lovalova",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$6a9b0b3eadc232be21c82e0e03c38b61$d6a84457622ede0c0c43d28fd57fc27024a4a91e8a1f4160d155a025e6a14145587810b083bc839c3e6cc23cb4cdf92f7507c0dbbed3cc6a788a5e3657c6a9f9",
+      "registrationTokenHash": "4afb70b0ecff7b5bf3526fce3a5c9fd7ded66fe9b2aeef515363749115321d2e",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:16:32.568Z",
+      "expiresAt": 1797074192568
     }
   ]
 }
