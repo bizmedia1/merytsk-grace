@@ -11470,6 +11470,36 @@
       "createdAt": "2026-12-11T19:00:22.052Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T19:30:21.000Z"
+    },
+    {
+      "id": "mt_1797015670003_039557cf8a3d3435",
+      "registrationId": "1c449f70-146c-4f6d-b4be-09acf49f82fa",
+      "reference": "mt_1797015670003_c21d7d6d39",
+      "customerName": "NGOZICHUKWU WISDOM",
+      "firstName": "NGOZICHUKWU",
+      "lastName": "WISDOM",
+      "email": "wisdomngozichukwu960@gmail.com",
+      "phone": "+23408166164453",
+      "username": "wizzycruz",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$861bfce6563e9dac76d096f0ee95f5e9$a3ef75a064b4cd4baba00aad43dee03a538bcff59f07054e9ec4362040eb475efcc6a761bdde2106055806dd834db18ecddc9408b7e4ca134424173c57ce323d",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1446026496",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "cbbfb19e857ce900cc438ffe156ad8a8205079544d5b5354bfce1fb1d32e7098",
+      "activation": true,
+      "createdAt": "2026-12-11T19:01:11.568Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T19:31:11.000Z"
     }
   ]
 }
