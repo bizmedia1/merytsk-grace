@@ -1338,6 +1338,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:28:32.195Z",
       "expiresAt": 1797064112195
+    },
+    {
+      "id": "b60c18e1-8e52-4155-ad80-b2f7c147429d",
+      "firstName": "eniola",
+      "lastName": "Nini",
+      "fullName": "eniola Nini",
+      "email": "ayemobola08@gmail.com",
+      "phone": "+23409121170093",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Niniola",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$a61538788dd91eb4eea5325065dfec61$91787192e8afa129211d0ba66670cd031e3ad9614f18387dbec7c3d0d3d906cbae9c5f05cba8dc36bb5af9110520cb3fb83daaeea5863b88ca5931b07ad29fc4",
+      "registrationTokenHash": "3c7d77a768f1402f96d233da3478adb33f1fc2190fe55a70e85164676a557b86",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:28:34.790Z",
+      "expiresAt": 1797064114790
     }
   ]
 }
