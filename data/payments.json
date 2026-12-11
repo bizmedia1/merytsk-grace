@@ -2715,12 +2715,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "b790bd87182a64fc8be4c2db79bcf6af63a834e549b8b48e590dd201b7043db2",
       "activation": true,
       "createdAt": "2026-12-11T08:54:23.958Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T09:24:23.000Z"
+      "activationExpiresAt": "2026-12-11T09:24:23.000Z",
+      "supersededAt": "2026-12-11T10:44:28.503Z"
     },
     {
       "id": "mt_1796979303754_a1a7e5f30d490de6",
@@ -3689,6 +3690,36 @@
       "createdAt": "2026-12-11T10:42:33.960Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:12:33.000Z"
+    },
+    {
+      "id": "mt_1796985867011_d4d02eac2feb3ba5",
+      "registrationId": "0bd631e7-2a1f-400b-ae99-5608570601a5",
+      "reference": "mt_1796985867012_b2f5c5bb76",
+      "customerName": "Akanni Toheebat",
+      "firstName": "Akanni",
+      "lastName": "Toheebat",
+      "email": "akannimoyosore08@gmail.com",
+      "phone": "+23408101940783",
+      "username": "Mide",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$00616eceb99ba2022374eaf8e1b9b197$60184b87edde2d6851913cbd20ac76e5ecbe47f27a9813bbeacae5281ac50bb8fdb3870c2d690065e18b25a276d4f08c48189e51b6c3b5c8c1969968034e8194",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2105805337",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "c1715f74df1fe0b0273beb1d5b429cb8736533b030c238ffdeceb6b0598d1b16",
+      "activation": true,
+      "createdAt": "2026-12-11T10:44:28.503Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:14:27.000Z"
     }
   ]
 }
