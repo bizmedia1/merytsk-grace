@@ -1954,6 +1954,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:57:02.010Z",
       "expiresAt": 1797065822010
+    },
+    {
+      "id": "542cbf09-bf3c-4175-a1b3-c7fcc13a563e",
+      "firstName": "Rufai",
+      "lastName": "Mistura",
+      "fullName": "Rufai Mistura",
+      "email": "rufaimistura33@gmail.com",
+      "phone": "+23409047611651",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Odunayo",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$fc0dfd8983f0208f41aaacfd94a3b74f$9b0fc209cd1059d6ff89a8fb85aa322ed795d5585d681d2aa97579f8c59ba3eb715218991e538b846efe21498d7fb9371b2817ab8331b94ab3cce22fbd655a59",
+      "registrationTokenHash": "a641a4dc9f7c9252ef8365a31ff4d54c8a0e95b3b92dc30b494cdf226263b50a",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:00:43.102Z",
+      "expiresAt": 1797066043102
     }
   ]
 }
