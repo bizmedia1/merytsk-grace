@@ -6765,6 +6765,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:36:07.400Z",
       "expiresAt": 1797086167400
+    },
+    {
+      "id": "08eeb9f8-6436-4bf0-98d9-ebd63a507346",
+      "firstName": "Samuel",
+      "lastName": "Precious",
+      "fullName": "Samuel Precious",
+      "email": "samuelprecious2433@gmail.com",
+      "phone": "+23409067290221",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Precious",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$d13fa53f65647b23722ddfc9962fd85c$29c7a611e6481d19ede931a09efd5314789a59f88c686fff7dbaa04d97c89c5df7f327aebae78168b7aacf1e4bcc088a77af78cd32aa00481c3a65eb7c7dd3e2",
+      "registrationTokenHash": "853246b6e766fbe91cecbd29b147e9c3887316864a2f3ebc4a74c478b359971a",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:36:31.321Z",
+      "expiresAt": 1797086191321
     }
   ]
 }
