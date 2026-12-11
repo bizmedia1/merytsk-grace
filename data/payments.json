@@ -3996,6 +3996,36 @@
       "createdAt": "2026-12-11T11:05:54.958Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:35:54.000Z"
+    },
+    {
+      "id": "mt_1796987162968_29e539cda851e5b6",
+      "registrationId": "129e4a61-4952-4be7-bb02-a30b753e178f",
+      "reference": "mt_1796987162968_32d5402dbd",
+      "customerName": "Eke Louis",
+      "firstName": "Eke",
+      "lastName": "Louis",
+      "email": "ekelouiszi4@gmail.com",
+      "phone": "+23407050441005",
+      "username": "louiszi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$09bbdb289215f69aa3bc9861bf292e91$5a188fba4a601daacc3a9b2c9b5399c7785104225065e8b35915e7567982776337b7e210a3c18116cccd25d5c0909ce34268ad63afad2c44ed39b23690b94cdb",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0360252796",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "7a4e04655c0fead974acd38ecf83e27318a86b987e70327a0a5ef4c5dfefa218",
+      "activation": true,
+      "createdAt": "2026-12-11T11:06:05.029Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:36:04.000Z"
     }
   ]
 }
