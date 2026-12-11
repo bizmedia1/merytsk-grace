@@ -3593,9 +3593,13 @@
       "referredBy": "netife",
       "passwordHash": "scrypt$959358b013b7b78a98a17486a2d411d2$d571bc2c4f423c99853482bca074048d14b780846c7ae1f1c22711ce089129e1d9201c7da565d4a699e63f0b27c602cd2ed985ffe28fe747ebc1ae3c4b1561bd",
       "registrationTokenHash": "78cf1c05e5b33f11c640971f9b6b11b2d282ca090046ea627e2263be9d1b4d47",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-11T11:20:17.106Z",
-      "expiresAt": 1797074417106
+      "expiresAt": 1797074417106,
+      "selectedPackage": "director",
+      "paymentId": "mt_1796988034226_2dd9b09209e8c381",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-11T11:20:35.051Z"
     },
     {
       "id": "27cc7349-2527-47f5-8544-057e3f234262",
@@ -3613,6 +3617,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:20:26.463Z",
       "expiresAt": 1797074426463
+    },
+    {
+      "id": "7e5850b7-8504-4f94-8e4e-caad15cc27ec",
+      "firstName": "Cynthia",
+      "lastName": "Nwokogba",
+      "fullName": "Cynthia Nwokogba",
+      "email": "cynthianwokogba08@gmail.com",
+      "phone": "+23408060471059",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Amarachi",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$8dd1aee8570d8714972856c08f8a04cb$5751f0d5bd16f84d56e2a620c130e9d9d2a338706e0853be69edc58d8a9c41ec3a498927b4da73853ffe89878b03fb42cbf32360dead36dfa43caa530794e7f1",
+      "registrationTokenHash": "d6781702d7c3b7fb6168426ee20810e2ae0fed43bc0b8fa73f59de19dd3a3183",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:20:38.167Z",
+      "expiresAt": 1797074438167
     }
   ]
 }
