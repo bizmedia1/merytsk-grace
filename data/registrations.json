@@ -3268,6 +3268,23 @@
       "paymentId": "mt_1796987475482_47d7f36eadb82d76",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:11:17.575Z"
+    },
+    {
+      "id": "71dd2148-39af-453a-96c3-77e4afb2aa73",
+      "firstName": "Akanbi",
+      "lastName": "Omowunmi",
+      "fullName": "Akanbi Omowunmi",
+      "email": "omowunmiamokeee@gmail.com",
+      "phone": "+23408142303662",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Amoke123",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$56433f106aaa3d5ba09460ded95a1a3f$a5f155bf482c000466a4de0b57960da0266af1857a89cd342af4ecdd723e79c0a933629b961a60926e0f6e5c45bed46de9b68942fa3315d159167cf7e170ec8d",
+      "registrationTokenHash": "8836d3be1c75001135f7b8fc6462d60a42e8ec2bb92a8d3adf1a759fc0156cc6",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:11:52.229Z",
+      "expiresAt": 1797073912229
     }
   ]
 }
