@@ -1174,6 +1174,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:11:10.449Z",
       "expiresAt": 1797063070449
+    },
+    {
+      "id": "07ddaf84-81d9-45a0-9744-fc10fefb9067",
+      "firstName": "Nkechi",
+      "lastName": "Chioma",
+      "fullName": "Nkechi Chioma",
+      "email": "adewumiaduke57@gmail.com",
+      "phone": "+23407072517495",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chioma12",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$ad5b97a496e4449aeaebeeac5fc4f3c4$3d6b432a2829b392fdf5e63d38895fc532e984da19b22dc81809a38d58d83a2a048a54b053675da21fdb265e0a54a977c69352e6fd8573d5aca353e5d49d03b5",
+      "registrationTokenHash": "c78fae78bba8656c715e4d2c2d580f5e1a3e914e4ab24892da570ae5ad7e0d62",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:11:25.172Z",
+      "expiresAt": 1797063085172
     }
   ]
 }
