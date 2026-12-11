@@ -3845,6 +3845,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:24:09.466Z",
       "expiresAt": 1797074649466
+    },
+    {
+      "id": "23d77e96-07dc-48ba-a611-3b6315d01fbc",
+      "firstName": "Nifemi",
+      "lastName": "Esther",
+      "fullName": "Nifemi Esther",
+      "email": "omobewajiolajide@gmail.com",
+      "phone": "+23408167382168",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nifemi",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$0d25b575f37243c316d6ae6f6e368b2d$f37d3f323792fd43d429c1f6f9a1094a5d69ef4b1e381c663f2c88c21c967f3b92aa2927dc690a4674a9270c1ddf582f5a6fe701680421e311facca3d7ce831a",
+      "registrationTokenHash": "32443156d14df773a070d26a2fb8236ea2aaafb0060af8a942e4679267585fa5",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:24:54.908Z",
+      "expiresAt": 1797074694908
     }
   ]
 }
