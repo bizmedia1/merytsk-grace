@@ -2395,12 +2395,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1510000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "3bb56d9a99946fbd3f94f32a23dc106a401faa1cb38343a9871dccbef195c08b",
       "activation": true,
       "createdAt": "2026-12-11T08:44:35.655Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T09:14:35.000Z"
+      "activationExpiresAt": "2026-12-11T09:14:35.000Z",
+      "supersededAt": "2026-12-11T08:46:27.734Z"
     },
     {
       "id": "mt_1796978706408_017b318c4c70134d",
@@ -2431,6 +2432,36 @@
       "createdAt": "2026-12-11T08:45:07.663Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T09:15:07.000Z"
+    },
+    {
+      "id": "mt_1796978786378_7a33d83cb62c8bf0",
+      "registrationId": "7b569ec6-941e-49ad-981f-8ceb8a9163c4",
+      "reference": "mt_1796978786378_d3511e2eeb",
+      "customerName": "Precious Atang",
+      "firstName": "Precious",
+      "lastName": "Atang",
+      "email": "preciousatang17@gmail.com",
+      "phone": "+23409160670814",
+      "username": "Nira",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$baa9a600f2717cd38fe719dac272aa65$912158f49aa3e30ab78d0d31b8661d53d762b17996d2a93b739951442c2e69aff17eedcd4e391547f151ee2a60745ec89dd0001200d75d976b9e275269323eeb",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1984632117",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "3a18af98c7988e5cbe5be5b7323992d1ee326abf045be0244c44b30705c06362",
+      "activation": true,
+      "createdAt": "2026-12-11T08:46:27.734Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T09:16:27.000Z"
     }
   ]
 }
