@@ -1448,6 +1448,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:31:45.477Z",
       "expiresAt": 1797064305477
+    },
+    {
+      "id": "12b9ae91-b1ec-4e52-bfdb-a4e12122c93d",
+      "firstName": "Olarewaju",
+      "lastName": "Peace",
+      "fullName": "Olarewaju Peace",
+      "email": "olarewajuadunni28@gmail.com",
+      "phone": "+23408074271135",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Peace09",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$3a94b5d8bd0fdd98c2db1d428860b16c$a6d9b80ebebc23d4eade231b4b65c6cb0983ee95ba9c814eebca7987454f508c5d5994def598953afd53d9ab7153163e934b91ca905f8b9a336d0fbf6ab6f21c",
+      "registrationTokenHash": "fd43f9cd7e55753f106699a195ad700229252179fde3be798e77e3da96a53648",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:32:37.927Z",
+      "expiresAt": 1797064357927
     }
   ]
 }
