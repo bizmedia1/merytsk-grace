@@ -3845,10 +3845,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T11:24:09.466Z",
       "expiresAt": 1797074649466,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1796988326422_fc8bf0326fedfab6",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1796988385833_723d67d895069836",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T11:25:27.896Z"
+      "updatedAt": "2026-12-11T11:26:27.058Z"
     },
     {
       "id": "23d77e96-07dc-48ba-a611-3b6315d01fbc",
