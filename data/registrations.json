@@ -3137,6 +3137,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:09:22.154Z",
       "expiresAt": 1797073762154
+    },
+    {
+      "id": "342b8eb3-a5fa-467d-9964-f27768faa650",
+      "firstName": "Uchenna",
+      "lastName": "Onuwa",
+      "fullName": "Uchenna Onuwa",
+      "email": "onuwauchenna466@gmail.com",
+      "phone": "+23408067574303",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Megauser",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$0a840e6d40e9175bb94970bf0ca98584$d2d4c98ca20d18f47dc95516a67d7bffc9648c6d44708e8b747df207e73ad4765afe83150221cf873f828fd4f526351681a9854d623cffd8c67c52be5c6272e6",
+      "registrationTokenHash": "2d57b550cd403489eb48aec4ddb96c5cb72277e372ab5040314310372200bd9e",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:09:51.147Z",
+      "expiresAt": 1797073791147
     }
   ]
 }
