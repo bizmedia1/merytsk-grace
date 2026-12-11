@@ -2880,6 +2880,23 @@
       "paymentId": "mt_1796986854290_80023e20821d604b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:00:56.058Z"
+    },
+    {
+      "id": "df41678e-1c09-45fa-b136-67f4d45e5fd1",
+      "firstName": "Adebayo",
+      "lastName": "Muizat",
+      "fullName": "Adebayo Muizat",
+      "email": "adebayomuizat86@gmail.com",
+      "phone": "+23407033123019",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Arinola",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$3aa9dbc64898abb525a57021b50925e7$23d42c45e4b1da4c4164515e7008ca1ed70cd71f95bd384f0dff93cd7c3d2a8fc6e3ffe95455807f47c0e19c76ab930c4ff4b050aa6f5596662343ab5e8159e7",
+      "registrationTokenHash": "79b20dc95ad8d77b90330a3c192783a5f2d62d521a9650e70c75855ffe77a5a8",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:02:53.720Z",
+      "expiresAt": 1797073373720
     }
   ]
 }
