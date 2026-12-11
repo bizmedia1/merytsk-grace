@@ -4389,12 +4389,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "3407b76808487ef7fab5f2c2212bbbb25e9233f8309804a5a973b120e2f51e0d",
       "activation": true,
       "createdAt": "2026-12-11T11:10:16.383Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T11:40:15.000Z"
+      "activationExpiresAt": "2026-12-11T11:40:15.000Z",
+      "supersededAt": "2026-12-11T11:35:25.497Z"
     },
     {
       "id": "mt_1796987425482_b6ac03e7b470ad37",
@@ -5682,6 +5683,36 @@
       "createdAt": "2026-12-11T11:35:06.547Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:05:05.000Z"
+    },
+    {
+      "id": "mt_1796988923489_95b140938320fc7a",
+      "registrationId": "84ff7a61-3892-4ae5-8fd1-36a8a88ea6bd",
+      "reference": "mt_1796988923489_97d856fda6",
+      "customerName": "Egbejimi oluwasola Titilayo",
+      "firstName": "Egbejimi oluwasola",
+      "lastName": "Titilayo",
+      "email": "sholartitilayo@gmail.com",
+      "phone": "+23408089534474",
+      "username": "layourmee",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2a545c28eb15a9afc2fd3ec43865b215$b2a29de86ab42d7a9a34bf035ffeb5e5bad48b2cdf1ba6546232ee0f5c0bd0c3a697a6860231ca023d6ff9da63f2c6566642ebf174ac31e6079a5ca74909f6a3",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2981975379",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "3674af0501094ef87dde9514e33d1f5e1c9586626afee417226ed67a1240d48a",
+      "activation": true,
+      "createdAt": "2026-12-11T11:35:25.497Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:05:24.000Z"
     }
   ]
 }
