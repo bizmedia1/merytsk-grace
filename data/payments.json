@@ -4483,6 +4483,36 @@
       "createdAt": "2026-12-11T11:10:49.809Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:40:49.000Z"
+    },
+    {
+      "id": "mt_1796987461827_e63d36cf4769d937",
+      "registrationId": "2db59d43-b91e-4db8-a60e-edf9302a1bdf",
+      "reference": "mt_1796987461827_fc4c3cf4ab",
+      "customerName": "Praise Oluoma",
+      "firstName": "Praise",
+      "lastName": "Oluoma",
+      "email": "quinollie123@gmail.com",
+      "phone": "+23407015387766",
+      "username": "quinollie",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5ebc6104bbd1c861623a5840eb887486$c90633af5aee96cdd4a0df5efc4880027d60e60728a55bdb14e62dd1715164a70514310ef2dc93f95d5259c4d4c48864b6784469f886df1ac557aef9278a177f",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1580374385",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "a1346e169e9d9f0945eeb141d646500935cf48975dacd62dc0bf461db5ae9ec9",
+      "activation": true,
+      "createdAt": "2026-12-11T11:11:04.479Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:41:03.000Z"
     }
   ]
 }
