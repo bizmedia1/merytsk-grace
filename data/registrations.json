@@ -1072,6 +1072,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T07:44:49.063Z",
       "activatedAt": "2026-12-11T07:45:42.794Z"
+    },
+    {
+      "id": "6a74b6b6-2349-40f0-98b4-a6db43303e6c",
+      "firstName": "Adesina",
+      "lastName": "Mutiyat",
+      "fullName": "Adesina Mutiyat",
+      "email": "iremidepearl893@gmail.com",
+      "phone": "+23409135024702",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "iremide",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$8a1d7c3a64a919ac61f445db4453bfa8$0d2aa1fb795b96820208acc8fb532cc807d6195883a07a94cd57c260536341fa73d940565291ef346506aab6b947f5b19411d4128804e247af1c45860daebf51",
+      "registrationTokenHash": "7e8fdca97576f13659fc99be97f4254b0a3cf4eaab0b3cb3a721cf4d0d78bf48",
+      "status": "pending",
+      "createdAt": "2026-12-11T07:46:51.712Z",
+      "expiresAt": 1797061611712
     }
   ]
 }
