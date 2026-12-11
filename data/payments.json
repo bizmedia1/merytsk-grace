@@ -3474,6 +3474,36 @@
       "createdAt": "2026-12-11T10:19:20.993Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T10:49:20.000Z"
+    },
+    {
+      "id": "mt_1796984756082_98aa882261480708",
+      "registrationId": "6dbb9edb-ff1b-411a-8453-fa7d9ebb86b3",
+      "reference": "mt_1796984756082_ea2d728fff",
+      "customerName": "Khadija Bashir",
+      "firstName": "Khadija",
+      "lastName": "Bashir",
+      "email": "khadijabashir245@gmail.com",
+      "phone": "+23408166708852",
+      "username": "khadijatu",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$eaf8472094159556b064923c4b61c5ce$9d1bf2bd6e5b41e4a205c0d39558d873c617b4b00e3dbb7de6c89424c7b263250087c6c8ccf2870678a787332f8523e47ff2279ba4ed3c138abfa267d6f783c1",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0548224625",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "c4fc0ee2df1d99d2aade567b4807fe467bd5095fe724be1aff9a17da87dfe37e",
+      "activation": true,
+      "createdAt": "2026-12-11T10:25:57.330Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T10:55:57.000Z"
     }
   ]
 }
