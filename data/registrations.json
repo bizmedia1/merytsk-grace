@@ -8810,6 +8810,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T22:03:47.834Z",
       "expiresAt": 1797113027834
+    },
+    {
+      "id": "b8fa6fad-e7f8-42d0-9049-177e287c0953",
+      "firstName": "Dorcas",
+      "lastName": "Light",
+      "fullName": "Dorcas Light",
+      "email": "monystevens5@gmail.com",
+      "phone": "+23409130580651",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Imolayo08",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$54207b40ef316b8031e3656ffbace79c$597c6589ee211280b7e731b45e7ac7aa92b7f32e0329bc388a21ea1a34705dfb7d492b78f1853f7f095cd54d3d519f7211f6118aa7d3cc17c169798f8458fdf3",
+      "registrationTokenHash": "fc08850b8fa7769b5460def269f50e8aade274bff082e70878072d9bb72d6e5c",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:04:09.562Z",
+      "expiresAt": 1797113049562
     }
   ]
 }
