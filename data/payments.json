@@ -6137,12 +6137,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "cf930a5396a04c4067da92aa301c0c8712490914cbeb97035e069d5b7f415b8e",
       "activation": true,
       "createdAt": "2026-12-11T11:50:15.051Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T12:20:14.000Z"
+      "activationExpiresAt": "2026-12-11T12:20:14.000Z",
+      "supersededAt": "2026-12-11T11:52:56.100Z"
     },
     {
       "id": "mt_1796989914376_adef419ecd7127f4",
@@ -6173,6 +6174,36 @@
       "createdAt": "2026-12-11T11:51:55.808Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:21:55.000Z"
+    },
+    {
+      "id": "mt_1796989975231_b3b662b80346261a",
+      "registrationId": "aa70166f-6c77-4281-98d3-ccce06baf9c0",
+      "reference": "mt_1796989975231_1b819cbd03",
+      "customerName": "Okereke Comfort",
+      "firstName": "Okereke",
+      "lastName": "Comfort",
+      "email": "comfortokereke033@gmail.com",
+      "phone": "+23409136712862",
+      "username": "comfort",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$795983ced558bb9b0a819a6fc84f8e2c$b8688f3341d9cf44b72aa250cc47e793859b48dc80e5039ef89d6d46eb0e1c12db874dd1ea425e931a57de8206059a12353b92bab1e10e947e5c9d4313a42a30",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0633782540",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "5a9689b66fdaef03a38626e5820a01aa4dd79592989add56913749912c113fdc",
+      "activation": true,
+      "createdAt": "2026-12-11T11:52:56.100Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:22:55.000Z"
     }
   ]
 }
