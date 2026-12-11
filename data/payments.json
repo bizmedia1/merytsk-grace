@@ -8541,6 +8541,36 @@
       "createdAt": "2026-12-11T13:22:29.725Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T13:52:29.000Z"
+    },
+    {
+      "id": "mt_1796995383659_219d81d75e9c1335",
+      "registrationId": "4a6fd317-af87-46c0-b734-fbd7a53dfa5a",
+      "reference": "mt_1796995383660_9156fcaef3",
+      "customerName": "Linda Mara",
+      "firstName": "Linda",
+      "lastName": "Mara",
+      "email": "lindamara@gmail.com",
+      "phone": "+23408150418376",
+      "username": "mara",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9f5162a2b7be226055d875d09d1c8729$2dd80b92fc2e02f0eba9c500065baec986b005cea26221e77090bd6b887e236db0c2ebc789aaaf119297e4fe15ad7e96cc4bdd80932be8cbcdb2dce8ec5da705",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0277824941",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "fa12acaf3c7dede2ea56e1f81af6fd48452bb6ca901e008c6eecd217a15df707",
+      "activation": true,
+      "createdAt": "2026-12-11T13:23:06.059Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T13:53:04.000Z"
     }
   ]
 }
