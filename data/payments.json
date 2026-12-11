@@ -1898,12 +1898,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "7ef41ce2074ce72695f324c6925a88c2fd7018ba0e974a3883142c5e7ce3abcd",
       "activation": true,
       "createdAt": "2026-12-11T08:16:05.109Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T08:46:04.000Z"
+      "activationExpiresAt": "2026-12-11T08:46:04.000Z",
+      "supersededAt": "2026-12-11T08:18:10.866Z"
     },
     {
       "id": "mt_1796976983236_0dc50ea454a677cc",
@@ -1934,6 +1935,36 @@
       "createdAt": "2026-12-11T08:16:24.290Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T08:46:24.000Z"
+    },
+    {
+      "id": "mt_1796977089608_a4159b840cef2a57",
+      "registrationId": "9b90f754-0aa4-4d11-b7e6-249ff5dda64b",
+      "reference": "mt_1796977089608_b68ce4549d",
+      "customerName": "Edeki Godspower",
+      "firstName": "Edeki",
+      "lastName": "Godspower",
+      "email": "edekigodspower6@gmail.com",
+      "phone": "+23408086935776",
+      "username": "Blessed",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$54f8b6268d66563cf41ed60143392265$b439fd1c4be6d889d2dbcd81e213ae3160669c71a366a8f91d4e9cd051c50c1e791de495c749f4751ceb9d9efe720e69923586fe9da4c2fa0a9ab3a605660732",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2065931284",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "d45f3f559e3424a1c11c7fee7637a3f2d89aee0980443ec5ac03d150779b9ce6",
+      "activation": true,
+      "createdAt": "2026-12-11T08:18:10.866Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T08:48:10.000Z"
     }
   ]
 }
