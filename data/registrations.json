@@ -2372,6 +2372,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:54:42.573Z",
       "expiresAt": 1797069282573
+    },
+    {
+      "id": "33d3cb4f-5c5e-4f32-bdff-198889e36023",
+      "firstName": "Mtomga",
+      "lastName": "Winifred",
+      "fullName": "Mtomga Winifred",
+      "email": "mtomgawinifred43@gmail.com",
+      "phone": "+23408147684214",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Winifred",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$76c4857b9dc155ee1f43183ce9393de6$f68d1698abaa70a5a70670944b6e07d15df35173c4a88121058a21a1c368c8f6a5e67102b7f1b4f2c12e0d9616a6d480c341ff4cf1fac5effa883f2706d4af4e",
+      "registrationTokenHash": "5f18c819c3a47f5e7d385890d46f8827fa9ab679535a869ec7f857c3913c65f4",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:03:08.270Z",
+      "expiresAt": 1797069788270
     }
   ]
 }
