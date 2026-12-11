@@ -2084,9 +2084,13 @@
       "referredBy": "tomilola",
       "passwordHash": "scrypt$85d08ee3d29e3cadc523bb31aa398388$762c73cba58d04290be9f72c1427d6cbce33d36adcc9052b0faba0425a561c8eaf240a2ed8041b7069c489afe589de86b5bc201e5bcb372198081d3c9a5880a4",
       "registrationTokenHash": "c885a35825b5b59843a14cc09880df6be10a2349624cffc8a7e6fe393231de25",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-11T09:37:36.730Z",
-      "expiresAt": 1797068256730
+      "expiresAt": 1797068256730,
+      "selectedPackage": "creator",
+      "paymentId": "mt_1796981888502_09908f8ab31271c2",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-11T09:38:09.639Z"
     },
     {
       "id": "7b47b69b-9274-418b-80fc-9ed19e11211e",
