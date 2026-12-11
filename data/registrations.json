@@ -8921,6 +8921,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T22:22:46.342Z",
       "expiresAt": 1797114166342
+    },
+    {
+      "id": "0fe8ac94-ad27-45b4-baa0-66e2af3b1e68",
+      "firstName": "Chinwendu",
+      "lastName": "Uche",
+      "fullName": "Chinwendu Uche",
+      "email": "chinwendu@www.com",
+      "phone": "+23408069808098",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chinwendu",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$bc35520e9aecc0f2e3b44eae79c7bb99$63d908b18a624eabb3a388ac6cba2374b047d0b284b7c25a96d9071df19468edab83459ada887c49c5b3ca066076b61101376b702a8c1f1847c25e99ffde3c8b",
+      "registrationTokenHash": "8730fcea83f8dda0df62721fc25231b9af7345f968609dee38fbc8ac53e866ee",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:34:27.191Z",
+      "expiresAt": 1797114867191
     }
   ]
 }
