@@ -2963,12 +2963,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "39c8fe703bc1d36d4731f46e02cdb455e3419bfa3044b55331b4b86fd1c617fd",
       "activation": true,
       "createdAt": "2026-12-11T09:38:17.554Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T10:08:17.000Z"
+      "activationExpiresAt": "2026-12-11T10:08:17.000Z",
+      "supersededAt": "2026-12-11T09:48:56.079Z"
     },
     {
       "id": "mt_1796982109441_777895b1e89e6878",
@@ -3190,6 +3191,36 @@
       "createdAt": "2026-12-11T09:48:30.446Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T10:18:30.000Z"
+    },
+    {
+      "id": "mt_1796982535090_dcd444e097f42f2d",
+      "registrationId": "7b47b69b-9274-418b-80fc-9ed19e11211e",
+      "reference": "mt_1796982535090_84e79f479f",
+      "customerName": "Chukwuebuka Collins",
+      "firstName": "Chukwuebuka",
+      "lastName": "Collins",
+      "email": "ebukagaxa@gmail.com",
+      "phone": "+23408130092602",
+      "username": "GAXA",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a5166739412ad6e396236710c954c9bc$505bbe7e54f7c2096ce50a960302dccafc869ec259739e8749228bbe7e8a5fe07e02ae30669379a2597a7bd091b86233549260e954089272f1110d1143b0d34f",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3578560712",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "e6b63a6cb46410fd0428a80cd3ddbc19c634d5953e1c854ae0f06824622663f3",
+      "activation": true,
+      "createdAt": "2026-12-11T09:48:56.079Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T10:18:55.000Z"
     }
   ]
 }
