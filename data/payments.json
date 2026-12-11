@@ -10097,12 +10097,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1510000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "e04f4bfab1c34c4081e1514e704da077e8b79bd403c995212c91b364fcd48970",
       "activation": true,
       "createdAt": "2026-12-11T15:10:15.249Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T15:40:15.000Z"
+      "activationExpiresAt": "2026-12-11T15:40:15.000Z",
+      "supersededAt": "2026-12-11T15:44:51.884Z"
     },
     {
       "id": "mt_1797002103606_f59390de097939a4",
@@ -10359,6 +10360,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 10000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797003890554_c6d0428a3462c78c",
+      "registrationId": "b1d8ef7c-dc03-43a7-8836-28e5623c7c80",
+      "reference": "mt_1797003890554_dfb49037b1",
+      "customerName": "Eunice Adebisi",
+      "firstName": "Eunice",
+      "lastName": "Adebisi",
+      "email": "akinladeeunice5@gmail.com",
+      "phone": "+23408162460739",
+      "username": "Eunice93",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$34d9033078db9966ec48a76cd5a89c46$ffaba23d5286d39082daf9ed9aa10ab4cdf0b36be8fcb8559e18b83292b3ce49dc0f69094a7b0ead174876d7080cb25836d04e25b757b2c99d724678a14aafaf",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1692866161",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "80b9b5d9f3f312ab85c7e5123136e07ac5a8f5deff9d4a72b17b2e5565c2e3df",
+      "activation": true,
+      "createdAt": "2026-12-11T15:44:51.884Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T16:14:51.000Z"
     }
   ]
 }
