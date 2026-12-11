@@ -1099,6 +1099,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T12:06:36.105Z",
       "activatedAt": "2026-12-11T12:29:09.103Z"
+    },
+    {
+      "id": "mt_user_1796992183838_0e578496dc33",
+      "firstName": "Olaniyan",
+      "lastName": "Bisola",
+      "fullName": "Olaniyan Bisola",
+      "name": "Olaniyan Bisola",
+      "email": "olaniyanbisola8@gmail.com",
+      "phone": "+23408161701493",
+      "username": "Bislad",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e8c014bddef47f20a3dd5b0ea2324379$7f45b998cd807d698a649f3410704ae6b23a2b736b3d88df03de860ed1990b073c542152fee15c452571d34268a1c51e7da7430c1f5a4060d7fc47ac3a6caf08",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796992129161_762be621cb91bbbc",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T12:27:24.978Z",
+      "activatedAt": "2026-12-11T12:29:43.838Z"
     }
   ]
 }
