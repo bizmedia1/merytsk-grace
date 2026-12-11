@@ -2168,6 +2168,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:43:47.139Z",
       "expiresAt": 1797068627139
+    },
+    {
+      "id": "02c8c3cf-09d4-4cad-9d50-f6dfcf95da69",
+      "firstName": "Nwaneri",
+      "lastName": "Excel",
+      "fullName": "Nwaneri Excel",
+      "email": "nwaneriexcel2009@gmail.com",
+      "phone": "+23408033095215",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Zara0123",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$4bb2daf97149c6a34b02ecd08a88fdb7$251285ae3e5d2a602dc93b4fca8415e0e774bdfa9a82436e06f33123cb495a887d9694be9fb76fa2847bb94f8ba6b4571bda1e436ed84b785b1d44d287f097bc",
+      "registrationTokenHash": "2f5181d38ebfd1795ec1c4d54db17bfc2d4c03a5d50fa50c94a762703e1e6065",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:44:11.386Z",
+      "expiresAt": 1797068651386
     }
   ]
 }
