@@ -3634,6 +3634,40 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:20:38.167Z",
       "expiresAt": 1797074438167
+    },
+    {
+      "id": "970ef499-b03e-4145-ad1a-729d0f7bfa69",
+      "firstName": "Gift",
+      "lastName": "Gift",
+      "fullName": "Gift Gift",
+      "email": "giftg0073@gmail.com",
+      "phone": "+23409168534233",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "giftlove",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$3f4704ca5221f7c38efc11f9ed6b7656$d8b4f7ac7db6a94a682c07125601ed37093a228e91227c783c58421c001720281b49f7cd7364a5538abfdd06eb8ded147cc121b0e98f3c845b3c9cd351a04feb",
+      "registrationTokenHash": "3e9f04fa6c553a5332ad61ed87b696faa9f467defd4a090684c52a2396995ce2",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:20:51.410Z",
+      "expiresAt": 1797074451410
+    },
+    {
+      "id": "8fc20232-684f-466d-b251-2b111c2541ef",
+      "firstName": "Oluwajomiloju",
+      "lastName": "Ayodimeji",
+      "fullName": "Oluwajomiloju Ayodimeji",
+      "email": "oluwajomilojuayodimeji5@gmail.com",
+      "phone": "+23408066408524",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Jomi45",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$f00f3e2124cb2561174ebe1109aa2b4a$adc650e3abede2cf0bfb7ed951cef4cb954e19b5a470868aec0b7c3c51c7f0e9a1327a357c05829a9df18478ad8cb751468c05ed9c55a139d21209146fdb9016",
+      "registrationTokenHash": "2cff90226438e3f2bdf3a0dce39cdcc0b5516bf1ea479e6cc8da4246c7eb3442",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:20:52.055Z",
+      "expiresAt": 1797074452055
     }
   ]
 }
