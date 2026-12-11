@@ -1549,6 +1549,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:37:08.198Z",
       "expiresAt": 1797064628198
+    },
+    {
+      "id": "c1618293-88a7-40b7-ab58-200a5a28d15c",
+      "firstName": "Emeka",
+      "lastName": "John",
+      "fullName": "Emeka John",
+      "email": "emekajohn@gmail.com",
+      "phone": "+23407045786523",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "emekajohn",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$9dec8dc589c129d44076cf7d30b9bf4d$4bb8b9a48a6d78af393b229d24f7ccd89d34ebdfaf6ae367b478f8584ed80bc361edfa8c8bc6afb94dcbc8dc789735760adba6b8d5b3a9817bba4904a95e9aea",
+      "registrationTokenHash": "0c528228699060b568a2c17c35ecdb25f5f2e73094c44c0187da7582a469e1be",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:38:19.501Z",
+      "expiresAt": 1797064699501
     }
   ]
 }
