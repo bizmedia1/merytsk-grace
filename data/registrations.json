@@ -7441,6 +7441,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T16:26:30.644Z",
       "activatedAt": "2026-12-11T16:28:03.255Z"
+    },
+    {
+      "id": "eae58650-7cc7-4f61-bf24-5617f82e7ba9",
+      "firstName": "Chisom",
+      "lastName": "Victoria",
+      "fullName": "Chisom Victoria",
+      "email": "chisomvictoria72gmail.com@gmail.com",
+      "phone": "+23407087226588",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "egobe",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$f20a5daaed77104e82656b52da971e44$f22311c44f74ada005a0c9a927588d694181ca675df44e94ab60dbcb79f9f2708569ee2783a762cf0496e21f2295eded6dab77a0c0203fd815377cfb1cf9909f",
+      "registrationTokenHash": "19abbd7dde6777d4e93667c0147dc531689e478d2af020411a07f9b77e62dbbf",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:50:37.757Z",
+      "expiresAt": 1797094237757
     }
   ]
 }
