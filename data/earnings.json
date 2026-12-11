@@ -1639,10 +1639,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-11T15:52:27.612Z"
+        },
+        {
+          "id": "earn_upload_1797004356818_tddzgisnjv",
+          "reference": "upload_2026-12-11_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-11T15:52:37.359Z"
         }
       ],
-      "total": 4280,
-      "updatedAt": "2026-12-11T15:52:27.612Z"
+      "total": 5370,
+      "updatedAt": "2026-12-11T15:52:37.359Z"
     }
   }
 }
