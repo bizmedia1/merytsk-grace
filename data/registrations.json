@@ -5011,6 +5011,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:10:24.761Z",
       "expiresAt": 1797077424761
+    },
+    {
+      "id": "a9944c53-f929-4d5e-8a6f-af4dc6a924e4",
+      "firstName": "Chiamaka",
+      "lastName": "Friday",
+      "fullName": "Chiamaka Friday",
+      "email": "fridaychiamaka19@gmail.com",
+      "phone": "+23408157768335",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chiamaka",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$97c3ce5792c4a2ee11101f91f766a473$7353739aa6f76c0616c1b3902c5ff54139ac27445dfd727eefed2e7a2bf6a34ea74c0a7d7213cbbac80c6745b6aeb3e9596129e8456e8e1759dd057e3e1bfd32",
+      "registrationTokenHash": "5df27af08a254e49a6b069ce83bf5fb7dfe8577887333e50b017fd6ed2b1758a",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:10:42.966Z",
+      "expiresAt": 1797077442966
     }
   ]
 }
