@@ -3221,6 +3221,36 @@
       "createdAt": "2026-12-11T09:48:56.079Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T10:18:55.000Z"
+    },
+    {
+      "id": "mt_1796982622086_919eb29c7e0f77b2",
+      "registrationId": "a16ca05f-9c9e-44e2-8262-bf67a9c87c62",
+      "reference": "mt_1796982622086_88c3c1ef37",
+      "customerName": "Rhema Ibrahim",
+      "firstName": "Rhema",
+      "lastName": "Ibrahim",
+      "email": "rhemaibrahim001@gmail.com",
+      "phone": "+23409160402881",
+      "username": "raverlord",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cd4c6d1e4cf23e76dcb7fd7b99fd3831$b5fad1ad48f97243fcb4772fff982fc11ae375eb3958dd2f566047818f9cadea87035edd5357748cc5e874287e2359e6b93b74ba01177ca1ffa27b38f28b72eb",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2167925402",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "2d0933918263589833bab50debfd2d95f17a2d282e89e12d78f2db8301ad05a7",
+      "activation": true,
+      "createdAt": "2026-12-11T09:50:23.339Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T10:20:23.000Z"
     }
   ]
 }
