@@ -8048,6 +8048,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:11:18.538Z",
       "expiresAt": 1797102678538
+    },
+    {
+      "id": "0b82a2e2-3bfb-4c2f-a919-042d7e4980dd",
+      "firstName": "Obioma",
+      "lastName": "Ohis",
+      "fullName": "Obioma Ohis",
+      "email": "erojeohis29@gmail.com",
+      "phone": "+23408053883657",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ohiswealth",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$d6bac47f559e2c09d80e95a47787d265$d4b5cf7f09ce82c62e9d1449310c3387dde792fa2ddb8ee638ead81d18a2bd087c3d5d9d3c3401e8533d4d9b3c22f5f97f3c44787b0219bf7aafa2388a532f8d",
+      "registrationTokenHash": "e03450593794d7afda9c570ec2390916a070ec0dd401cdd4620042074e171656",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:19:11.339Z",
+      "expiresAt": 1797103151339
     }
   ]
 }
