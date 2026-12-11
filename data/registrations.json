@@ -6174,6 +6174,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:49:25.049Z",
       "expiresAt": 1797083365049
+    },
+    {
+      "id": "f23f91e0-e27f-4ff8-a280-43a96ee61c71",
+      "firstName": "Adeola",
+      "lastName": "Ifeoluwa",
+      "fullName": "Adeola Ifeoluwa",
+      "email": "adeolaifeoluwaemmanuella1@gmail.com",
+      "phone": "+23409160046741",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "natifee",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$a9ee4c862c1b894405e46302ca533d5e$b575c24139b3ee42937e17be44b67ae7ddfb72093671aa785fe6afebb52ca4dcc39944fc6c0ce70f47ae79ae784a1159f9e53db7c26952d6988b1686a23a713e",
+      "registrationTokenHash": "8edecf2b36779737b7cb833964e0c475adb9a9f609cf57be1f845a1c3267f3de",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:51:37.773Z",
+      "expiresAt": 1797083497773
     }
   ]
 }
