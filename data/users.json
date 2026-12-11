@@ -899,6 +899,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T11:57:23.629Z",
       "activatedAt": "2026-12-11T12:05:22.621Z"
+    },
+    {
+      "id": "mt_user_1796990779789_69365d434b1a",
+      "firstName": "Kareem",
+      "lastName": "Omotolani",
+      "fullName": "Kareem Omotolani",
+      "name": "Kareem Omotolani",
+      "email": "omotolanikareem9@gmail.com",
+      "phone": "+23409014467278",
+      "username": "Motolani",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ba83d3bf10e217f3b73d2c92c5e3c96b$c82c33ea8d8e0cd1ebf2da1fb6bbed2f792f9281b37370572c6fd21ba12a1c12cf7b5c196e3ead4a3f8ca17219c6124e6d5e225df9a9f184b26da4133f35f6d4",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796990712929_f1319b120fb517e8",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T10:56:57.883Z",
+      "activatedAt": "2026-12-11T12:06:19.789Z"
     }
   ]
 }
