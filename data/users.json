@@ -639,6 +639,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T09:03:13.259Z",
       "activatedAt": "2026-12-11T09:05:16.632Z"
+    },
+    {
+      "id": "mt_user_1796982204701_6724d3935952",
+      "firstName": "Abeo",
+      "lastName": "Balogun",
+      "fullName": "Abeo Balogun",
+      "name": "Abeo Balogun",
+      "email": "baroonwoodtransportation@gmail.com",
+      "phone": "+23408104305874",
+      "username": "Abeomi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$72ac1af40c09f25d14d30926a679d82b$864a19afce20eb83ffd24527418cdf023f4890778dca278412e5ecc2fb636864af573141959233ddcfea3029a44e557d47958b5443cae436df28b3134bccc107",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796982109441_777895b1e89e6878",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T09:41:42.715Z",
+      "activatedAt": "2026-12-11T09:43:24.701Z"
     }
   ]
 }
