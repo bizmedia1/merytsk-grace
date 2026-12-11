@@ -9313,6 +9313,36 @@
       "createdAt": "2026-12-11T14:04:02.449Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:34:01.000Z"
+    },
+    {
+      "id": "mt_1796997904475_b68c5710078fe66a",
+      "registrationId": "bd7b4272-6aa5-4d6b-9826-102b6682f008",
+      "reference": "mt_1796997904475_e32a9ec6d1",
+      "customerName": "Chizzy Emeka",
+      "firstName": "Chizzy",
+      "lastName": "Emeka",
+      "email": "favourchiemeka100@gmail.com",
+      "phone": "+23408162999346",
+      "username": "Chizzy46",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a9d0ddb23446db92ddf66ef82ac3f621$fb64c933f85c71216aad381e1e05bfb7aded1720753a46bfd4a5b4b50d789c29fd3e301658c086c302f509e37a91d55f7936f264d6d2cebd629e87c4a8f78c75",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3329334324",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "97741e21bf9aaee0ac6aaa2d4bab23bc2532738cd9f3ff2f699300d6f758c23e",
+      "activation": true,
+      "createdAt": "2026-12-11T14:05:05.956Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:35:05.000Z"
     }
   ]
 }
