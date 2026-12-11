@@ -6103,13 +6103,14 @@
       "referredBy": "netife",
       "passwordHash": "scrypt$a90af91b9f16da802be976dadcba864b$a653fb0d248c7f6bb720a76fa2939023bbb65b46998ab30b219d7ad672a3a54dd9af2d1d84988732ccf57651ed0ff4e2e68fd6d6079f917f299ed0b891642e5b",
       "registrationTokenHash": "2378a829ab399ec7e906b5b2a2d22453d720ff56fb29a8bd748c528f94e5a3e4",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-11T13:42:04.004Z",
       "expiresAt": 1797082924004,
       "selectedPackage": "director",
       "paymentId": "mt_1796996547580_2e54016d7c5d2fb1",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T13:42:28.876Z"
+      "updatedAt": "2026-12-11T13:42:28.876Z",
+      "activatedAt": "2026-12-11T13:43:57.972Z"
     },
     {
       "id": "d1b9c0c9-eb6a-48e8-805f-e3235d951784",
@@ -6124,9 +6125,13 @@
       "referredBy": "netife",
       "passwordHash": "scrypt$ffe84e6fc9236acf7a46a787f591801c$7f1d5ed1feb53375e4a3e7487d9589676088e772bb9210e3cfd10dfa88bdd78d39471e0fced8adfd66fa697a20f9786772b12c0262532530e1beee0f22534205",
       "registrationTokenHash": "4f2e8552505120bc9490e0a69eb47027e6e381f759a86951bafd14a1d6678180",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-11T13:43:33.644Z",
-      "expiresAt": 1797083013644
+      "expiresAt": 1797083013644,
+      "selectedPackage": "director",
+      "paymentId": "mt_1796996637239_ec3be368bb612c83",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-11T13:43:58.743Z"
     }
   ]
 }
