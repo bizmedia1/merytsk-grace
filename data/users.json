@@ -719,6 +719,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-10T21:22:07.453Z",
       "activatedAt": "2026-12-11T09:53:26.546Z"
+    },
+    {
+      "id": "mt_user_1796985672451_ecfe0a2a7182",
+      "firstName": "Coach",
+      "lastName": "Dimma",
+      "fullName": "Coach Dimma",
+      "name": "Coach Dimma",
+      "email": "enochchidinma1@gmail.com",
+      "phone": "+23409167047821",
+      "username": "coachDimma",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6c1779628553d708fa67c6a746c4b141$35f0ae264c924bfaa76af04c437c46421c84f855d44b5e84c8e4199f922f11c5285bf2f367412a2161540a5363d637d88edab7bc9afdbfcf1e58a27988b9a4c9",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796985592823_2d1807dda30e0e24",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T10:39:38.164Z",
+      "activatedAt": "2026-12-11T10:41:12.451Z"
     }
   ]
 }
