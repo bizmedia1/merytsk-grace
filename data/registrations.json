@@ -3769,6 +3769,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:22:03.916Z",
       "expiresAt": 1797074523916
+    },
+    {
+      "id": "9383e43e-2f26-4006-ba32-d311a5169b8d",
+      "firstName": "Mona",
+      "lastName": "Uche",
+      "fullName": "Mona Uche",
+      "email": "uchennaamarachi7@gmail.com",
+      "phone": "+23408103689808",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mona",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$4e2bdf46bde7f4f12935b79a5c718e3a$b2769503e6ab81d1869c9ba6eaf825e6f112d5c4f4bde652a5a17ba42c2d72f41d3dc0170c0fc7551e43d961380688b653915be6ce2ea20149bb0728fdfc675c",
+      "registrationTokenHash": "722da25ef75d96ee3e8633a55bb77140db628fbccdde0b547a0740b4599c4cb7",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:22:29.148Z",
+      "expiresAt": 1797074549148
     }
   ]
 }
