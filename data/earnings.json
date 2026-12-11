@@ -877,10 +877,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-11T12:05:47.546Z"
+        },
+        {
+          "id": "earn_recommendation_1796990766022_rrhdado8sh",
+          "reference": "recommendation_2026-12-11_2026-12-11-product-185-57",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-11T12:06:06.777Z"
         }
       ],
-      "total": 3150,
-      "updatedAt": "2026-12-11T12:05:47.546Z"
+      "total": 4200,
+      "updatedAt": "2026-12-11T12:06:06.777Z"
     }
   }
 }
