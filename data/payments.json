@@ -5471,6 +5471,36 @@
       "createdAt": "2026-12-11T11:30:05.501Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:00:04.000Z"
+    },
+    {
+      "id": "mt_1796988656980_73b962859a14c102",
+      "registrationId": "72ca7408-9233-48ad-b0c2-143c50f2113c",
+      "reference": "mt_1796988656980_5c8c04eec6",
+      "customerName": "Amirat Raji",
+      "firstName": "Amirat",
+      "lastName": "Raji",
+      "email": "adesewa5745@gmail.com",
+      "phone": "+23408063192348",
+      "username": "RajiAmira",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$01f0a2e7008316f44512f73075d17566$1eb332263e553a3446849d92d779802bcfb3afefcd0bae9618fd2977ecbb37bf97cf34200293626b70afd25393b6faae82c71e3ec5741d58ce7a8ec8f5e83845",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0203587845",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "31f30118f730804199697cb41632d1b65e39e26acb33b82601b4904cd1451879",
+      "activation": true,
+      "createdAt": "2026-12-11T11:30:58.165Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:00:57.000Z"
     }
   ]
 }
