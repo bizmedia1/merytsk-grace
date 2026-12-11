@@ -8141,6 +8141,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:32:27.666Z",
       "expiresAt": 1797103947666
+    },
+    {
+      "id": "aa796a7e-b13b-4451-8890-1d5023147cb3",
+      "firstName": "Ajoke",
+      "lastName": "John",
+      "fullName": "Ajoke John",
+      "email": "johnrhoda515@gmail.com",
+      "phone": "+23407025726709",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "AjokeJohn",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$1e0c5034a532608b502478246a287cb6$7073731703037668b24a6227d85b4bf841bdd46326b915714c2ca88c811a62677e6c385e4114dbafd4532187f012ceefcb0e7ffc1b3e694176ab072fa503b1d6",
+      "registrationTokenHash": "5a10d0f72cb87c999feb0a2dc524a5617c3f6f2c857cba90e0021f3bb481e5b6",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:33:37.078Z",
+      "expiresAt": 1797104017078
     }
   ]
 }
