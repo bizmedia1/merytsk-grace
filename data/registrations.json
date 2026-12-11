@@ -6397,6 +6397,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:02:50.654Z",
       "expiresAt": 1797084170654
+    },
+    {
+      "id": "a50fd6a4-8ae4-49da-b0f8-03d9c20cfe94",
+      "firstName": "Olawuni",
+      "lastName": "Abibat",
+      "fullName": "Olawuni Abibat",
+      "email": "olawuniabibat472@gmail.com",
+      "phone": "+23407039206878",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Wumight",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$10823010a3a386439a0d9160e5ca2ae1$0f004ac081b462fe376596afb0c302886392b7e7eccebb2e6bde84170fce9c3ee35ca6e084a54cc4973fadc2622898474890431072edf47cc23bbf0e6cab4051",
+      "registrationTokenHash": "3e5b03dc82dea29cd11b5538dae3336d1cb8134f81c43cb8a40b2a38ecacae76",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:03:12.491Z",
+      "expiresAt": 1797084192491
     }
   ]
 }
