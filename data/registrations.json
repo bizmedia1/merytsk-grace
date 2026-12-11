@@ -8645,6 +8645,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T21:30:33.433Z",
       "expiresAt": 1797111033433
+    },
+    {
+      "id": "ab0a2db6-69cb-4793-99e3-a7156e02d091",
+      "firstName": "Matthew",
+      "lastName": "Mark",
+      "fullName": "Matthew Mark",
+      "email": "mattew@gmail.com",
+      "phone": "+23407036365847",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Matthew12",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$5a3bd91bb1ef66dec7907364c3b85805$cc1628bd2cafedb9be479578adab474178b3cb58132e7f948d6121c798fd3918a19939b9fb647daa087bcfd1b9743e7ce7e6746d49d31a15a465214e30fc16b3",
+      "registrationTokenHash": "42f12746964713005a95e09a6eaa5b334cb30c77da77704e90e6651f3cd71f01",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:32:22.727Z",
+      "expiresAt": 1797111142727
     }
   ]
 }
