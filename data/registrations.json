@@ -4619,6 +4619,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:57:19.652Z",
       "expiresAt": 1797076639652
+    },
+    {
+      "id": "72cc1842-f27e-449a-9553-aee78435cefc",
+      "firstName": "Fathia",
+      "lastName": "Olawumi",
+      "fullName": "Fathia Olawumi",
+      "email": "dollarzluxury12@gmail.com",
+      "phone": "+23408107864160",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Fathia123",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$271734ed8ac31c1179f5610cd2176e17$cf44e9a9738521e95b7e71e940c685621be6f0af23135f37bf2f9c9ed16bc06e6c881c83fd9f6bfc71c4e2709969867133db339a6badba6593e02a147e558003",
+      "registrationTokenHash": "710fe1da109cb2fe67cac1491a9edaea195b4c4e8c28f2f9f3854a4b4282886d",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:57:23.629Z",
+      "expiresAt": 1797076643629
     }
   ]
 }
