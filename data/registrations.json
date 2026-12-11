@@ -2465,6 +2465,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:16:34.733Z",
       "expiresAt": 1797070594733
+    },
+    {
+      "id": "bb48f76c-6e4b-4556-85d0-caff8e458633",
+      "firstName": "Azeez",
+      "lastName": "Faith",
+      "fullName": "Azeez Faith",
+      "email": "faithazeez39@gmail.com",
+      "phone": "+23408122304875",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ajokeade",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$20979281aada92daa4668e50dae6db89$b0b97dae946c8edb01f414f65029e7668773b8ff62362591f33d2b0cd43db29ebb5dc26207eb3b195e8b63e5f60365d2168c059b40c00c4ff6a4b96530b328b8",
+      "registrationTokenHash": "ddd28c232610f043fe038f68c75edb47548cfe3186bbb67b11c8893fab861922",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:18:48.220Z",
+      "expiresAt": 1797070728220
     }
   ]
 }
