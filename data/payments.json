@@ -1096,12 +1096,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "0c72649d3263ee898ed2fe6fcb0c31279d7a71e2a610ac0e3452494c7cba651a",
       "activation": true,
       "createdAt": "2026-12-10T20:08:54.458Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-10T20:38:54.000Z"
+      "activationExpiresAt": "2026-12-10T20:38:54.000Z",
+      "supersededAt": "2026-12-11T10:10:57.723Z"
     },
     {
       "id": "mt_1796933388979_175764bba80b73d7",
@@ -3383,6 +3384,36 @@
       "createdAt": "2026-12-11T10:06:31.387Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T10:36:31.000Z"
+    },
+    {
+      "id": "mt_1796983856454_b053fed1fa300d32",
+      "registrationId": "8c903a7e-867e-4312-b352-d70bdb13ec87",
+      "reference": "mt_1796983856455_60bc7c9c63",
+      "customerName": "Shaken MAMMAN",
+      "firstName": "Shaken",
+      "lastName": "MAMMAN",
+      "email": "oajajs@gmail.com",
+      "phone": "+23408124646484",
+      "username": "Iajajwnwwn",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$db649a6c4b087367b869af66ee0c9a1e$3ee31224f3d163b85ffea6e8b5effb79d2c17ba9e730d12dacce570b465b5b1aa058e44570a0860abcb5756f393e1d7172265600c055f9f2d23078118657e97a",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2488351287",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "fd726bc012a9a57589cdf2ea18194013a827108ec870216cc77613fcf40f9032",
+      "activation": true,
+      "createdAt": "2026-12-11T10:10:57.723Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T10:40:57.000Z"
     }
   ]
 }
