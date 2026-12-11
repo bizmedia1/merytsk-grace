@@ -2087,6 +2087,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:37:36.730Z",
       "expiresAt": 1797068256730
+    },
+    {
+      "id": "7b47b69b-9274-418b-80fc-9ed19e11211e",
+      "firstName": "Chukwuebuka",
+      "lastName": "Collins",
+      "fullName": "Chukwuebuka Collins",
+      "email": "ebukagaxa@gmail.com",
+      "phone": "+23408130092602",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "GAXA",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$a5166739412ad6e396236710c954c9bc$505bbe7e54f7c2096ce50a960302dccafc869ec259739e8749228bbe7e8a5fe07e02ae30669379a2597a7bd091b86233549260e954089272f1110d1143b0d34f",
+      "registrationTokenHash": "c991e38862a7a7dd19b40b03010fb9dc2c6d3b18b1ddad295315ed369ed5c61c",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:37:43.608Z",
+      "expiresAt": 1797068263608
     }
   ]
 }
