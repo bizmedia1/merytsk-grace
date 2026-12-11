@@ -3536,6 +3536,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:19:36.359Z",
       "expiresAt": 1797074376359
+    },
+    {
+      "id": "61e41d3b-3600-4426-98e5-2eddbc1591ee",
+      "firstName": "Olamide",
+      "lastName": "Ariyo",
+      "fullName": "Olamide Ariyo",
+      "email": "olamideariyo54@gmail.com",
+      "phone": "+23409064720125",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mideboi123",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$010327024cc42745c787ff747812861b$b2be18e2834e83d5d8a28af47b5c9922f4c0cdcde2941eb7b7a4038ae342be1d031d8f1841c8779f866a6bb903aa3ecd985cf0521e16a08d5130d8d8f31e6ee4",
+      "registrationTokenHash": "93ded5a1c14fcc86080fd7b5fdeba1ec3cb48a5b2212df595218b96126b14395",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:19:40.631Z",
+      "expiresAt": 1797074380631
     }
   ]
 }
