@@ -4296,6 +4296,23 @@
       "paymentId": "mt_1796989498047_093eafda416c5d04",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:44:59.879Z"
+    },
+    {
+      "id": "93374873-3510-48b3-aa8a-467f8f1892f5",
+      "firstName": "Adebimpe",
+      "lastName": "Christianah",
+      "fullName": "Adebimpe Christianah",
+      "email": "ayilogeadebimpechristianah@gmail.com",
+      "phone": "+23408065828108",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Adechris26",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$80d15ecfb0910c69ec79954de3119871$9c2cac22524549a3bd6f613bd0e9718eb7d96a70e31748136e1b53af6393f4524ee1caf0c3ea776311dcd34eacaffda55e203e1b4ff25be4b1043970ab214705",
+      "registrationTokenHash": "f34c4026bc7d4df89bf22cd328387ebc53e7701de6b05ca5515dc0c03a80538a",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:45:11.553Z",
+      "expiresAt": 1797075911553
     }
   ]
 }
