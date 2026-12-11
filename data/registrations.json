@@ -4432,6 +4432,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:51:23.475Z",
       "expiresAt": 1797076283475
+    },
+    {
+      "id": "33d79f0a-8036-40a2-bdb0-dc029472d5e6",
+      "firstName": "Grace",
+      "lastName": "Emecheta",
+      "fullName": "Grace Emecheta",
+      "email": "michelleada117@gmail.com",
+      "phone": "+23409015964254",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "grace",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$865f5582a9adaaeab5e0e5385bdaf5ce$db29435545151afea200cee2b29da0c25b0853feaced1d08fdb589c6be08816e90c43db3fb0d94f6e94a6cc3a8c1ae32354acc561eff1869ad3f0caace8e4daa",
+      "registrationTokenHash": "91286f77a5486be9a966a9a6b7aa8858ecffeeb261bf2e34097354fcb4ed26b8",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:51:52.408Z",
+      "expiresAt": 1797076312408
     }
   ]
 }
