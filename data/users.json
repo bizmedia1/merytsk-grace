@@ -559,6 +559,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T08:43:20.907Z",
       "activatedAt": "2026-12-11T08:48:18.403Z"
+    },
+    {
+      "id": "mt_user_1796979016142_baaee627a5c4",
+      "firstName": "Ajayi",
+      "lastName": "Elizabeth",
+      "fullName": "Ajayi Elizabeth",
+      "name": "Ajayi Elizabeth",
+      "email": "elizabetholuwanifemi70@gmail.com",
+      "phone": "+23409072845661",
+      "username": "Nifemi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d3b29265b8383bd9a0739d456143ffb4$7bc726ab535823697c275e2d4fe80762b8062c465799e0e49a3a1f3b807523fddb5a2b454c5bc166b075dc900fb590722bc57acefb296c2dcf71f9df443fb9ac",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796978918876_0f4d5df640aec3c5",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T08:48:31.632Z",
+      "activatedAt": "2026-12-11T08:50:16.142Z"
     }
   ]
 }
