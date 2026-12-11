@@ -9005,6 +9005,36 @@
       "createdAt": "2026-12-11T13:53:48.946Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:23:48.000Z"
+    },
+    {
+      "id": "mt_1796997301502_44a004f4c9a21131",
+      "registrationId": "2fb8586d-e3fd-4bbc-ba63-f94e4adbcec9",
+      "reference": "mt_1796997301502_ce8dcd2d03",
+      "customerName": "Annabel Okoye",
+      "firstName": "Annabel",
+      "lastName": "Okoye",
+      "email": "onyinye170@icloud.com",
+      "phone": "+23407075981077",
+      "username": "Annabel1",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c578091724ff7f8d25e4c8a519d64225$473dc68ec4d101839e44bfd2e74467b197b5618b607366d40e234f4557bef6c6ce1c7b407a5463292eb3e01050ee584d6f6c01b45dc441beca01d1b4be92594a",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1365421662",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "5aaa4f3e44fd0f96ea5264987aa68d4e927edcb839b41952dd46929644f90f3c",
+      "activation": true,
+      "createdAt": "2026-12-11T13:55:03.902Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:25:02.000Z"
     }
   ]
 }
