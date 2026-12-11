@@ -8975,6 +8975,36 @@
       "createdAt": "2026-12-11T13:52:29.758Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:22:29.000Z"
+    },
+    {
+      "id": "mt_1796997227844_c34df6b039fb72e5",
+      "registrationId": "0f9f19c5-3010-41ce-9a39-cee994d2f5a8",
+      "reference": "mt_1796997227844_10c2f0c367",
+      "customerName": "Amina Liman",
+      "firstName": "Amina",
+      "lastName": "Liman",
+      "email": "limanaminamuntaka@gmail.com",
+      "phone": "+23407033335540",
+      "username": "Meenatuh",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$92e2ceabab53393172dbdac6b6498452$6da2a65e0cbbc82cae412310a6fe608decb6494d1d82f992ce74fcea5576afc1bda38ac862148854d808d47f6d5c269d3c3a3389480a59ea01526e3e8198ec22",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1749521960",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "9bbce69c39de0977ace0b5825c6b6dd9339b7a6ee246d2e485ee03559e4b0c49",
+      "activation": true,
+      "createdAt": "2026-12-11T13:53:48.946Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:23:48.000Z"
     }
   ]
 }
