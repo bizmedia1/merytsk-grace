@@ -7107,6 +7107,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T15:35:26.323Z",
       "expiresAt": 1797089726323
+    },
+    {
+      "id": "b80a854f-49f3-40fb-b82e-5493bd13a2aa",
+      "firstName": "Victory",
+      "lastName": "Vincent",
+      "fullName": "Victory Vincent",
+      "email": "vincentblessing206@gmail.com",
+      "phone": "+23407071510404",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "vicktory",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$f896e5cf1c9c25efec7c87580f3ba6b9$babb6f11e224a44fe9d3dfa31683e2c354e33694ac0693c72bacfedd4c55e1bed7aa29814d8c1ce3e5519042ad32beb392c34a321572c2d15bab18b0718615ad",
+      "registrationTokenHash": "b2704514c58b9cc92c571eb8a6edd1f58dda2e6124548207c92adacee30d7391",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:36:14.748Z",
+      "expiresAt": 1797089774748
     }
   ]
 }
