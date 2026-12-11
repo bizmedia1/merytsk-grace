@@ -5033,6 +5033,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:10:42.966Z",
       "expiresAt": 1797077442966
+    },
+    {
+      "id": "800ed205-0398-494d-9760-50669b75c6bd",
+      "firstName": "Adeoye",
+      "lastName": "Ayomide",
+      "fullName": "Adeoye Ayomide",
+      "email": "esterina895@gmail.com",
+      "phone": "+23408145698619",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Rina",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$b05d3ee877fae4d34b2c1c881406eaca$c69b7501668c514b0b311bb15624c905002954d74e0e29dd373310bb46cd9b763cbaeeb01066a31b2934ac990a97c0d2db8948a6e9ba9eff65eba86bac02293d",
+      "registrationTokenHash": "ab8222ece3d5a3aac45dec7d9af0e76b4f5d25465775c8d5fe9e717fd80c63bf",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:13:48.021Z",
+      "expiresAt": 1797077628021
     }
   ]
 }
