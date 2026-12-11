@@ -1439,6 +1439,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-11T21:46:50.957Z",
       "activatedAt": "2026-12-11T21:49:03.817Z"
+    },
+    {
+      "id": "mt_user_1797026733597_9baf15c91c69",
+      "firstName": "Dorcas",
+      "lastName": "Light",
+      "fullName": "Dorcas Light",
+      "name": "Dorcas Light",
+      "email": "monystevens5@gmail.com",
+      "phone": "+23409130580651",
+      "username": "Imolayo08",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$54207b40ef316b8031e3656ffbace79c$597c6589ee211280b7e731b45e7ac7aa92b7f32e0329bc388a21ea1a34705dfb7d492b78f1853f7f095cd54d3d519f7211f6118aa7d3cc17c169798f8458fdf3",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797026666767_d3c37b0771d26e01",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T22:04:09.562Z",
+      "activatedAt": "2026-12-11T22:05:33.597Z"
     }
   ]
 }
