@@ -4695,6 +4695,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:59:43.137Z",
       "expiresAt": 1797076783137
+    },
+    {
+      "id": "4d9e224d-96bc-43e9-b007-7da2bbf5b50c",
+      "firstName": "Eniola",
+      "lastName": "Oyinkansola",
+      "fullName": "Eniola Oyinkansola",
+      "email": "florenceelizabeth292@gmail.com",
+      "phone": "+23409022342555",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nifemi23",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$9ee5051f98be27af46fa1415863c3d04$732fe6fa8cf4a5b531641c6fbee67c0a3ba58ba8a5ed99b53c51278f49d8a7bd0e84175512d3b2a175fb6ce50c2978518a3ebde5a6a209842fd66dfc53ade053",
+      "registrationTokenHash": "c36ab6e2687b54077c1c67e2a7c5b8da28c443f2d6991aededb40c4227b75a62",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:59:47.321Z",
+      "expiresAt": 1797076787321
     }
   ]
 }
