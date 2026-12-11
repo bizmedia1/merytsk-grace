@@ -2859,6 +2859,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:58:04.269Z",
       "expiresAt": 1797073084269
+    },
+    {
+      "id": "3d2c5f21-9c9a-4fff-8a50-dc57212f782d",
+      "firstName": "Ogunleye",
+      "lastName": "Elizabeth",
+      "fullName": "Ogunleye Elizabeth",
+      "email": "ogunleyeolateju16@gmail.com",
+      "phone": "+23408130460044",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Oguns123",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$3ec70ddbc5d001bea182de61b29db020$1904ded1fd0f4f7360bbb53cb3c37d9a8c7620cde22a6a0b2753a8ebd0981466a7d1026c53abd13a82fa0c0cc0a72fffcd2fa3405c59bbfed0e11046b939d576",
+      "registrationTokenHash": "ab8dbc98253d63ee6b864445dec5b384caaa308941e8b5add89a12ccc76dff67",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:00:46.506Z",
+      "expiresAt": 1797073246506
     }
   ]
 }
