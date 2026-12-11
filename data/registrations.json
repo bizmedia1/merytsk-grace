@@ -6380,6 +6380,23 @@
       "paymentId": "mt_1796997745470_68a49aa484cb9180",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:02:26.699Z"
+    },
+    {
+      "id": "73402e38-79ab-4af3-9dd4-823ee6ff26a3",
+      "firstName": "Favour",
+      "lastName": "Friday",
+      "fullName": "Favour Friday",
+      "email": "favourff58@gmai.com",
+      "phone": "+23407045159357",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Favy3005",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$c4fa85ff79cad88af4738829f86c21cc$e850ecad5eac6dfd961f748cbd42c4b3d349668e8495a87a3df02f0eeb23b8f749a998b5b42938a754e2577fcf9a468ca506433fdcd00b1a465868c485212b4d",
+      "registrationTokenHash": "89bb4a87bda1ef8fb266e5d11913cb4aa7945d936edc188948e2704b0faccc45",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:02:50.654Z",
+      "expiresAt": 1797084170654
     }
   ]
 }
