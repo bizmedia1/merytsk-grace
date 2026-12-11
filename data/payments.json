@@ -5652,6 +5652,36 @@
       "createdAt": "2026-12-11T11:34:27.359Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:04:27.000Z"
+    },
+    {
+      "id": "mt_1796988903477_2e943aa5e1ce8ada",
+      "registrationId": "87c8caec-c1ee-4f6f-b215-1731ef90b61e",
+      "reference": "mt_1796988903477_1c06c8c462",
+      "customerName": "Francess Nwaneri",
+      "firstName": "Francess",
+      "lastName": "Nwaneri",
+      "email": "francessnwaneri@gmail.com",
+      "phone": "+23408037120875",
+      "username": "francess",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f607ebaadef658c01c3df173b78e98ec$cc1a870b32e10ea3552de13566473d8b6764fc95361be56d12bbe4e7e62ca53b6ad0ef3a2522cde0f8841f3d3a5d357b921efdab9c5d483b7b773844b91c266c",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2977393022",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "6120c750fd75a66db09349dfe3dbd233b0c7e51c88ae923160febcd17ba70b24",
+      "activation": true,
+      "createdAt": "2026-12-11T11:35:06.547Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:05:05.000Z"
     }
   ]
 }
