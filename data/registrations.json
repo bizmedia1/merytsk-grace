@@ -7505,6 +7505,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T17:03:00.868Z",
       "activatedAt": "2026-12-11T17:04:18.259Z"
+    },
+    {
+      "id": "e67dc818-c978-4fca-8528-9ba4a29b956c",
+      "firstName": "Chukwuebuka",
+      "lastName": "Kenneth",
+      "fullName": "Chukwuebuka Kenneth",
+      "email": "chukwuebukakenneth453@gmail.com",
+      "phone": "+23407013127667",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kenny32",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$55c88af8837446df45f63974b57eada8$023f3bbcad069936a714e315489fe7611d467f86916302050c2208d10275e9787f05b6c76d980a72c6afa18cc0e9a4a74d35688c70acad1334ab38ad4882e6f2",
+      "registrationTokenHash": "74c583b80f2b55c3ea18acc39fe8ef24e501bf008dab5c39df63139122ce8f91",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:05:07.890Z",
+      "expiresAt": 1797095107890
     }
   ]
 }
