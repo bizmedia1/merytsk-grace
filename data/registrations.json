@@ -7606,6 +7606,23 @@
       "paymentId": "mt_1797009696288_e28549207089dffc",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T17:21:37.432Z"
+    },
+    {
+      "id": "be3295b5-98e2-4288-ba63-800bc3b07fb0",
+      "firstName": "Anidi",
+      "lastName": "Chinonso",
+      "fullName": "Anidi Chinonso",
+      "email": "anidiaugustine3@gmail.com",
+      "phone": "+23409127502927",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Austin",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$94da191891e8ad0e2e3107827408cc3b$0f6d3023ea9f660d8a5abe1059d6245a5a508ff791b462e03c9f5ef5c72d4b2f3604cb9865b0d309cf810f27175eeea07928f849423678dc791762c3228ef9d8",
+      "registrationTokenHash": "0a2bbff6074bea363d197f5c16e00253ea8ea3f1a323a88c3084ffa764916426",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:25:16.327Z",
+      "expiresAt": 1797096316327
     }
   ]
 }
