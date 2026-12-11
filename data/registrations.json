@@ -991,6 +991,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T07:00:35.696Z",
       "expiresAt": 1797058835696
+    },
+    {
+      "id": "068a5065-317a-4c2c-bc7b-5783fd2d3965",
+      "firstName": "Esther",
+      "lastName": "Ayomide",
+      "fullName": "Esther Ayomide",
+      "email": "adeoyeayomide889@gmail.com",
+      "phone": "+23408084434700",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Esterina",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$0219e8bd4fce17051e37cd3e36b7cca6$444b88336d381f6a0553d1603b3fdcd09182497791400e99e2cea97a9982556996367e6df40bf2554981683f118655a015e88913e5a92703a9ef0764429fb56e",
+      "registrationTokenHash": "adc59684ebd0bc85b0835668a76951386bade8c32276f415bd7e94d034d22602",
+      "status": "pending",
+      "createdAt": "2026-12-11T07:36:43.377Z",
+      "expiresAt": 1797061003377
     }
   ]
 }
