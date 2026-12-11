@@ -6786,6 +6786,23 @@
       "paymentId": "mt_1797000061084_2b746fe8fb5db8ad",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:41:02.890Z"
+    },
+    {
+      "id": "07c218e8-306c-43e9-baae-eba5c1bb04ff",
+      "firstName": "Ekwueme",
+      "lastName": "Chizzy",
+      "fullName": "Ekwueme Chizzy",
+      "email": "chizzyekwueme9@gmail.com",
+      "phone": "+23408162999346",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Obumnem1",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$c07419ee30d20ea0ee7df7b142e0252e$e17a5f49fb5d08ba16b4760253351456d9a8005072fc3a54a475a2edb13a058d7294e8050a833d7d53c80e3d032fe506aca94de6296b0fcb7382cbcdc3a28dfc",
+      "registrationTokenHash": "91fed1fcfa9031c854566d965428c6db5950358a6185b1ee011f40d95fa15d7c",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:44:27.379Z",
+      "expiresAt": 1797086667379
     }
   ]
 }
