@@ -3870,6 +3870,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:24:54.908Z",
       "expiresAt": 1797074694908
+    },
+    {
+      "id": "94f5cf15-7e5c-4cc4-80ae-9e21547fc872",
+      "firstName": "Favour",
+      "lastName": "Chinasa",
+      "fullName": "Favour Chinasa",
+      "email": "chinasafavourokoye0@gmail.com",
+      "phone": "+23408149255912",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "favegold",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$323075cf358c86d86cfd1d977aaa092e$e7b8e01de4a415610782d58ff6d408e1a39199d0eb3ffa28da4b8e04e75ec674ef50aaa45ca873fe1fb9ae2a202bb76ea0d24053dca1234486f30ef221b991fb",
+      "registrationTokenHash": "1954dbb8c8967c4a0154f1a6d2a4a91e2b4141c7ace980e4c25238175894d2e6",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:28:12.379Z",
+      "expiresAt": 1797074892379
     }
   ]
 }
