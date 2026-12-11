@@ -2995,9 +2995,13 @@
       "referredBy": "Queen01",
       "passwordHash": "scrypt$019800deee16af1085ce64cfa57294b3$f153163ecb211b0de2ef149472bd27297652857711382d1af3f12f19b39ca9f8aa426e86aeb296971fb05d0d26d37b3159a86473308183cae5e5c504243a1ff5",
       "registrationTokenHash": "1918fd7d34dae5fff08723d41d2f977ffd4e519492c6962a2f86f404f7a50762",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-11T11:06:37.927Z",
-      "expiresAt": 1797073597927
+      "expiresAt": 1797073597927,
+      "selectedPackage": "trial",
+      "paymentId": "mt_1796987326536_37857bcd8dbb6255",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-11T11:08:50.690Z"
     },
     {
       "id": "e00708db-e799-4d19-9f2b-0d17a4352faa",
@@ -3074,6 +3078,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:08:36.819Z",
       "expiresAt": 1797073716819
+    },
+    {
+      "id": "3493e43c-cfd8-4ff2-841d-40a03fa58db1",
+      "firstName": "Azeezat",
+      "lastName": "Oladimeji",
+      "fullName": "Azeezat Oladimeji",
+      "email": "mide73941@gmail.com",
+      "phone": "+23409068405814",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "oladimeji",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$606903ef8d8f7833de07ed9e26bd73c7$9bed1044c10bd0c70000d197ff40abb97f6ad42238ed451f7c69267e2ec6f645b300dca0959032cc68cf1a5fd34c40f55d744aabfd190e8851d864892b0e0c2c",
+      "registrationTokenHash": "cdcb0ec867e1e66b47f44273f606fb1e7a197759a89fb7ad6676b91aa2eb9dbc",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:08:54.654Z",
+      "expiresAt": 1797073734654
     }
   ]
 }
