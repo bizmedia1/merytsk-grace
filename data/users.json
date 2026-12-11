@@ -1319,6 +1319,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-11T14:26:02.304Z",
       "activatedAt": "2026-12-11T15:45:50.650Z"
+    },
+    {
+      "id": "mt_user_1797006097493_7ad4f07ae314",
+      "firstName": "Ogunleye",
+      "lastName": "Elizabeth",
+      "fullName": "Ogunleye Elizabeth",
+      "name": "Ogunleye Elizabeth",
+      "email": "mattyema@gmail.com",
+      "phone": "+23408130460044",
+      "username": "Yema123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d9a430f422090844a3a89588bcd589ba$e9bd3ea12e3bcc7c4421248b209f132dfb2424f864e3af798b081a2928c69c9ac2738eb6fa5f823320fb928669646975153eceff511e0ece7771c9cefedcc1ea",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797006035731_56ae604afcde01ce",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T16:20:26.580Z",
+      "activatedAt": "2026-12-11T16:21:37.493Z"
     }
   ]
 }
