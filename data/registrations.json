@@ -2545,6 +2545,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:30:42.955Z",
       "expiresAt": 1797071442955
+    },
+    {
+      "id": "92465b01-2ada-4364-ad6d-5ce290a21a5c",
+      "firstName": "Sowemimo",
+      "lastName": "Deborah",
+      "fullName": "Sowemimo Deborah",
+      "email": "boluwatifedebbie07@gmail.com",
+      "phone": "+23407043260178",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Debby",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$3106e3381b14329f55b5b5d47b497424$4b414777883e520a70056a7eb98178e815cb6eaf15e844b7eba7232b524b25472d5f1db138a5dd7f01ccd2dd649b4300ea912cea29e2c9de82e9c73888eab061",
+      "registrationTokenHash": "073c33b9aba70610b3a23c1d0db1b7a2fec198deeeef0c3127934c1f50fe3ae4",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:31:11.650Z",
+      "expiresAt": 1797071471650
     }
   ]
 }
