@@ -819,6 +819,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-11T11:06:37.927Z",
       "activatedAt": "2026-12-11T11:20:05.401Z"
+    },
+    {
+      "id": "mt_user_1796989870679_5d5e1f271eae",
+      "firstName": "Omolola",
+      "lastName": "Omowunmi",
+      "fullName": "Omolola Omowunmi",
+      "name": "Omolola Omowunmi",
+      "email": "adedotunomololami1711@gmail.com",
+      "phone": "+23407034982403",
+      "username": "predesire",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$36b34cf748666acfdc716397a37765f6$9f25f9bb0ed1f4bbd26bbd8dda6c598fe1705dcb8bf86e03ab79c6c54e6f078c3f0901241433d209c42b68ddcf9e805de0c3c187c834a190a35a60f1f353486f",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1796989666968_6ac12104a393b2d3",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-11T11:47:03.456Z",
+      "activatedAt": "2026-12-11T11:51:10.679Z"
     }
   ]
 }
