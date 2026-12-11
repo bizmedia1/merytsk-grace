@@ -6824,6 +6824,23 @@
       "paymentId": "mt_1797000322019_95bfa476e90b70fd",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:45:23.843Z"
+    },
+    {
+      "id": "6bb4118a-9d09-426c-b352-7fe72a25ab5a",
+      "firstName": "Emmanuella",
+      "lastName": "Mbah",
+      "fullName": "Emmanuella Mbah",
+      "email": "emmanuellambah19@gmail.com",
+      "phone": "+23407043164307",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nuella",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$18aadadf6849110647ca0385c157b59f$f780475be5cd47e581aab47c0142297d55afaf231ca802e069b2721aa06305b2ad39d2d0f445813225f123c8cb60af77c212ae4c989314db5ae871971cf91e11",
+      "registrationTokenHash": "6d05ba630fe3274d3a76f1aab88badd95a77fe0000f6450a04ec0aeb5434ef3d",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:47:33.311Z",
+      "expiresAt": 1797086853311
     }
   ]
 }
