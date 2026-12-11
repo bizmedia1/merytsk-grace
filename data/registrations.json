@@ -4636,6 +4636,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:57:23.629Z",
       "expiresAt": 1797076643629
+    },
+    {
+      "id": "bc7b1ad7-e844-4a2b-b8a0-d1e5ca7cec90",
+      "firstName": "Aisha",
+      "lastName": "Omotoyosi",
+      "fullName": "Aisha Omotoyosi",
+      "email": "moyosoreaisha613@gmail.com",
+      "phone": "+23408167963779",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Moyosore",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$17b4615bccaa3d795442e03577617482$c0fb32a75ed448e10465f6e0124b971c27ac5a8ed04aaf18a4acfc9ca2899b4a61f605a9897b48f154971f8c0c5059ecbf819c9ff6ac03ecd49452a93cb9a6f1",
+      "registrationTokenHash": "adc5d6b349979320ea7e6119b50f3255f6c3f63597750de913ea5de361a0f21b",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:57:44.979Z",
+      "expiresAt": 1797076664979
     }
   ]
 }
