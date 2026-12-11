@@ -439,6 +439,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-10T23:27:39.976Z",
       "activatedAt": "2026-12-10T23:30:32.302Z"
+    },
+    {
+      "id": "mt_user_1796975142794_7031188b3fe3",
+      "firstName": "Zainab",
+      "lastName": "Ayomide",
+      "fullName": "Zainab Ayomide",
+      "name": "Zainab Ayomide",
+      "email": "ayomidezainab782@gmail.com",
+      "phone": "+23408105122351",
+      "username": "Muritala51",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$fc794610cd88788fcf9f17ffbd62a719$ae56639f570d654f70522311cb9386db36a4b4f998175295b51ce194427d800461f11e249503b584a85152333982525c573fcedfae252dad0351460e1d288cbe",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1796975087648_a78c0318799108fa",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T07:42:23.632Z",
+      "activatedAt": "2026-12-11T07:45:42.794Z"
     }
   ]
 }
