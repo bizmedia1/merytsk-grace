@@ -7224,6 +7224,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T15:52:59.161Z",
       "expiresAt": 1797090779161
+    },
+    {
+      "id": "dac998dc-9908-4a2e-acb0-f79bb09f1904",
+      "firstName": "Osuya",
+      "lastName": "Rebecca",
+      "fullName": "Osuya Rebecca",
+      "email": "osuyarebecca4@gmail.com",
+      "phone": "+23408133630389",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bekka",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$a68f17441b7e47fd294e7e07dcf6b934$7d2f9f74428df0a8228b292a6b6978b44510ac7da152d1d68d37704ec09560c7e8128725244377e18f3ed38ce100e5c4c242c5a7b80c78cae9e3d433932f8113",
+      "registrationTokenHash": "0ef7a7bcf641e2bdc99eb68f660e0de6b5215061cb903098ea391a94a43b3a83",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:58:52.849Z",
+      "expiresAt": 1797091132849
     }
   ]
 }
