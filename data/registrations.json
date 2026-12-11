@@ -7564,6 +7564,23 @@
       "paymentId": "mt_1797008885535_6007d482bb7c0354",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T17:08:06.845Z"
+    },
+    {
+      "id": "e7decd3d-4946-4990-9058-7d7993f07bfa",
+      "firstName": "Divine",
+      "lastName": "Treasure",
+      "fullName": "Divine Treasure",
+      "email": "kaufmanlexi142@gmail.com",
+      "phone": "+23409045167805",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Treasure",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$e97104d72ab2d63ccba5c2847b553570$8ef6a8be5d2c362f4ebcff1dfb8d21b28849d96665ea5558fe1236171a1de000f634853744e023dadc8775539868acca7395c21383f62d83a5afc2aa0c9fa365",
+      "registrationTokenHash": "521395ebbc05305b1bb329dc33effadb7baa48aaa0d1404adf38c5b64f5d22f0",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:19:49.278Z",
+      "expiresAt": 1797095989278
     }
   ]
 }
