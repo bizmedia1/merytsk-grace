@@ -9434,6 +9434,36 @@
       "createdAt": "2026-12-11T14:08:19.052Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:38:18.000Z"
+    },
+    {
+      "id": "mt_1796998277192_a7753efe1889dd07",
+      "registrationId": "de25103e-4657-4d56-bcbb-ef87ad046eab",
+      "reference": "mt_1796998277192_996c919c0d",
+      "customerName": "Tifeh Mhi",
+      "firstName": "Tifeh",
+      "lastName": "Mhi",
+      "email": "judeboluwatife1@gmail.com",
+      "phone": "+23409055644357",
+      "username": "Tifeh",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9beb46cd5a2b74c1460dee6fcd09abb5$955a9743e6cdc3cbe6041ef1f43528ee5805634c310c2530af1d384d68478ee9ec725fd2543a3348b932a9071e763ce052ee24ad9e3ae73506147da2a1515b8c",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1810915144",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "e51aa58689374597a24cafcf8a14f19492cc3731cfb8493852db216cc0c04f13",
+      "activation": true,
+      "createdAt": "2026-12-11T14:11:20.309Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:41:18.000Z"
     }
   ]
 }
