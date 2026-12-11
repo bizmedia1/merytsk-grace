@@ -3714,6 +3714,40 @@
       "paymentId": "mt_1796988116066_1b1d1c369b9f0ce4",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:21:57.463Z"
+    },
+    {
+      "id": "de1b92e9-84fb-45dd-a97c-a3b91ffde006",
+      "firstName": "Raheem",
+      "lastName": "Islamiyah",
+      "fullName": "Raheem Islamiyah",
+      "email": "ajolayoayomide23@gmail.com",
+      "phone": "+23409057781093",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ajolayo",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$15eea49c65bd82dbeb06bb8c7a95b7b6$793207c2f5009fca3de641d2643c82055f8131d73b0fcd7ba29987a1a4394fbf3ca7897f685738250e832f1602cf33d0a4f007af4cfbe3ea2b9bc8508083eebc",
+      "registrationTokenHash": "55616bac4eb3b3852d19846a43ebf07cc344b24bec8e0d6188e12cc667d9cbd3",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:21:59.665Z",
+      "expiresAt": 1797074519665
+    },
+    {
+      "id": "d8ea89c2-fb1a-429f-ba3e-03036e7c1f15",
+      "firstName": "Great",
+      "lastName": "Becky",
+      "fullName": "Great Becky",
+      "email": "greatnwaohia@gmail.com",
+      "phone": "+23409132284707",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Becky",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$4736e1d7773befafd2ef7f3d128b8157$188fe9843ee842cc089910b0314bea68f773d64bc407e15a5bc1c6f656eb1038920694a7a0d072f1e5afa0d8247d1dfe408a254fc40564c892ae19f73b1e2106",
+      "registrationTokenHash": "0ee7a2a734daa607830a85c99142f43619f0a584f93bfb5ba3ef53e5f728d6ab",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:22:03.028Z",
+      "expiresAt": 1797074523028
     }
   ]
 }
