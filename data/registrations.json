@@ -8344,6 +8344,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T20:21:02.106Z",
       "expiresAt": 1797106862106
+    },
+    {
+      "id": "32ad558e-ea8f-453c-98d0-383ed272f9e4",
+      "firstName": "Sumayah",
+      "lastName": "Adebiyi",
+      "fullName": "Sumayah Adebiyi",
+      "email": "adebiyisumayah@gmail.com",
+      "phone": "+23409032678145",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mayyah",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$c57ab67dfdf53334cfa0fd6796c0bb31$6de38a9459ffaa9baa3d806337b1772363e08a81a58c27e1b75e8a7374d180ddca779c4c1f69ea6d0310ba52085623c07b90a78b1f6b3c52440d1932050a5b87",
+      "registrationTokenHash": "81c957b9b557282ae7298cf785675da5a5e700341de3322014357759de0115de",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:29:09.242Z",
+      "expiresAt": 1797107349242
     }
   ]
 }
