@@ -1397,6 +1397,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:29:52.112Z",
       "expiresAt": 1797064192112
+    },
+    {
+      "id": "f1aa51e7-ea63-4bac-bae2-23fb1a46aec4",
+      "firstName": "Hannah",
+      "lastName": "Funmilayo",
+      "fullName": "Hannah Funmilayo",
+      "email": "hannaholushola1675@icloud.com",
+      "phone": "+23408021167566",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Eyinju",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$4185b3d410149fcbd9423005cc929ec6$3d688fa74b390644d2c1a428b4e7933b1245e909738c6c3eef6b164275924ecb2ac6e16f7b2142e83587cf88f605ba6e94634ab47325ec23a85dbd274903e711",
+      "registrationTokenHash": "a509bef579d4e8989d12748f306f022d541f0fa6185211a627b9a752e04f6bcc",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:30:38.330Z",
+      "expiresAt": 1797064238330
     }
   ]
 }
