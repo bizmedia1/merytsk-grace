@@ -8597,12 +8597,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "62b7341ec4d29b6d5844941d0b5e906fd56d95df9f00733f640461687a03c965",
       "activation": true,
       "createdAt": "2026-12-11T13:24:27.975Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T13:54:27.000Z"
+      "activationExpiresAt": "2026-12-11T13:54:27.000Z",
+      "supersededAt": "2026-12-11T14:36:55.235Z"
     },
     {
       "id": "mt_1796995512116_49d562940ce0f13a",
@@ -9738,6 +9739,36 @@
       "createdAt": "2026-12-11T14:36:14.447Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T15:06:13.000Z"
+    },
+    {
+      "id": "mt_1796999813626_5fc24f8bfe6204b4",
+      "registrationId": "ca684deb-0619-49b6-92bc-f1da74132185",
+      "reference": "mt_1796999813626_3ac59b26cd",
+      "customerName": "Wasiu sodiq Adeshina",
+      "firstName": "Wasiu sodiq",
+      "lastName": "Adeshina",
+      "email": "soskidarts@gmail.com",
+      "phone": "+23409133193656",
+      "username": "soskid",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f49f14a590e96c0ba0537a886850d343$727f2d6106e52fbd86b946366da4682670193044f150e18fe8bc500b635f3d038f0ebbc46c2ef9efb7e10fd8eab5120730949e19206deeb00f0af5bc06e4a83c",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0854202481",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "5ac38f5d671d12fb2c7c331a94041887c4dab9b428343e788d09a8092d55a9e9",
+      "activation": true,
+      "createdAt": "2026-12-11T14:36:55.235Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T15:06:54.000Z"
     }
   ]
 }
