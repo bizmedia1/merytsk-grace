@@ -1224,6 +1224,23 @@
       "paymentId": "mt_1796976983236_0dc50ea454a677cc",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T08:16:24.290Z"
+    },
+    {
+      "id": "a71a6196-922e-48b4-92df-0dab49bd730c",
+      "firstName": "Abigail",
+      "lastName": "Adeparusi",
+      "fullName": "Abigail Adeparusi",
+      "email": "adeparusiabigail994@gmail.com",
+      "phone": "+23423481071916",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "AdeparusiX",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$65c42072a74d31aa3a819f0d56035235$b034e3d342f9e274c5aed5438647e13cb4e7308a19cef2c8945b518866a499af249776c14a8647ab827d289b9566e08b5750573fa06bb7ad23680b89fa867a60",
+      "registrationTokenHash": "36c45dfccacf4153fb437c577cc77bf0addc21a7bfa3149dfe7527a8246aa85d",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:16:59.501Z",
+      "expiresAt": 1797063419501
     }
   ]
 }
