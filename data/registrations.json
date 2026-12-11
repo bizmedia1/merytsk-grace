@@ -2660,6 +2660,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:39:41.112Z",
       "expiresAt": 1797071981112
+    },
+    {
+      "id": "c448cdc1-215b-4d79-a848-fbcb4ad6c046",
+      "firstName": "Juliana",
+      "lastName": "Esther",
+      "fullName": "Juliana Esther",
+      "email": "alowakenuesther@gmail.com",
+      "phone": "+23408128065802",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ayaoba",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$f9be2590fff37c0dfa2a7d53ee4a4562$2453e37db1218e9093bb2886528969f5d750333773fd78cf5439ee5d367ccddaf5bccc37f78223afeece9384e14108f96dfd898b6981ef02b489ef99257296df",
+      "registrationTokenHash": "0067798f49af8b7cbbc868990ab6e6af2b32b76fc0e565bed5b74eb96d6eb1c7",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:41:57.796Z",
+      "expiresAt": 1797072117796
     }
   ]
 }
