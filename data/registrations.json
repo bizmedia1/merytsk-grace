@@ -5352,10 +5352,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T12:26:28.834Z",
       "expiresAt": 1797078388834,
-      "selectedPackage": "master",
-      "paymentId": "mt_1796992841173_e29756640b88a8fb",
+      "selectedPackage": "director",
+      "paymentId": "mt_1796992935185_2fadc353ac5a9c2e",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T12:40:43.288Z"
+      "updatedAt": "2026-12-11T12:42:16.512Z"
     },
     {
       "id": "44a3af67-ef54-47d8-83de-c5fbd6e6b0fa",
