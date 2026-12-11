@@ -5834,6 +5834,36 @@
       "createdAt": "2026-12-11T11:38:52.326Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:08:52.000Z"
+    },
+    {
+      "id": "mt_1796989263725_eacd5512eac0f179",
+      "registrationId": "f3875293-6fdf-4ba0-852c-63a327375f8e",
+      "reference": "mt_1796989263725_428d81829b",
+      "customerName": "Blessing Billy",
+      "firstName": "Blessing",
+      "lastName": "Billy",
+      "email": "billyblessing29@gmail.com",
+      "phone": "+23409036488426",
+      "username": "billybless",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b2f1acad68674f194f69bc5e719b9b8a$635b04e8524a4849fad71ec8010b155963b78974f866512db0682b53a3689b84050b9d8ab2ccf95ddf1d587d36fe6b852fc33e4af6896bc571680186c069b6a7",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0473205236",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "a6d0275462cba894d8f7336b3381f87fabfbef763c64bc0548f6a8da01024222",
+      "activation": true,
+      "createdAt": "2026-12-11T11:41:04.884Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:11:04.000Z"
     }
   ]
 }
