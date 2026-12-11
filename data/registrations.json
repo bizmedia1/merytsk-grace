@@ -7402,6 +7402,23 @@
       "paymentId": "mt_1797006244330_a9f2c55b303498bc",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T16:24:05.954Z"
+    },
+    {
+      "id": "98b565c1-2c07-4a75-82d3-8b63f91c233c",
+      "firstName": "phina",
+      "lastName": "chi",
+      "fullName": "phina chi",
+      "email": "muogbophina@gmail.com",
+      "phone": "+23407041175442",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "phinzyy",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$5a968d151ab73314b76bb293f5b641c3$9270d07872f01cac23ae915207d407f4d1e2982bb505ac0e0d86469f75dc9cc6faab9dd79d98830a0368d29465a5837d0ddeab190967c2a653ea1ae00dcf8af0",
+      "registrationTokenHash": "3dbff6977f78cb4db6ee54356e96ff3352dab33e2a42de43ffd4b5f70166a31e",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:25:39.364Z",
+      "expiresAt": 1797092739364
     }
   ]
 }
