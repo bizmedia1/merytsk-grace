@@ -5882,6 +5882,23 @@
       "paymentId": "mt_1796994965900_e17bdeb8cd366e7f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:16:08.810Z"
+    },
+    {
+      "id": "131f4ba2-4d3f-446e-800d-9f57de3b7ae7",
+      "firstName": "Favour",
+      "lastName": "Oghenekevwe",
+      "fullName": "Favour Oghenekevwe",
+      "email": "oghenekevwefavour@gmail.com",
+      "phone": "+23407055435736",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "John",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$a1f99bef934ff721f245aae00a877523$58a8a9a44095e1ee7330cafdabee944888dbea7a97f81b7caa36ec0150c002d6a4f7e0db279ae4c9bc34352bfe2c7f5e31a2d87c0b4b68a022087c6fb03592fb",
+      "registrationTokenHash": "5db0dadaf21ce8816a6116f93c9afc305a7284dda4234bd8047bb7a40af76884",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:18:11.948Z",
+      "expiresAt": 1797081491948
     }
   ]
 }
