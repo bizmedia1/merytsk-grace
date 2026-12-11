@@ -5793,6 +5793,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:06:40.196Z",
       "expiresAt": 1797080800196
+    },
+    {
+      "id": "58a97f4f-318a-418a-85fd-bf8449e25427",
+      "firstName": "Gift",
+      "lastName": "Ile",
+      "fullName": "Gift Ile",
+      "email": "oluchiile7@gmail.com",
+      "phone": "+23409040041610",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kelvin",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$44eaf322fb42fa848b11e2b91135575a$6a80f2f9fc8be715fdd217bf06efafc4045ae3f0c475fcfb9739978a4fcfcbc1257a35eb276496a49bc211b6ce741b7dce39afdbbf2dabb14d7104ee9fd4807d",
+      "registrationTokenHash": "d04afbf9952626d03a14bca4ac63db778f2b87547a6371d10fe50fd7ee17b49a",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:10:27.639Z",
+      "expiresAt": 1797081027639
     }
   ]
 }
