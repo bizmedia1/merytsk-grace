@@ -6621,6 +6621,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:26:02.304Z",
       "expiresAt": 1797085562304
+    },
+    {
+      "id": "d3ec1d6b-1093-4beb-8ed6-52cae5d09dc2",
+      "firstName": "Chidera",
+      "lastName": "Blessing",
+      "fullName": "Chidera Blessing",
+      "email": "cb8672046@gmail.com",
+      "phone": "+23408085541636",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Calista54",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$fee5188cbab699ad87b2e94409404503$e82f542118829b4709ab9f3f1bd4c3e8e67682b0bb9592bf663df46c650fa5d7b931d58fd3e46e86a0873a017a3485ed98594cd20cbcc77881957e99c5c2c240",
+      "registrationTokenHash": "4b245225052575af9356d058b5ad11b76ad6f6e0ae6f100e49577e6c87de877e",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:26:19.245Z",
+      "expiresAt": 1797085579245
     }
   ]
 }
