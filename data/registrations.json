@@ -1899,6 +1899,23 @@
       "paymentId": "mt_1796979303754_a1a7e5f30d490de6",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T08:55:04.983Z"
+    },
+    {
+      "id": "8ac862ed-8e6a-4377-b3e4-d3690db48c55",
+      "firstName": "Favour",
+      "lastName": "Sampson",
+      "fullName": "Favour Sampson",
+      "email": "sampsoniniobong69@gmail.com",
+      "phone": "+23409052072050",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Favee01",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$0eef27906f92a552590e7ef6e88da6e1$1242771de8477d69a7b48f8042acd4e24ce768a012b70eb66745f2fb625d536a21e4b2240426c77bbd5630af4a4fbc9fac29e33f7fff64de6d4c7808d1fefebb",
+      "registrationTokenHash": "fe51fcb064ffef5035777ae67e47f3f17304f082bd0dcc9b232a034e4b33a5fd",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:56:03.285Z",
+      "expiresAt": 1797065763285
     }
   ]
 }
