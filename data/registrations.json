@@ -1629,6 +1629,23 @@
       "paymentId": "mt_1796978582699_904f12dc81a54879",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T08:43:03.928Z"
+    },
+    {
+      "id": "5c65f237-7c33-4ad0-a464-f9859d45d0fc",
+      "firstName": "Timoty",
+      "lastName": "tomilola",
+      "fullName": "Timoty tomilola",
+      "email": "holuwatomilolatimothy1@gmail.com",
+      "phone": "+23409169799266",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "tomilola",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$ddf97eef6e20ce9c049b6d30f10bdc55$f3daed734216da64a516a25b42ed6403bb774f8f933969e2e96cae66b45a8907cfcb2ab1f2a543a50bf47a54f703b6afec85832c35cbecb1d250d491fa8f2e9d",
+      "registrationTokenHash": "ecd715f1792cdbd313cd62f536e37e1f784f8723587f7fe06baee0cc9d0476bc",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:43:20.907Z",
+      "expiresAt": 1797065000907
     }
   ]
 }
