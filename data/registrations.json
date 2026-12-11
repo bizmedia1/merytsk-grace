@@ -3032,6 +3032,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:08:04.259Z",
       "expiresAt": 1797073684259
+    },
+    {
+      "id": "2db59d43-b91e-4db8-a60e-edf9302a1bdf",
+      "firstName": "Praise",
+      "lastName": "Oluoma",
+      "fullName": "Praise Oluoma",
+      "email": "quinollie123@gmail.com",
+      "phone": "+23407015387766",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "quinollie",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$5ebc6104bbd1c861623a5840eb887486$c90633af5aee96cdd4a0df5efc4880027d60e60728a55bdb14e62dd1715164a70514310ef2dc93f95d5259c4d4c48864b6784469f886df1ac557aef9278a177f",
+      "registrationTokenHash": "fb3c39e9726fe84be0aba169c921caaae8e29618cf7f7ef9865932285d37eeba",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:08:14.101Z",
+      "expiresAt": 1797073694101
     }
   ]
 }
