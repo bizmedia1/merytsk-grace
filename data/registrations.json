@@ -7090,6 +7090,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T15:34:55.349Z",
       "expiresAt": 1797089695349
+    },
+    {
+      "id": "b0daacd7-b701-4cad-ba91-9e9129f7197f",
+      "firstName": "Daniel",
+      "lastName": "Ibukun",
+      "fullName": "Daniel Ibukun",
+      "email": "danieladekunle20@gmail.com",
+      "phone": "+23407052508746",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Grace1234",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$63a006cab5e828fd56924543c994f483$bf4fd6765584e78d1213d3910ce76e3a67c82b66f16ef99960fa238a5017df71d52fcb1a14db2b34295efd62d0366ae7ea5ab30b3a08f7f2463126e2a7751ebb",
+      "registrationTokenHash": "8ff1e8feb41cc45353801d5f8a0efa6d7c2a4ff4b1c6b8cff1a5f1b342573917",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:35:26.323Z",
+      "expiresAt": 1797089726323
     }
   ]
 }
