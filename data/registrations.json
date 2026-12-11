@@ -3557,6 +3557,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:19:40.631Z",
       "expiresAt": 1797074380631
+    },
+    {
+      "id": "c98c3d79-f0e0-4f86-9e71-a659dd308ac1",
+      "firstName": "Yvonne",
+      "lastName": "Idahosa",
+      "fullName": "Yvonne Idahosa",
+      "email": "yvonnelegendary@gmail.com",
+      "phone": "+23407063955472",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "legendary3",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$6513f374b225cbd324efb50acea2e00a$e58a84a5e95fc17e4bb97173f6d920de66e76b502b917ff759d01f1782e057a55860bbf9d3848b5e429bdaba67024afc4654d2b53454f58731db5471e1657a40",
+      "registrationTokenHash": "42835919e49e61c0af6968851759e9797923cea3548d13cc87d376236162037b",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:19:56.639Z",
+      "expiresAt": 1797074396639
     }
   ]
 }
