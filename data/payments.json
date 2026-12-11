@@ -9708,6 +9708,36 @@
       "createdAt": "2026-12-11T14:34:59.973Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T15:04:59.000Z"
+    },
+    {
+      "id": "mt_1796999772111_e1e745a3b22cb139",
+      "registrationId": "20485cf0-2382-4b6d-a339-4932cedbac36",
+      "reference": "mt_1796999772112_3213ae9979",
+      "customerName": "Immaculate Uchenna",
+      "firstName": "Immaculate",
+      "lastName": "Uchenna",
+      "email": "uchennaflorence29@gmail.com",
+      "phone": "+23407043036379",
+      "username": "immababy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$35b0c51af57cfb328d3e002ac514f908$837a44a6750e523ed62df9f764101c18c557f7d54dc16cdf3204198272191bec9d52d8ad681d6fea375b0c869684ab56df8e64c8ff8825931b8ef45dfac843fa",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2003690662",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "6da14e776ecd240ab480e2c2fe4c0b88660a835805caa510282c5c5fbf3713b9",
+      "activation": true,
+      "createdAt": "2026-12-11T14:36:14.447Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T15:06:13.000Z"
     }
   ]
 }
