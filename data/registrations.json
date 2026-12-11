@@ -1976,6 +1976,23 @@
       "paymentId": "mt_1796979664921_86c068d696513d61",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:01:06.289Z"
+    },
+    {
+      "id": "a41ebd24-af70-4f46-9b68-68bed2956930",
+      "firstName": "Great",
+      "lastName": "Becky",
+      "fullName": "Great Becky",
+      "email": "greatnwaohia@gmail.com",
+      "phone": "+23409119379887",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Becky",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$89295ec48d65ea4cc01d164f700dc116$a5da38dfecc524db72923f7772d59eb83859a4ea0c159b8fe38197a13561f0e9ee5bd645f00f57f5a56484add0f92ceceea8c46cb32b37fc8c59e61409082374",
+      "registrationTokenHash": "ad18e794b5d1966d306c1bc2868fff6e3a82e1e395df7d179a4fd593aa902e0b",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:02:04.546Z",
+      "expiresAt": 1797066124546
     }
   ]
 }
