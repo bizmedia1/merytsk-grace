@@ -8158,6 +8158,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:33:37.078Z",
       "expiresAt": 1797104017078
+    },
+    {
+      "id": "ce5d3388-ffad-4656-8de3-0d8dc0826013",
+      "firstName": "Ayo",
+      "lastName": "Mide",
+      "fullName": "Ayo Mide",
+      "email": "ajayi.oreofe08@gmail.com",
+      "phone": "+23490915120152",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mide234",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$cd698629ae008bbca4d849101a17fb3d$69d8a961bae73854c8c4ba94297009d53c0b816d80f4b13def8d9ec31a65a3708766abed2a60e70a0610d34642a60150992e658b184b85802457ba05a46d67a8",
+      "registrationTokenHash": "40f0eaa37f9b6f9838c61c49281342ad9621e0fcbbff660dc3c0fa360cf4332c",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:33:40.984Z",
+      "expiresAt": 1797104020984
     }
   ]
 }
