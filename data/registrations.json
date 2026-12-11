@@ -7151,6 +7151,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:42:26.616Z",
       "activatedAt": "2026-12-11T15:44:04.843Z"
+    },
+    {
+      "id": "81abb283-b151-46e8-8eb9-df7c51bbb3fc",
+      "firstName": "Akinbo",
+      "lastName": "wuraola",
+      "fullName": "Akinbo wuraola",
+      "email": "akinbowuraola7@gmail.com",
+      "phone": "+23407064738445",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "diwura19",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$627cadc1a0765776902bed423ae27e7c$08d0be9490197592ef314e7d8991f4150d7a7088ef5475ffea4f22384eee4bfd4ea96f06758264c1cbfa1a8028f2175cdc4afbefeca31f6d7d85daba1088231c",
+      "registrationTokenHash": "a5f7e0c4571a802cc489080818617efb60da040ac0c8f456e5bd609c344c5328",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:45:00.078Z",
+      "expiresAt": 1797090300078
     }
   ]
 }
