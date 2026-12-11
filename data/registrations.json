@@ -2821,6 +2821,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:54:02.602Z",
       "expiresAt": 1797072842602
+    },
+    {
+      "id": "d3cee71e-2f1e-46ba-ad13-69b3e067a83f",
+      "firstName": "Kareem",
+      "lastName": "Omotolani",
+      "fullName": "Kareem Omotolani",
+      "email": "omotolanikareem9@gmail.com",
+      "phone": "+23409014467278",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Motolani",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$ba83d3bf10e217f3b73d2c92c5e3c96b$c82c33ea8d8e0cd1ebf2da1fb6bbed2f792f9281b37370572c6fd21ba12a1c12cf7b5c196e3ead4a3f8ca17219c6124e6d5e225df9a9f184b26da4133f35f6d4",
+      "registrationTokenHash": "9268e34ce535a27008accaa98a95ee5b49d10ae5a9869e495740823ba2a8e94e",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:56:57.883Z",
+      "expiresAt": 1797073017883
     }
   ]
 }
