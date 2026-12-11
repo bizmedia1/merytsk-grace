@@ -599,6 +599,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T08:52:21.829Z",
       "activatedAt": "2026-12-11T08:53:21.097Z"
+    },
+    {
+      "id": "mt_user_1796979718759_d6734aa35113",
+      "firstName": "Akinyele",
+      "lastName": "Oyinkansola",
+      "fullName": "Akinyele Oyinkansola",
+      "name": "Akinyele Oyinkansola",
+      "email": "akinyeleoyinkansola544@gmail.com",
+      "phone": "+23409012461686",
+      "username": "Oyinadun",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d75de1d16a7274d6e9449a306e529c35$e1bc9bb998c910b1b88e681086c1a72a5366dd06b7d2743b394208a6ce97f1f5824826e43618cd8114c3529cd8691c6bd02731ae702d9c8dc4d04719ae11d91f",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796979525549_7322fcc50c0c46f3",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T08:24:10.737Z",
+      "activatedAt": "2026-12-11T09:01:58.759Z"
     }
   ]
 }
