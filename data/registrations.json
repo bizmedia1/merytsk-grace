@@ -1283,6 +1283,23 @@
       "paymentId": "mt_1796977438318_a2c118df84b3b86c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T08:23:59.682Z"
+    },
+    {
+      "id": "452cf77b-7add-4786-a2b8-f08605102d72",
+      "firstName": "Akinyele",
+      "lastName": "Oyinkansola",
+      "fullName": "Akinyele Oyinkansola",
+      "email": "akinyeleoyinkansola544@gmail.com",
+      "phone": "+23409012461686",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Oyinadun",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$d75de1d16a7274d6e9449a306e529c35$e1bc9bb998c910b1b88e681086c1a72a5366dd06b7d2743b394208a6ce97f1f5824826e43618cd8114c3529cd8691c6bd02731ae702d9c8dc4d04719ae11d91f",
+      "registrationTokenHash": "34a7694d7aa524074a1a20bd48b0352f431823800736c008c784f712c72eeeee",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:24:10.737Z",
+      "expiresAt": 1797063850737
     }
   ]
 }
