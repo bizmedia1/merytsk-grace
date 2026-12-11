@@ -8712,6 +8712,23 @@
       "paymentId": "mt_1797025603992_3e6d470963c73a53",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-11T21:46:44.799Z"
+    },
+    {
+      "id": "9cec8a8d-4d77-4605-bf66-09da0bfd41dc",
+      "firstName": "Faith",
+      "lastName": "Akinyomi",
+      "fullName": "Faith Akinyomi",
+      "email": "abimbolaakinyomi5@gmail.com",
+      "phone": "+23407032896124",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Faith12",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$9bcac791b3ee09db5a23a361abf55cca$5759b7359604139136d93b1270ec54fddd87839d8f6cc03cf69effc10680f97c3314486bb8031f22d84cbc911bc9e7ea42d26b9918edf5ca495a28b19f98b049",
+      "registrationTokenHash": "f76f1682c9e3863e5db99dc8273cdea480c917e63eb375003710f5ab8ee547cd",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:46:50.957Z",
+      "expiresAt": 1797112010957
     }
   ]
 }
