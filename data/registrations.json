@@ -8899,10 +8899,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T22:20:12.731Z",
       "expiresAt": 1797114012731,
-      "selectedPackage": "master",
-      "paymentId": "mt_1797027654102_c106e378710e1ab7",
+      "selectedPackage": "creator",
+      "paymentId": "mt_1797027667685_be398878078ddbdc",
       "paymentMethod": "checkout",
-      "updatedAt": "2026-12-11T22:20:54.857Z"
+      "updatedAt": "2026-12-11T22:21:08.453Z"
     }
   ]
 }
