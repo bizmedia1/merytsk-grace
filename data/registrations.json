@@ -2210,6 +2210,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:44:42.284Z",
       "expiresAt": 1797068682284
+    },
+    {
+      "id": "e958ce3a-c0e6-45f6-9db1-e64f171dd872",
+      "firstName": "Quadri",
+      "lastName": "Barakat",
+      "fullName": "Quadri Barakat",
+      "email": "quadribarakat17@gmail.com",
+      "phone": "+23409129083661",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Omolabake",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$cb7e10fe30e666ba7489639fabd49f77$75f069c7faec5496f7cfcd886e6ea226be47f0452f2630e63168fa397255aea39e04cae697eeadf778fd8bb3f3ce9c09eb6d741ed85f10622faf918249f3c00a",
+      "registrationTokenHash": "90f83d7af013ade2edab6b78e01aad80e6bb579ff8edefca6d18bdda9c10c709",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:44:48.572Z",
+      "expiresAt": 1797068688572
     }
   ]
 }
