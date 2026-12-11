@@ -7825,6 +7825,23 @@
       "paymentId": "mt_1797014011350_9d44cf0e49b0f299",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T18:33:32.713Z"
+    },
+    {
+      "id": "c530bc21-b0a0-4788-b010-945af01b90ca",
+      "firstName": "AMAH",
+      "lastName": "CHIBUZOR",
+      "fullName": "AMAH CHIBUZOR",
+      "email": "emperordaniel10@gmail.com",
+      "phone": "+23408126009346",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "EVILBANDIT",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$03c819e88dfcc8a8ed3c48ff970fb5ab$9b006837459b14661480c3df6d370f34feb59e61deffbac45bcac6f2207c0c4afac493e95eb548eebdd7f6524f61feefc1525159017183156260fcdaa2f3899a",
+      "registrationTokenHash": "92d0d75b21911abadc4890426c2b88c248a52187b5d83daf688b2fc11d544a70",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:34:09.624Z",
+      "expiresAt": 1797100449624
     }
   ]
 }
