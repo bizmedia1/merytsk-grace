@@ -2981,6 +2981,23 @@
       "paymentId": "mt_1796987187885_097d861a85ddc86b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:06:29.502Z"
+    },
+    {
+      "id": "65bf1a97-e699-459e-8e8e-fdc5762e2282",
+      "firstName": "John",
+      "lastName": "Chinese",
+      "fullName": "John Chinese",
+      "email": "johnchinese070765@gmail.com",
+      "phone": "+23409011702025",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chinese3",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$019800deee16af1085ce64cfa57294b3$f153163ecb211b0de2ef149472bd27297652857711382d1af3f12f19b39ca9f8aa426e86aeb296971fb05d0d26d37b3159a86473308183cae5e5c504243a1ff5",
+      "registrationTokenHash": "1918fd7d34dae5fff08723d41d2f977ffd4e519492c6962a2f86f404f7a50762",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:06:37.927Z",
+      "expiresAt": 1797073597927
     }
   ]
 }
