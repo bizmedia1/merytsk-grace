@@ -974,6 +974,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T06:13:29.185Z",
       "expiresAt": 1797056009185
+    },
+    {
+      "id": "e43b37ff-5a76-4780-ad30-a4d2b5fddc33",
+      "firstName": "Netife",
+      "lastName": "Nelly",
+      "fullName": "Netife Nelly",
+      "email": "puritylilia6@gmail.com",
+      "phone": "+23480572208361",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Netife",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$a7bac68239510fe23f31134cf1a95c99$76123ef65c91ee2b7d323fc0350464baa3b9c11f8096ad05fb5cfca54ed3e6d7fd9b6ad6fb206fed8879685f6a2ade86d88ccd4457326a93304dd94d785afc59",
+      "registrationTokenHash": "36c0a38b5bdc81df7414f835cb0b55a11f16f58f2c7592fcb88f487a5637eb9d",
+      "status": "pending",
+      "createdAt": "2026-12-11T07:00:35.696Z",
+      "expiresAt": 1797058835696
     }
   ]
 }
