@@ -5479,6 +5479,23 @@
       "paymentId": "mt_1796992669756_a76352eff8cbe327",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:37:51.035Z"
+    },
+    {
+      "id": "789ed134-bb26-48c2-84d4-494807758da1",
+      "firstName": "Oyoh",
+      "lastName": "Kehinde",
+      "fullName": "Oyoh Kehinde",
+      "email": "oyohkehinde@gmail.com",
+      "phone": "+23407046550054",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "FENDEX",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$0d1ea86f443a5c889169a54cd0210edf$354bd120a1f7fa35aea632d0ceb6a2ec827e58565b8161121e6c9809e59211f677e7cf328f17aedb9ac99241966f1fe40b6df4adf8e2a35fac8fe94920b96bde",
+      "registrationTokenHash": "521a6dc173d2171e561e199f3a6dc23bdfd841991ae98459ab6731636fd29c28",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:38:45.493Z",
+      "expiresAt": 1797079125493
     }
   ]
 }
