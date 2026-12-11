@@ -7922,12 +7922,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1510000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "1d6306345e3c0548b216d7d1da4b8382028467f3d9b19c53614f6325b8d833d2",
       "activation": true,
       "createdAt": "2026-12-11T12:40:43.288Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T13:10:42.000Z"
+      "activationExpiresAt": "2026-12-11T13:10:42.000Z",
+      "supersededAt": "2026-12-11T12:42:16.512Z"
     },
     {
       "id": "mt_1796992918521_13ed7d00adc850a3",
@@ -7958,6 +7959,36 @@
       "createdAt": "2026-12-11T12:41:59.585Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T13:11:59.000Z"
+    },
+    {
+      "id": "mt_1796992935185_2fadc353ac5a9c2e",
+      "registrationId": "a586867d-ca45-4328-ac2c-c3ebf856f946",
+      "reference": "mt_1796992935185_c3118a211c",
+      "customerName": "Esther Adedeji",
+      "firstName": "Esther",
+      "lastName": "Adedeji",
+      "email": "amayahhoert@gmail.com",
+      "phone": "+23409035891766",
+      "username": "esther",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3e3a32359c7c130594a21859af468233$33a4fdf28d9aec1df52657a56e04d59cb7cfa19a2eb2d1872ccb8a66b20d7864024cfa1e5715d4acd5a41f52e59112bfd5dca3ce9a82d188bbfecdb7d48583fe",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0307443043",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "09f015ce537b5c4a58e97d00b9e8e2b069ad42bd03d94eaebff7710ffcd70536",
+      "activation": true,
+      "createdAt": "2026-12-11T12:42:16.512Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T13:12:16.000Z"
     }
   ]
 }
