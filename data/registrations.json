@@ -5350,6 +5350,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:26:28.834Z",
       "expiresAt": 1797078388834
+    },
+    {
+      "id": "44a3af67-ef54-47d8-83de-c5fbd6e6b0fa",
+      "firstName": "Olaniyan",
+      "lastName": "Bisola",
+      "fullName": "Olaniyan Bisola",
+      "email": "olaniyanbisola8@gmail.com",
+      "phone": "+23408161701493",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bislad",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$e8c014bddef47f20a3dd5b0ea2324379$7f45b998cd807d698a649f3410704ae6b23a2b736b3d88df03de860ed1990b073c542152fee15c452571d34268a1c51e7da7430c1f5a4060d7fc47ac3a6caf08",
+      "registrationTokenHash": "7a34f35c8d28e41177422c96856e57b6b6167b57d8505d2fb26de12e01cc02c6",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:27:24.978Z",
+      "expiresAt": 1797078444978
     }
   ]
 }
