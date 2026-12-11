@@ -2566,6 +2566,23 @@
       "paymentId": "mt_1796985106256_05bb38851eac429d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:31:47.508Z"
+    },
+    {
+      "id": "b5287353-fb9f-48ee-ae18-87ac4f7f87d8",
+      "firstName": "Ella",
+      "lastName": "Victoria",
+      "fullName": "Ella Victoria",
+      "email": "ezeimovictoria1@gmail.com",
+      "phone": "+23408132259700",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ella",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$222fcdb55168817d6c3304d82e701bf5$526e4ee884c1114774c8234484ba38970edaec4824153de204ce45b65d8fa899ce6386a901ba5c9b120676d35dccc5f2c64a0d2369d44bf0a53077b82e427471",
+      "registrationTokenHash": "645d6e9fc74c7e705cebef631853ad24a463ba41dda4592323e4c1dbca6937ac",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:33:08.918Z",
+      "expiresAt": 1797071588918
     }
   ]
 }
