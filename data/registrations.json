@@ -3382,6 +3382,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:13:38.148Z",
       "expiresAt": 1797074018148
+    },
+    {
+      "id": "9a19bcfc-09b6-4339-b924-77ff92d18990",
+      "firstName": "Precious",
+      "lastName": "Eli",
+      "fullName": "Precious Eli",
+      "email": "preciouseli33@gmail.com",
+      "phone": "+23408084130054",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Preshy12",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$90ac0259078b6cdd876cbbc3f4c9db8a$ec0d9c7efc7f274db533f2bae68cc90219ce5c1f48d231556f88f7f1440f83f277869b77ec6edaf54985e06193fd608954a2585b3ac6e72fc0ea28475b4f56f1",
+      "registrationTokenHash": "d056a896076a8c10307b2792360310023383227aad7c8ea5102a6ec141b4c324",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:13:49.540Z",
+      "expiresAt": 1797074029540
     }
   ]
 }
