@@ -4793,6 +4793,23 @@
       "paymentId": "mt_1796990633424_22bd2c59f5a4181d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:03:54.427Z"
+    },
+    {
+      "id": "b429ea3b-b5e6-4cd8-b025-8a56109cb9e3",
+      "firstName": "ANNETOR",
+      "lastName": "GIDEON",
+      "fullName": "ANNETOR GIDEON",
+      "email": "gideonannetor@gmail.com",
+      "phone": "+23408069570977",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nesky34560",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$29e796766285643fc20b039ab5e330d3$d172c5b6ff024878f17efd57d9df055efabbeefd42c94f5ccfef5fdb99a819aa7345e9795a2069cb754219d5e1b4a35a0d514479b00e0e41be6a45684859e011",
+      "registrationTokenHash": "b04b3f623cccc194056d523861ed928ca87a1554b0dd088d5f5f25a814da3dc1",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:04:11.907Z",
+      "expiresAt": 1797077051907
     }
   ]
 }
