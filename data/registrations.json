@@ -5979,6 +5979,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:22:46.285Z",
       "expiresAt": 1797081766285
+    },
+    {
+      "id": "09df6819-899b-427a-a80e-b8d15f208e23",
+      "firstName": "OFFIONG-AWAN",
+      "lastName": "ASUQUO",
+      "fullName": "OFFIONG-AWAN ASUQUO",
+      "email": "offiongawanasu@gmail.com",
+      "phone": "+23409131586564",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "fifi",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$6fce2a802b2b64ed94e1ff52d69e275d$404973ae26f179b21a2770bf05d2233a2839170b01fab3a86ed0936564cba3397addf3395e4df8bfee6d0e61a93e2a0e6ad01ab11ddc596d9f5dd33abcbadf62",
+      "registrationTokenHash": "f6eab347af42b987722bd279cffb3083d7fa74437bd53c31462bd58094bbc9a2",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:24:01.279Z",
+      "expiresAt": 1797081841279
     }
   ]
 }
