@@ -6414,6 +6414,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:03:12.491Z",
       "expiresAt": 1797084192491
+    },
+    {
+      "id": "0d10162f-0d35-4c81-8f4f-23fd2bf0f9de",
+      "firstName": "falaju",
+      "lastName": "ayomide",
+      "fullName": "falaju ayomide",
+      "email": "falajuayo2021@gmail.com",
+      "phone": "+23407011232871",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Barakat",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$a7f2ec37420690a12a02663515223d97$8e7aba35d85cbf7fba24907bf4f4acab4b1b015d526bcfa1346826f1d32f2f9051f08a27cf7f475489c18d5499eab190ef2ab4ccffc8fd3d24efe592800510c3",
+      "registrationTokenHash": "1084830408541f45d170c26925946f0c564add02238c3c6033aaf20c1ca06ea5",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:03:25.230Z",
+      "expiresAt": 1797084205230
     }
   ]
 }
