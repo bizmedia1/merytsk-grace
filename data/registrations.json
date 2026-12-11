@@ -5941,6 +5941,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:22:18.019Z",
       "expiresAt": 1797081738019
+    },
+    {
+      "id": "4a6fd317-af87-46c0-b734-fbd7a53dfa5a",
+      "firstName": "Linda",
+      "lastName": "Mara",
+      "fullName": "Linda Mara",
+      "email": "lindamara@gmail.com",
+      "phone": "+23408150418376",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mara",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$9f5162a2b7be226055d875d09d1c8729$2dd80b92fc2e02f0eba9c500065baec986b005cea26221e77090bd6b887e236db0c2ebc789aaaf119297e4fe15ad7e96cc4bdd80932be8cbcdb2dce8ec5da705",
+      "registrationTokenHash": "43bf342a4693175ba309735ef70ebe4ace3d69a3d002c24bb1c04d023e514539",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:22:38.837Z",
+      "expiresAt": 1797081758837
     }
   ]
 }
