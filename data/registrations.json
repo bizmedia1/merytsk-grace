@@ -1008,6 +1008,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T07:36:43.377Z",
       "expiresAt": 1797061003377
+    },
+    {
+      "id": "c3e8d2c4-cfbb-402c-b8d9-38d2c4b95935",
+      "firstName": "OLAYIWOLA",
+      "lastName": "Nafisat",
+      "fullName": "OLAYIWOLA Nafisat",
+      "email": "kabirolayiwola6@gmail.com",
+      "phone": "+23408133068167",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Olayiwola",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$6ffcb0597103c6e22c52739130b0a1f9$a4b1d47076918766e3b12e44faf55ec5f45938f686a353bd5f1d4e1a8641a8bd6f0dc646ff7d4ba17dc3b41acd49738f356468481e4c81bb373d9e3a8cea3576",
+      "registrationTokenHash": "3c3134004c14784d298ab477fafb47aa92837b8b9d60af412093bed8f2a5a018",
+      "status": "pending",
+      "createdAt": "2026-12-11T07:37:31.254Z",
+      "expiresAt": 1797061051254
     }
   ]
 }
