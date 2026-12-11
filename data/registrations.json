@@ -2070,6 +2070,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:08:01.802Z",
       "expiresAt": 1797066481802
+    },
+    {
+      "id": "a0044848-e745-43c0-9250-2018cda3c7dc",
+      "firstName": "David",
+      "lastName": "Odeyemi",
+      "fullName": "David Odeyemi",
+      "email": "davidodeyemi52@gmail.com",
+      "phone": "+23409133123864",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "papilo",
+      "referredBy": "tomilola",
+      "passwordHash": "scrypt$85d08ee3d29e3cadc523bb31aa398388$762c73cba58d04290be9f72c1427d6cbce33d36adcc9052b0faba0425a561c8eaf240a2ed8041b7069c489afe589de86b5bc201e5bcb372198081d3c9a5880a4",
+      "registrationTokenHash": "c885a35825b5b59843a14cc09880df6be10a2349624cffc8a7e6fe393231de25",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:37:36.730Z",
+      "expiresAt": 1797068256730
     }
   ]
 }
