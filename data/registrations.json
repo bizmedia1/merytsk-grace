@@ -7522,6 +7522,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T17:05:07.890Z",
       "expiresAt": 1797095107890
+    },
+    {
+      "id": "e2c9f80d-c14b-4a6e-9ea3-08dbb71bc58a",
+      "firstName": "mistura",
+      "lastName": "Akinlana",
+      "fullName": "mistura Akinlana",
+      "email": "misturatakinlana@gmail.com",
+      "phone": "+23407057236947",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "missy",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$2013c0ac13a6b3c1935065cb8acddbd6$d2f057db73eb007885635fea1c72f2619f224325cd3b280cc196a884fc918ec2464c3c00d61bdf5df419481ec27814e64a5ca009895c8dc60dcb22ecd73034be",
+      "registrationTokenHash": "3fa665e2c68fb7ac4d1ed2b4a0da00c4def2b67674230973d27c08460afe3578",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:05:53.872Z",
+      "expiresAt": 1797095153872
     }
   ]
 }
