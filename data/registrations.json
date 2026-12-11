@@ -6488,9 +6488,13 @@
       "referredBy": "FENDEX",
       "passwordHash": "scrypt$3553ec50a92d48081289839114397e7b$20e81b8291ec0d64d43f993d32cc67f777800963ed52e9f65b321ecdabb2456ddddb0bd7eda9dee91f68565a61a9c46d290c33b6ec10daa0c661d22cef5ef2d7",
       "registrationTokenHash": "c50adc5dffb8c7d0ab65997af42e18b8d25697e4b22d797fe509ed4166609d73",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-11T14:05:19.564Z",
-      "expiresAt": 1797084319564
+      "expiresAt": 1797084319564,
+      "selectedPackage": "trial",
+      "paymentId": "mt_1796997936073_76f9f5491823c44e",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-11T14:05:37.403Z"
     }
   ]
 }
