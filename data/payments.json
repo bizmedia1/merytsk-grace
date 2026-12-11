@@ -5592,6 +5592,36 @@
       "createdAt": "2026-12-11T11:31:28.673Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:01:27.000Z"
+    },
+    {
+      "id": "mt_1796988757642_049e5ad9f87293c5",
+      "registrationId": "cc18c269-a91a-4ada-a782-764434b401d3",
+      "reference": "mt_1796988757642_98782f3a9c",
+      "customerName": "Bright Ikechukwu",
+      "firstName": "Bright",
+      "lastName": "Ikechukwu",
+      "email": "brightikechukwu548@gmail.com",
+      "phone": "+23409157235591",
+      "username": "Bright",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f78fcd9faae362aedde485b8a0ea3357$ccefad3c4af6dbf5b8381498eae455e9e9701279e84bd6da7b7ff39a5a10d909cd757313e912d19b9fd64eb4c2d93bc93a77e9c3d5718bafd094584445e54c12",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1063938718",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "9f7b27e3376301d3c9bbdc444c79c96890f2e0f9df0f79d8f2e9dd9a28ebd3a2",
+      "activation": true,
+      "createdAt": "2026-12-11T11:32:39.143Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:02:38.000Z"
     }
   ]
 }
