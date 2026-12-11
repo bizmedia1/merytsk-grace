@@ -7787,6 +7787,23 @@
       "paymentId": "mt_1797013659582_e14b70be6e047f39",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T18:27:40.900Z"
+    },
+    {
+      "id": "2cbc02b7-82f0-4452-9c7f-0ce13dd16805",
+      "firstName": "Remee",
+      "lastName": "Uche",
+      "fullName": "Remee Uche",
+      "email": "rhemauchechukwu3@gmail.com",
+      "phone": "+23408068000585",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "remee",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$4ebd0d9dfb09b067fdee71865a1fae25$55b169180d55d7f8427dc8641584a425e745d6e7696caedbb2d1e0b0eeba25987aba58df608374cb4a4ce1571d335153621fd52df5aa7859f9b3a3d8e219e07d",
+      "registrationTokenHash": "e265fd520ed59ddf13d508e7a497700a71bace7d12de600e61ce2fd451876f7e",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:29:07.889Z",
+      "expiresAt": 1797100147889
     }
   ]
 }
