@@ -2019,6 +2019,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:03:27.970Z",
       "activatedAt": "2026-12-11T09:05:16.632Z"
+    },
+    {
+      "id": "1bfec766-dfa7-4264-a913-515645079e08",
+      "firstName": "Olopade",
+      "lastName": "Aliyah",
+      "fullName": "Olopade Aliyah",
+      "email": "olopadealiyah538@gmail.com",
+      "phone": "+23409058640340",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bbyleeyah",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$361a608dc0cf0eac8d126839da3116a1$d36ce63d5199d0f7a500ba5aafd4c88e22959ece3057fa5a23ea7aee834685ec69b99a6e8522ace53fb189e74b28cee27a838a8cdb1ec10a75904f44243f9527",
+      "registrationTokenHash": "7cbb7600997a38289fa5ece532d69a153fd5ea000d385c44f4ccc01a0eeeb1eb",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:06:28.635Z",
+      "expiresAt": 1797066388635
     }
   ]
 }
