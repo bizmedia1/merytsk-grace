@@ -4994,6 +4994,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:09:49.820Z",
       "expiresAt": 1797077389820
+    },
+    {
+      "id": "13069e32-a77f-41e6-961b-b096fae6e946",
+      "firstName": "Timipa",
+      "lastName": "Tarimoboere",
+      "fullName": "Timipa Tarimoboere",
+      "email": "tarimoboere08@gmail.com",
+      "phone": "+23408166874785",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "love",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$25822382fdbec04eeeb658e0ca8fef2e$bffc18cb0b611f9e712357804d26a74b2eecfc09bed97887cff1f6785830f749bf262d444b543cd8894551c522cfc7cec51c7109487cd152753a7973844d0909",
+      "registrationTokenHash": "df3fddbdb1bf43a5a1c4d586d70c9b9bba81d98302ca3724de3a24dbfc879071",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:10:24.761Z",
+      "expiresAt": 1797077424761
     }
   ]
 }
