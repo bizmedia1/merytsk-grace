@@ -8441,10 +8441,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T20:51:11.386Z",
       "expiresAt": 1797108671386,
-      "selectedPackage": "master",
-      "paymentId": "mt_1797022778744_a0f4af60a70555d7",
+      "selectedPackage": "director",
+      "paymentId": "mt_1797022793285_57d829e46db1d4a3",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T20:59:40.014Z"
+      "updatedAt": "2026-12-11T20:59:54.327Z"
     },
     {
       "id": "d7667c89-d844-4681-80ac-fcd72abd54be",
