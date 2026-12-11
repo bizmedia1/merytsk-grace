@@ -5111,13 +5111,14 @@
       "referredBy": "netife",
       "passwordHash": "scrypt$93d5a86db34865049f99bf1402b5a26f$603dd121d0b5cff1e05ed47bd4c8e829b12631615c0348a5e7967729e93fc8974ac5b5c7c67a9075322e96f269fd6af15144ef6bd79f29ebd86c92e20c94d5bf",
       "registrationTokenHash": "538e49e01c3289d9a8847a550847b9a38d1896d9673699e1409668040cbd8307",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-11T12:15:02.845Z",
       "expiresAt": 1797077702845,
       "selectedPackage": "director",
       "paymentId": "mt_1796991479036_668527ed6176fba0",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T12:18:00.295Z"
+      "updatedAt": "2026-12-11T12:18:00.295Z",
+      "activatedAt": "2026-12-11T12:18:50.667Z"
     },
     {
       "id": "f2c709f8-c1df-4815-8509-aa52c928d652",
@@ -5245,6 +5246,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:17:15.304Z",
       "expiresAt": 1797077835304
+    },
+    {
+      "id": "6cb112ce-34de-401f-ac16-8d2b225b53bf",
+      "firstName": "AKANBI",
+      "lastName": "OMOBOSINUOLA",
+      "fullName": "AKANBI OMOBOSINUOLA",
+      "email": "akanbiomobosinuola@gmail.com",
+      "phone": "+23408163070286",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bossy",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$677e8f8fb1a9877f1ddb7104d3ae5991$4cfb942037de35a8f1fdcbd14dbc039c48cf258fa3653c8aad4259f864aad3eead32d25acb22a79ec6c9e9befc575dd463de51826214b5cebce403ee8814017e",
+      "registrationTokenHash": "86a6cb77d4fba7d297a0fd87fd61dd17e61ae157163a928b2afd302da26aadb4",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:18:30.426Z",
+      "expiresAt": 1797077910426
     }
   ]
 }
