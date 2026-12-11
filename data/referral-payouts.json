@@ -124,6 +124,19 @@
       "accountName": "Owolabi Boluwatife ajoke",
       "status": "Pending",
       "createdAt": "2026-12-11T08:50:11.967Z"
+    },
+    {
+      "id": "MTP_1796979379697_84f01cf2",
+      "email": "ayomidezainab782@gmail.com",
+      "username": "Muritala51",
+      "fullName": "Zainab Ayomide",
+      "profileImage": "",
+      "amount": 6000,
+      "bank": "OPay",
+      "accountNumber": "9114376217",
+      "accountName": "Zainab Ayomide Muritala",
+      "status": "Pending",
+      "createdAt": "2026-12-11T08:56:19.697Z"
     }
   ]
 }
