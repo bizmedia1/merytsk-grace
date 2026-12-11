@@ -7207,6 +7207,23 @@
       "paymentId": "mt_1797004361041_451e60b78068ec07",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:52:42.008Z"
+    },
+    {
+      "id": "4aae8db1-e401-462a-80b3-e9e159bb1e64",
+      "firstName": "Motunrayo",
+      "lastName": "Deborah",
+      "fullName": "Motunrayo Deborah",
+      "email": "motunrayomoses7@gmail.com",
+      "phone": "+23409038559849",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Darkpearl",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$3146f82118d3b3e47ee6835995142e80$e5e495b91c160107f8f0a4c7a9e41147fa4de5589458dcb58a77415eebeca144e450631f88dedec3773cbb8bbc0a07a2111dd2ee1956b240f1ccf0cf16d42b78",
+      "registrationTokenHash": "e38a7ef9b86aa89435c363d05803c950aa606eeb2e22e6aeec35dae779816dbd",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:52:59.161Z",
+      "expiresAt": 1797090779161
     }
   ]
 }
