@@ -1937,6 +1937,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:56:24.329Z",
       "expiresAt": 1797065784329
+    },
+    {
+      "id": "3d5e5f90-2d90-4b23-bb15-17d31d98121f",
+      "firstName": "Precious",
+      "lastName": "George",
+      "fullName": "Precious George",
+      "email": "preciousgeorge369@gmail.com",
+      "phone": "+23408081578476",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "precious7",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$53000623712e3fa6c8fd0def437be1f6$8dffd9468a47b6c5c6325849a35935b9b4e815a281f2b1de83acd4f4886f5b2ef6136b0a161012215cdbbf8da414fe4f902e9c66727ad2fed17cef178bc79979",
+      "registrationTokenHash": "32fe48726fb103832e410b792069d374929746310e7fffddd6c315c70fc49396",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:57:02.010Z",
+      "expiresAt": 1797065822010
     }
   ]
 }
