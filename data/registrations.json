@@ -6946,6 +6946,23 @@
       "paymentId": "mt_1797001611294_d24e7d418b943d4e",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:06:52.604Z"
+    },
+    {
+      "id": "4dfc244f-eac1-4e71-9abd-d40352787eb7",
+      "firstName": "Etimfon",
+      "lastName": "Friday",
+      "fullName": "Etimfon Friday",
+      "email": "fridayetimfon@gmail.com",
+      "phone": "+23408056110942",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "EtimfonFr",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$39a01a17b68185277700582f6df3d179$8c309d83236a588bf1e81880b5f2d79805cf679ee9349356a1c1b0873ac5a97d47fe93da0e4c6a78fc553db53a3334f2cf84b15af1aee2174b5d09bbf8ee2460",
+      "registrationTokenHash": "b56f7c41eabd8c36cd9c7bcf489389284b478dc700f577c8ee0cdf2982fbe879",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:07:36.309Z",
+      "expiresAt": 1797088056309
     }
   ]
 }
