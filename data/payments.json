@@ -11530,6 +11530,36 @@
       "createdAt": "2026-12-11T19:05:05.551Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T19:35:05.000Z"
+    },
+    {
+      "id": "mt_1797016021400_4c1f03bc538e10d2",
+      "registrationId": "2343b7e4-3e5b-4145-a8dd-04cd721c9aa0",
+      "reference": "mt_1797016021400_19d4555190",
+      "customerName": "Lamidi Hikmat",
+      "firstName": "Lamidi",
+      "lastName": "Hikmat",
+      "email": "lamidihikmat093@gmail.com",
+      "phone": "+23407031197005",
+      "username": "Hikmat",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$819cfc1de9c05f3b903428234fee43e7$dea832d4ec5cbce18d9d5daac9415bb3cc0d71fa203aa90b4e4721efb1f7d34b10a4d124089254ebddc02a134d286d9c336d659a61981901a436abf53d6a95ad",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2025188042",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "a212b771c44c8a19311e09c2973f35fbd29c17ec5bae6aad914b4a5d9267fa70",
+      "activation": true,
+      "createdAt": "2026-12-11T19:07:02.825Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T19:37:02.000Z"
     }
   ]
 }
