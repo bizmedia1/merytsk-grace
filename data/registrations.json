@@ -3575,6 +3575,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:19:56.639Z",
       "expiresAt": 1797074396639
+    },
+    {
+      "id": "d57722a9-32d4-4567-9f3c-20db47b89a6a",
+      "firstName": "Great",
+      "lastName": "Becky",
+      "fullName": "Great Becky",
+      "email": "greatnwaohia@gmail.com",
+      "phone": "+23409132284707",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Becky",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$959358b013b7b78a98a17486a2d411d2$d571bc2c4f423c99853482bca074048d14b780846c7ae1f1c22711ce089129e1d9201c7da565d4a699e63f0b27c602cd2ed985ffe28fe747ebc1ae3c4b1561bd",
+      "registrationTokenHash": "78cf1c05e5b33f11c640971f9b6b11b2d282ca090046ea627e2263be9d1b4d47",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:20:17.106Z",
+      "expiresAt": 1797074417106
     }
   ]
 }
