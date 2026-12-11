@@ -3116,6 +3116,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:09:00.096Z",
       "expiresAt": 1797073740096
+    },
+    {
+      "id": "f53abd6a-4c38-4635-a541-94cca1f793aa",
+      "firstName": "Felicia",
+      "lastName": "Ashiefel",
+      "fullName": "Felicia Ashiefel",
+      "email": "feliciaashiefel6@gmail.com",
+      "phone": "+23408058863854",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "felicia",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$ba3b57ce98a57186d2019abef1111fc7$e400bd8ab186df65d9cc5e39c70664bea3e9d07dd1cd320fad3a33f590878e6e5457f5064a4d653395405ecad973fb842fa4b386346eed270003cadffca8b1b2",
+      "registrationTokenHash": "56393711e29dbdf50c6c343fc18cfbe2197b0fcb72904bdabd28b63500345fe7",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:09:22.154Z",
+      "expiresAt": 1797073762154
     }
   ]
 }
