@@ -1916,6 +1916,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:56:03.285Z",
       "expiresAt": 1797065763285
+    },
+    {
+      "id": "d1203936-0fb3-49b6-af2a-ddac537f75df",
+      "firstName": "Ibukun",
+      "lastName": "Christianah",
+      "fullName": "Ibukun Christianah",
+      "email": "olarindeibukunchristianah@gmail.com",
+      "phone": "+23408066911367",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Tianah",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$9752403a4c99ff2ae33d7474a420ae71$50fbf787a3290e87dcb16a1fc5951b9a7f2b7c21ca09b8793de6f16b2947c76ebd5d1886b7f120bab186a3a04321b655c2dc8f8b2afa5c29e35ffaa5c9ba1118",
+      "registrationTokenHash": "943766363c7245429d8ecd90a9d639bbd7a866be60cacf82005d89f001c33aab",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:56:24.329Z",
+      "expiresAt": 1797065784329
     }
   ]
 }
