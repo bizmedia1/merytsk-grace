@@ -6157,10 +6157,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T13:46:58.095Z",
       "expiresAt": 1797083218095,
-      "selectedPackage": "director",
-      "paymentId": "mt_1796996853164_13528a572b125572",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797011388646_dfdb654041338ccb",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T13:47:34.975Z"
+      "updatedAt": "2026-12-11T17:49:50.311Z"
     },
     {
       "id": "c3273f2e-a661-43dd-83fa-019af0a205b6",
