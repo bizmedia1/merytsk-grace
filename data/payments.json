@@ -9187,6 +9187,36 @@
       "createdAt": "2026-12-11T13:59:40.817Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:29:40.000Z"
+    },
+    {
+      "id": "mt_1796997600511_b66f3c3f11a1fd32",
+      "registrationId": "ab1aaf3a-da49-4804-83ee-0c850c1d23b0",
+      "reference": "mt_1796997600511_bf9c9438d0",
+      "customerName": "Anie Okon",
+      "firstName": "Anie",
+      "lastName": "Okon",
+      "email": "aniebeitabasi@gmail.com",
+      "phone": "+23409069783928",
+      "username": "Pretty",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$85ba8641410db41777d1666cb2d6756a$0f6544a48d2d4380c423f768fff43d5c35d03293a475278aeee4b027897c053dd5a923aafacace168d58ba764f5e15394c501bc953b26ca5373e32e0022d21f8",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2181741662",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "756783174f542a984c5c104d9a175183f0ca34c7d29eeae896f276dba8dc59d4",
+      "activation": true,
+      "createdAt": "2026-12-11T14:00:04.005Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:30:01.000Z"
     }
   ]
 }
