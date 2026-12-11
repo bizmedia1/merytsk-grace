@@ -6025,6 +6025,23 @@
       "paymentId": "mt_1796995587233_c493ae4a90576f3f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:26:28.661Z"
+    },
+    {
+      "id": "b74b35e6-8dca-411d-bc83-ed2ff16f0583",
+      "firstName": "ILEBERI",
+      "lastName": "SHADRACK",
+      "fullName": "ILEBERI SHADRACK",
+      "email": "ileberiiyelango@gmail.com",
+      "phone": "+23407013177239",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "yela",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$899ee2c84b8995f251ac3233f1758c38$77c35ef8c3f4c1cdfaf4cad3bcc4d96d4bcc9653606685734a6bfa44139fee004bf054db0d7f3c99cd61d6523035bcec855c5608b5e59d4412402f686c6a6ffa",
+      "registrationTokenHash": "41caefc0ecfebe993653be3a5b6fc1fad76d50e45f9066d9cdb28b644bd20c76",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:29:16.836Z",
+      "expiresAt": 1797082156836
     }
   ]
 }
