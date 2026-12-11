@@ -8904,6 +8904,23 @@
       "paymentId": "mt_1797027667685_be398878078ddbdc",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-11T22:21:08.453Z"
+    },
+    {
+      "id": "ff0219af-6583-4565-a5d9-b88b79e2e1c8",
+      "firstName": "mmesoma",
+      "lastName": "ugbaja",
+      "fullName": "mmesoma ugbaja",
+      "email": "ugbajan74@gmail.com",
+      "phone": "+23408061171897",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "bella",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$4a7e76d4111969c714a4696074ee6e10$ff23c0253907fd4d86fc4f38e8b53d86ad12e64374a01f719e4436b202ac69c596b2a9fa4e27b109a10fe8318dd78f66d2c120b9d55ac34b8dda4ac8401c97e4",
+      "registrationTokenHash": "860eb4f73da317b7db2bc34ea59c6a64602bf609ee2ae70cdb4b1c6b65a15876",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:22:46.342Z",
+      "expiresAt": 1797114166342
     }
   ]
 }
