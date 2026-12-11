@@ -2634,6 +2634,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:39:38.164Z",
       "expiresAt": 1797071978164
+    },
+    {
+      "id": "0c0ceed9-62a0-4941-a31f-50d798655368",
+      "firstName": "Hauwa",
+      "lastName": "Hadi gwani",
+      "fullName": "Hauwa Hadi gwani",
+      "email": "gwanihawwa@gmail.com",
+      "phone": "+23409047675911",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Hawwerh",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$beee7a431b854eea03c6e357c88d6b7f$288caa799efc001ab2b4c3bc99a98ac713b9d562e764b0707ac6543a233bd451f70174ac66be82eef135e92da1f35ecd0fd8710ea614d83665734b8e82af62ab",
+      "registrationTokenHash": "75add0753979a162d1c53ebbeefd158e67905ddebb56503f7f84fecaf8f61790",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:39:41.112Z",
+      "expiresAt": 1797071981112
     }
   ]
 }
