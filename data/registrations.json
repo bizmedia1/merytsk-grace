@@ -3095,6 +3095,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:08:54.654Z",
       "expiresAt": 1797073734654
+    },
+    {
+      "id": "ca684deb-0619-49b6-92bc-f1da74132185",
+      "firstName": "Wasiu sodiq",
+      "lastName": "Adeshina",
+      "fullName": "Wasiu sodiq Adeshina",
+      "email": "soskidarts@gmail.com",
+      "phone": "+23409133193656",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "soskid",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$f49f14a590e96c0ba0537a886850d343$727f2d6106e52fbd86b946366da4682670193044f150e18fe8bc500b635f3d038f0ebbc46c2ef9efb7e10fd8eab5120730949e19206deeb00f0af5bc06e4a83c",
+      "registrationTokenHash": "db8732c6571417cbeaad665831a158edd63a1cbbe349504dbd9beca962ecf580",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:09:00.096Z",
+      "expiresAt": 1797073740096
     }
   ]
 }
