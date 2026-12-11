@@ -4866,6 +4866,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:04:58.315Z",
       "expiresAt": 1797077098315
+    },
+    {
+      "id": "996b0568-f97b-465c-b2fe-320e6555194d",
+      "firstName": "Kasope",
+      "lastName": "Owoseni",
+      "fullName": "Kasope Owoseni",
+      "email": "owosenikasope776@gmail.com",
+      "phone": "+23408133146843",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kashy",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$aff1afcb79fa40bdc58e3f2775e48bd8$620fbd5b74aabfac3183f88896f21aac447180cb076444111aac8d6ac2a7768345713024e1b474805645ab1d6567dd89e84a7cfd7b176a09926c4fe2900568fe",
+      "registrationTokenHash": "174b11ac31e3b212c37079d0cf78279fb498f79917610c0ac27cb50f796355f7",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:05:48.659Z",
+      "expiresAt": 1797077148659
     }
   ]
 }
