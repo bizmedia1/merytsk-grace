@@ -7381,6 +7381,23 @@
       "paymentId": "mt_1797006147950_e306bc9daca34d83",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T16:22:28.986Z"
+    },
+    {
+      "id": "e78f456c-4265-4b7b-a735-57a97b645513",
+      "firstName": "Abubakar",
+      "lastName": "Bawa",
+      "fullName": "Abubakar Bawa",
+      "email": "bawaa9973@gmail.com",
+      "phone": "+23408119010144",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bawa",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$b48db749dfdaa885bcf2097f504cee56$5df186cb8a7800e34ea2876a929fc19e6059457663787531c45503f48d5adc37d0a4c7657fddd8db49e2528ef89b8eb6ba21c6aa06d97c189353fc4c58e95936",
+      "registrationTokenHash": "5cb393701a458e60f915c40a5956a2ecf35bf1bf7364708b65483ed5406911d7",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:23:54.037Z",
+      "expiresAt": 1797092634037
     }
   ]
 }
