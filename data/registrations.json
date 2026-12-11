@@ -6638,6 +6638,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:26:19.245Z",
       "expiresAt": 1797085579245
+    },
+    {
+      "id": "1bbbfd7a-f8e7-4e67-b4a5-b375bec7ec70",
+      "firstName": "Toheebah",
+      "lastName": "Demilade",
+      "fullName": "Toheebah Demilade",
+      "email": "adegbolademilade965@gmail.com",
+      "phone": "+23409113763744",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Demi112",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$58d3aae844da2e0201794c865d3c8322$6e1d84e3970c837162001b3f45c1f716bb126c23abf9b24f1412a94e9792c2bf4dd2fc4d961a4b38b599838f80f4bc81f9c7d4d80386ecc1e79e3f91afe5e49e",
+      "registrationTokenHash": "1752c7029bc94e4cf6166ff69152b48748b2159995e0880ff75b1546e2969143",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:27:08.072Z",
+      "expiresAt": 1797085628072
     }
   ]
 }
