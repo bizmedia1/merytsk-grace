@@ -6972,6 +6972,23 @@
       "paymentId": "mt_1797001676640_b0618273a615f6ae",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:07:57.762Z"
+    },
+    {
+      "id": "6bd3d39f-d58a-4c86-b3b8-ac2d5cf9de93",
+      "firstName": "John",
+      "lastName": "Jessica",
+      "fullName": "John Jessica",
+      "email": "johnjessica3703@gmail.com",
+      "phone": "+23407011920376",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "jessica001",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$8d06edef1a2ba80dbc41102247f686c7$e8f6608000103838d3c36afe4ef2820a96eee969e62cee8a69688a676e617c76adec0c9bbc41d07e2a1982e199f898443ef1aee74606b932808fa35433624636",
+      "registrationTokenHash": "e887e46471eac2c5d29c7b3474f35172334fad79600194270066baec4c5c7009",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:17:18.962Z",
+      "expiresAt": 1797088638962
     }
   ]
 }
