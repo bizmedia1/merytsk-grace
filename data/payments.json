@@ -5773,6 +5773,36 @@
       "createdAt": "2026-12-11T11:37:22.729Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:07:22.000Z"
+    },
+    {
+      "id": "mt_1796989102883_8aed50a48c254377",
+      "registrationId": "d18e054b-6b9b-4b3e-98aa-889e34feaa9f",
+      "reference": "mt_1796989102883_73a9d04bfd",
+      "customerName": "Chiy Boy",
+      "firstName": "Chiy",
+      "lastName": "Boy",
+      "email": "ayoguchinecherem9@gmail.com",
+      "phone": "+23409066402952",
+      "username": "Chiyboy55",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7edea9740009440607aaa6fd0d41edce$b43612d1d192b149b702a853b68cffc0df8fbe52fac9e507d7122c05232b8cd3537682607dc114e4fb581e36f944c78fd12f95f106506d6a56c5090458d48f91",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1015878860",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "04a3151f2b7fda505a7b341a04f9e863d5fd73afa75dac47e02fae6c574b6cf5",
+      "activation": true,
+      "createdAt": "2026-12-11T11:38:24.213Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:08:23.000Z"
     }
   ]
 }
