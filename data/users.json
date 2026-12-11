@@ -699,6 +699,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T09:44:11.386Z",
       "activatedAt": "2026-12-11T09:51:49.360Z"
+    },
+    {
+      "id": "mt_user_1796982806546_a61a5379ab13",
+      "firstName": "Winnie",
+      "lastName": "Winifred",
+      "fullName": "Winnie Winifred",
+      "name": "Winnie Winifred",
+      "email": "justindogan82@gmail.com",
+      "phone": "+23408147684214",
+      "username": "Winifred",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$71e6679f6e06c395b082dc5d78cca688$bc15624c809444a43a50ca73c35d2a5e597edb96d5e5fd7cc28d2731c857efbb19b5fcec3dc375c3809ef8b405ed5afccad2247882c1dc5d4ca6efc4b73684fc",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796982737551_52b0dd5f54b5ecca",
+      "referredBy": "netife",
+      "createdAt": "2026-12-10T21:22:07.453Z",
+      "activatedAt": "2026-12-11T09:53:26.546Z"
     }
   ]
 }
