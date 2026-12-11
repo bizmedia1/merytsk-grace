@@ -6195,6 +6195,23 @@
       "paymentId": "mt_1796997148472_0b7ea29a2386f1b8",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:52:29.758Z"
+    },
+    {
+      "id": "665adc87-2f49-4b28-a447-e81a33e71616",
+      "firstName": "Badmus",
+      "lastName": "Jumoke",
+      "fullName": "Badmus Jumoke",
+      "email": "jumoke856@gmail.comj",
+      "phone": "+23408118370404",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "larania",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$6dd5abf4ddd7678097a720e5915d33d1$6455a6134ea866fc92fb0cefa1e07a349e2f2e35b6c42b992e61da45a4b03d056cae1f745b800fcef5741fafefb9ba49c1b9954d739dcae940a82b43a08dfeba",
+      "registrationTokenHash": "893117ed4dbaed7ad163e928ff6d43ad25bb8bb6526ec424553881b4755c78e3",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:53:22.170Z",
+      "expiresAt": 1797083602170
     }
   ]
 }
