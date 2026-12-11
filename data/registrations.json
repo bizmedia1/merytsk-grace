@@ -4585,6 +4585,40 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:56:54.271Z",
       "expiresAt": 1797076614271
+    },
+    {
+      "id": "6cacda27-36e1-4116-bdf4-b5498db448c5",
+      "firstName": "Aisha",
+      "lastName": "Omotoyosi",
+      "fullName": "Aisha Omotoyosi",
+      "email": "lawalhaliyat20@gmail.com",
+      "phone": "+23408167963779",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Moyosore",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$bc748ad9b5a8e7c282a9278ea867d563$d466dbfcbfb081ece1d40c31acac674107c861d8424a11c3773a8f4c999bf76a3abc55862f33acfc39eb6b582b2169e7369d77d04f05927f8cf7b487b4f9c1c0",
+      "registrationTokenHash": "d18e8d2d1930aac8996b204d0a9cf17ab5fe11f06020729135f7d04e43f23a26",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:57:05.933Z",
+      "expiresAt": 1797076625933
+    },
+    {
+      "id": "af98a998-c3cf-4eee-a8d5-4eb93cfc98da",
+      "firstName": "Ademola",
+      "lastName": "Mariam🌺",
+      "fullName": "Ademola Mariam🌺",
+      "email": "omowonuolamariam1@icloud.com",
+      "phone": "+23409029523279",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mariamxx14",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$46859698589c5adea5d15a8de32e9a3a$b0e99aba92ff233f313f3dcfe7337eab054437bec1b4bd0eaddc793fb40d27eb6d626e9bf9febc05664f7fd4d1be7980fb6660ba4e3e8f12b755f74e9fd0b8b6",
+      "registrationTokenHash": "bbf1a4361c537ca87f2de067a406927a36445dc372fb5a9ca8c237da00b2610f",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:57:19.652Z",
+      "expiresAt": 1797076639652
     }
   ]
 }
