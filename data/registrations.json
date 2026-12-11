@@ -4018,6 +4018,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:31:05.030Z",
       "expiresAt": 1797075065030
+    },
+    {
+      "id": "a1189441-78fc-4b9e-bd3b-8f711b036453",
+      "firstName": "Olatoye",
+      "lastName": "Faith",
+      "fullName": "Olatoye Faith",
+      "email": "olatoyefaithvictoria29@gmail.com",
+      "phone": "+23409025038644",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "vickky",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$cb7a80165dc63fbc983fe11d94440051$a1dce0a62d5ac019b0977c2936bcd1ebaeb989b2ed64a426f0d6d879010cbb9112478f46cad6cf5b849b1031ce88beacf2ba5e934faf084d91b6ff12cea9c7b8",
+      "registrationTokenHash": "9cd41ef36bdfb181eec29f9a41ebe45ce11946e016e853dfa455db9986e31aa2",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:31:10.455Z",
+      "expiresAt": 1797075070455
     }
   ]
 }
