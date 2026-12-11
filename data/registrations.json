@@ -4098,6 +4098,23 @@
       "paymentId": "mt_1796988757642_049e5ad9f87293c5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:32:39.143Z"
+    },
+    {
+      "id": "87c8caec-c1ee-4f6f-b215-1731ef90b61e",
+      "firstName": "Francess",
+      "lastName": "Nwaneri",
+      "fullName": "Francess Nwaneri",
+      "email": "francessnwaneri@gmail.com",
+      "phone": "+23408037120875",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "francess",
+      "referredBy": "Zara0123",
+      "passwordHash": "scrypt$f607ebaadef658c01c3df173b78e98ec$cc1a870b32e10ea3552de13566473d8b6764fc95361be56d12bbe4e7e62ca53b6ad0ef3a2522cde0f8841f3d3a5d357b921efdab9c5d483b7b773844b91c266c",
+      "registrationTokenHash": "05635d82ff38d74ad8bdf500d6a5089995bcb9abcf847ac5ad9a10440c59af70",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:33:56.717Z",
+      "expiresAt": 1797075236717
     }
   ]
 }
