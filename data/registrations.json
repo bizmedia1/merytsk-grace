@@ -4453,6 +4453,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:51:52.408Z",
       "expiresAt": 1797076312408
+    },
+    {
+      "id": "6cdc65ac-6fa3-4804-94e7-ffcf388011bc",
+      "firstName": "Emmy",
+      "lastName": "Wizzy",
+      "fullName": "Emmy Wizzy",
+      "email": "norawill836@gmail.com",
+      "phone": "+23409053968734",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "wizzy2789",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$348aa5097ac74b69efb782567037dd94$3fcf02c544e6f2268ad843cf6435cce9ff5a343924798f2bda09ed028688133c095ffc8d3ee45c5998bb05de21504428d2ba515742a6f94107c01b7ba658cd8c",
+      "registrationTokenHash": "cb1dab88ec4cf4c026301d56f75541fa03641ccd9211f78cf42f04070cb0a7f5",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:52:27.085Z",
+      "expiresAt": 1797076347085
     }
   ]
 }
