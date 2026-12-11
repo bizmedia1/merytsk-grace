@@ -8251,6 +8251,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:44:45.367Z",
       "expiresAt": 1797104685367
+    },
+    {
+      "id": "a294d60e-c3c3-4d8e-921f-e082336f17c2",
+      "firstName": "Chioma",
+      "lastName": "Obioma",
+      "fullName": "Chioma Obioma",
+      "email": "obiakormaryann08@gmail.com",
+      "phone": "+23409137134563",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chioma22",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$873d1b1047fb46957b94653df741f018$54980053d91e6cd8d8c368e773885396393571e85525bfa8af2af738c31845c533ac2d9f20f8b3fbce4a7928dc15ebce54db4103ddbb0d8c0cee3a79d2a37d7e",
+      "registrationTokenHash": "c65b6d007724534ff8fe8b8610e4d664bce094cd3c39cb09ef8024fb0115a54b",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:48:47.141Z",
+      "expiresAt": 1797104927141
     }
   ]
 }
