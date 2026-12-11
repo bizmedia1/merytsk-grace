@@ -4199,6 +4199,23 @@
       "paymentId": "mt_1796989131370_9ffa58af1ca752ab",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:38:52.326Z"
+    },
+    {
+      "id": "155dc41f-4be6-4a0d-9e8e-65fb3cba98d6",
+      "firstName": "Precious",
+      "lastName": "Deborah",
+      "fullName": "Precious Deborah",
+      "email": "afolabipreciousdeborah@gmail.com",
+      "phone": "+23408169066403",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Presh224",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$95fdecf9bedf79d31ef0a0e50d374135$bbce23ec517bd907607cb1be828c530794b5c3fee6a00f921b4f79c4ebd62e570c4a46b37646910c4fb14ec7febfd99230981ac14368462d0ab6dc82ef5c2997",
+      "registrationTokenHash": "e548393881886d67fc6cb6f1bc6aa382e3404c24f0bbe147adb5dfbb4883023a",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:40:12.391Z",
+      "expiresAt": 1797075612391
     }
   ]
 }
