@@ -5658,6 +5658,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:52:51.066Z",
       "expiresAt": 1797079971066
+    },
+    {
+      "id": "90484be1-c95c-4dee-918f-57c50fcefd4d",
+      "firstName": "Olayeni",
+      "lastName": "Mariam",
+      "fullName": "Olayeni Mariam",
+      "email": "kareembolanle56@gmail.com",
+      "phone": "+23408057754735",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sunkanmi",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$da3760a24e7cad68699393bff0a9c004$135e6aa056ed4f723c36214bc74723a82ddade70bdd3ad7e3c36930204cdd5bc1aef09af8ce0318166269e217f9004c1f7777d8a16841375e0411379bec8c96a",
+      "registrationTokenHash": "7843c11f5e72021a4e448cb44f610955e7e142582d3fbd466e1f46ae9f55af84",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:54:39.049Z",
+      "expiresAt": 1797080079049
     }
   ]
 }
