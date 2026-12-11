@@ -3891,6 +3891,40 @@
       "paymentId": "mt_1796988517625_cbd43d84f1301cc1",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:28:38.857Z"
+    },
+    {
+      "id": "a35c0b54-6a66-401a-ac6e-c7914b143161",
+      "firstName": "Rejoice",
+      "lastName": "Chieloka",
+      "fullName": "Rejoice Chieloka",
+      "email": "chielokarejoice@gmail.com",
+      "phone": "+23409079925476",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "decker",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$035176f9f53f0c5030b6033bfd6657af$2301845118de359ea6612a7021261bcd988075fa4995832163006a7fffe7235742c8f9ce13e13354f4cd416bc1a0e2407d99019df5a2c1d708d54eceadbb09fd",
+      "registrationTokenHash": "2b91486bad79894ca4323a7ba19227f516ef2d95df666890016ced0815b928cb",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:28:40.068Z",
+      "expiresAt": 1797074920068
+    },
+    {
+      "id": "b110cb00-4be9-4ead-9496-fac4d4aa2689",
+      "firstName": "Bukola",
+      "lastName": "olorunfemi",
+      "fullName": "Bukola olorunfemi",
+      "email": "olorunfemibukola080@gmail.com",
+      "phone": "+23407042205950",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ChrisB",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$fe22e9b3c1517958789df309e5e7e6bc$300a42ec4edd0639ab6319fc58f45bb26c0aa3f92f27098073148178690f54df333aa43ba0b9370b49a485e5fa401a07851c1fe42b3b5ef656de7fb45ad0e36a",
+      "registrationTokenHash": "13b889a0cc1eb3f73afbe7caa691b4ab6952e5ac4b40a70714898af4055be54c",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:28:49.379Z",
+      "expiresAt": 1797074929379
     }
   ]
 }
