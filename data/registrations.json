@@ -6071,6 +6071,23 @@
       "paymentId": "mt_1796996047115_749f744d9f61c4e8",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:34:08.207Z"
+    },
+    {
+      "id": "dc0f5757-077c-4a57-baea-ed68ad823e91",
+      "firstName": "PraiseGod",
+      "lastName": "Charles",
+      "fullName": "PraiseGod Charles",
+      "email": "nathanpraisegod@gmail.com",
+      "phone": "+23408143023884",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "prasido20",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$f223e2daaafcae03ad25c1e54bba12bd$f5943022346bc4b0fdcaebfba3bee875a6108b360f8710bdd02cfbb197827327a5e1092437474d67e9a18e8d4189484335d1adabf32f6931c7336329e26c73f7",
+      "registrationTokenHash": "988e9a3261b010ae1b5870446e7c78344a5191904aa4f04adc530c9f5107bd9b",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:38:15.508Z",
+      "expiresAt": 1797082695508
     }
   ]
 }
