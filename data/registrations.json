@@ -4716,6 +4716,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:59:47.321Z",
       "expiresAt": 1797076787321
+    },
+    {
+      "id": "e5d2e13c-00f3-4ca8-9c62-0f9da0626a41",
+      "firstName": "Victoria",
+      "lastName": "Utulo",
+      "fullName": "Victoria Utulo",
+      "email": "utulovictoria@gmail.com",
+      "phone": "+23408130442011",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "vikki042",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$00da84f51142590fb6ac3044e3865452$8f61a912b0534f861881fe00def1866e0f4e0ef577511676a0ceb9305765a7fbc85638d9a628c431a5b5390ee979afc272114eb6f925c0ca76b87fae8f0b4736",
+      "registrationTokenHash": "159f315200a9d9f11acac07578413a0ce4d14e4a7dbaf1d31cc102eac1d1171a",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:00:59.450Z",
+      "expiresAt": 1797076859450
     }
   ]
 }
