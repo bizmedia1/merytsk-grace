@@ -4678,6 +4678,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:58:02.088Z",
       "expiresAt": 1797076682088
+    },
+    {
+      "id": "2f86ad84-1b56-444b-bde9-e6eb89f0478a",
+      "firstName": "Rizzy",
+      "lastName": "Reemah",
+      "fullName": "Rizzy Reemah",
+      "email": "khareemahjimoh@gmail.com",
+      "phone": "+23409134371576",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Reemah",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$500228f1d99f1287419163eddf03a509$d75bb7f24a59de671755b64a97504aea00fb76e2c2b0364bb15a639679ba743775040299a5965415cbe7970dfba5e38be6849e37bdd38343b2a84ec6102fa17a",
+      "registrationTokenHash": "a4c6fbf3319f7729539614f93fb4dd15412c6138a5e5b4182dc772049aa8aab5",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:59:43.137Z",
+      "expiresAt": 1797076783137
     }
   ]
 }
