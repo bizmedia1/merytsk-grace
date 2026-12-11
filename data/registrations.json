@@ -8006,10 +8006,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T19:04:30.260Z",
       "expiresAt": 1797102270260,
-      "selectedPackage": "master",
-      "paymentId": "mt_1797015904069_d04e6691eed0e51a",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797016117465_98d524b6cffcdd9f",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T19:05:05.551Z"
+      "updatedAt": "2026-12-11T19:08:38.491Z"
     },
     {
       "id": "2343b7e4-3e5b-4145-a8dd-04cd721c9aa0",
