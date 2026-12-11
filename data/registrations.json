@@ -8365,6 +8365,23 @@
       "paymentId": "mt_1797020984042_0611e3e494411976",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T20:29:45.328Z"
+    },
+    {
+      "id": "defaef31-a9e7-4b07-8ddb-f75b5f9b9e8c",
+      "firstName": "YUSUF",
+      "lastName": "AHMED",
+      "fullName": "YUSUF AHMED",
+      "email": "ya1346145@gmail.com",
+      "phone": "+23408071061877",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "yusu247",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$b13cf62e121ec6ffa505f23200cc326c$ac36f6b349d515d695728b1c02bccb1d0d6b122150c8f77d0061b516f3cfa9b6bfbcaf2db22e684e3a74c2cbe3655a80651aa19e655e99472655ceb84a5e631b",
+      "registrationTokenHash": "094a9beeaf57bea6acee7edbe2aba73abdc088dcefa3e256262d0dd11cb2a91e",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:38:52.272Z",
+      "expiresAt": 1797107932272
     }
   ]
 }
