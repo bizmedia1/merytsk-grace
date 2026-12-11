@@ -8082,10 +8082,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T19:28:03.541Z",
       "expiresAt": 1797103683541,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1797017290628_d0dbb2fc470dbfd5",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797017319017_67749281439cf22d",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T19:28:12.351Z"
+      "updatedAt": "2026-12-11T19:28:40.132Z"
     }
   ]
 }
