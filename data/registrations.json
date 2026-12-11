@@ -2129,6 +2129,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:39:38.730Z",
       "expiresAt": 1797068378730
+    },
+    {
+      "id": "c17da9c2-d37e-47f7-8f85-3373c02aa38f",
+      "firstName": "Abeo",
+      "lastName": "Balogun",
+      "fullName": "Abeo Balogun",
+      "email": "baroonwoodtransportation@gmail.com",
+      "phone": "+23408104305874",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Abeomi",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$72ac1af40c09f25d14d30926a679d82b$864a19afce20eb83ffd24527418cdf023f4890778dca278412e5ecc2fb636864af573141959233ddcfea3029a44e557d47958b5443cae436df28b3134bccc107",
+      "registrationTokenHash": "363e929b081b300f2e0019fccf531adcb538692c7ecfa7cc31948d26fa2de927",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:41:42.715Z",
+      "expiresAt": 1797068502715
     }
   ]
 }
