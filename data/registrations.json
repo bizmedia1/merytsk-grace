@@ -6558,6 +6558,23 @@
       "paymentId": "mt_1796998639832_cfc042fabbfa3144",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:17:21.165Z"
+    },
+    {
+      "id": "41060e74-f2ba-45bc-8d37-31e8bbb33319",
+      "firstName": "Ajifa",
+      "lastName": "Achile",
+      "fullName": "Ajifa Achile",
+      "email": "ajifaachile8@gmail.com",
+      "phone": "+23408056493795",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ajifa30",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$d25a3cc6ae3e21094e5384b186671464$f44074ac14c205d3c2b35f8f28d7afd2716dc4de1dfc39a0a5a828178f568e4dab889b1cc8e72783d3790133f06b9528acc0d99de6fbdbd934294428ae76fdd5",
+      "registrationTokenHash": "c7c31b4efadeb9b93c90d5663d4ba55522819b837b9c968ef4e97a36f921491a",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:19:34.800Z",
+      "expiresAt": 1797085174800
     }
   ]
 }
