@@ -3519,6 +3519,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:19:33.387Z",
       "expiresAt": 1797074373387
+    },
+    {
+      "id": "9cdd87ff-0eb6-4c79-a97b-2fd52860d84a",
+      "firstName": "Adeshewa",
+      "lastName": "Jubril",
+      "fullName": "Adeshewa Jubril",
+      "email": "jubriladeshewa@gmail.com",
+      "phone": "+23409169702969",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Adejubril3",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$8863e8ba6e004f3089119f0ca1b7c30b$3cd54a45bb1c773557d6aea4894a6c72c0b12dfdf157b85058b820de352d53fe451efe61fc8e99eb169a45ffc71d14401b6073f0e3a3a5feb36b8a56d6d22a5b",
+      "registrationTokenHash": "e27bd82be2c56aaf6270892b26b98f23e030b998d60e54978baa94e30aaf3c59",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:19:36.359Z",
+      "expiresAt": 1797074376359
     }
   ]
 }
