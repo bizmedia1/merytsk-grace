@@ -8327,6 +8327,23 @@
       "paymentId": "mt_1797020221121_5d6c3c83253eb6af",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T20:17:02.321Z"
+    },
+    {
+      "id": "98e2f7cc-8a9d-483f-9f06-79dd108942f3",
+      "firstName": "Ifunanya",
+      "lastName": "Charity",
+      "fullName": "Ifunanya Charity",
+      "email": "jacobsifunanya162@gmail.com",
+      "phone": "+23409165104891",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "charity123",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$f219c2bac8e2461fe0e51e9f5b4de91c$7be9d15d96cbc46cfd81e8c1bcffd20db9401d74532123d19e3c8cbb87afb1d0777465c454a5cf1b7585f32eadeedecc9261b6ba8b6c52a952ab6537cc91f4e8",
+      "registrationTokenHash": "dd758cffc5ce58f6c470e1204e15a67c6e21f87553d87bf1803b463e20622e00",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:21:02.106Z",
+      "expiresAt": 1797106862106
     }
   ]
 }
