@@ -6495,6 +6495,23 @@
       "paymentId": "mt_1796997936073_76f9f5491823c44e",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:05:37.403Z"
+    },
+    {
+      "id": "c78badeb-ff7c-488f-9295-7c3d40647d95",
+      "firstName": "Barakat",
+      "lastName": "Aliyah",
+      "fullName": "Barakat Aliyah",
+      "email": "akingbeile@gmail.com",
+      "phone": "+23407086972906",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Barakat",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$51db11d31e1ce675561fa57e9387822a$c1fcc4d2bc14f51571a654251f0908cb3b3b83a273c85da87a2813b994ad18ce86c6db8329ae2b258008f60a7d126d43e8f98f38097be22a26edc7c81d9d6209",
+      "registrationTokenHash": "97dbda71ed2c24c8d1378948a9ad559b45d1fa97761acefbb44516918981f5be",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:07:21.882Z",
+      "expiresAt": 1797084441882
     }
   ]
 }
