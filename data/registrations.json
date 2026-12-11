@@ -5394,6 +5394,23 @@
       "paymentId": "mt_1796992273529_e67f4e04f096ca83",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:31:17.662Z"
+    },
+    {
+      "id": "cc4b8a41-1145-43ff-bc46-189b607c781c",
+      "firstName": "Miracle",
+      "lastName": "Raymond",
+      "fullName": "Miracle Raymond",
+      "email": "mb8171120@gmail.com",
+      "phone": "+23407068048663",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Joy",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$2de060b6f9f521167dd9afb34e210e16$83ff29e040e041ff03499dadf1f9ecede0f20905ba6fe97003ece2b8eaa03452b515b67e73ef7aabd53edbefb246fe32157ef5ed47ee76e7eb6fe9b468af9862",
+      "registrationTokenHash": "08c8864e78deb97546c6204eb6cf515adda0f89cd49e4c2bf1471d0f258f76c5",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:32:44.504Z",
+      "expiresAt": 1797078764504
     }
   ]
 }
