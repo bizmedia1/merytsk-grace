@@ -6655,6 +6655,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:27:08.072Z",
       "expiresAt": 1797085628072
+    },
+    {
+      "id": "df8d63b5-a4c7-4de7-8d07-1ec8386daed5",
+      "firstName": "Divine",
+      "lastName": "Goshen",
+      "fullName": "Divine Goshen",
+      "email": "beautymaurice705@gmail.com",
+      "phone": "+23408138722796",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "stainless",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$be3ae30a5434f8743162cdc0f9115812$536f10f713811c5586cd7a1a4f7bf0b49dfde228721b6a61e87d05fcd07a4b1375670a3ca2baf3b3179a1552a8720c87b4e1525aec00c8390f16ed789d4887c4",
+      "registrationTokenHash": "b537ae5935bb0e2dad150101a5bf1c4ea4d81348851e3bb958bcd9a2e5a0b75c",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:32:25.297Z",
+      "expiresAt": 1797085945297
     }
   ]
 }
