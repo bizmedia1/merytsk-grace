@@ -1259,6 +1259,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-11T14:19:34.800Z",
       "activatedAt": "2026-12-11T15:17:01.580Z"
+    },
+    {
+      "id": "mt_user_1797003819122_ee5f5faae321",
+      "firstName": "Ogbu",
+      "lastName": "Deborah",
+      "fullName": "Ogbu Deborah",
+      "name": "Ogbu Deborah",
+      "email": "ogbudeborah63@gmail.com",
+      "phone": "+23409073252305",
+      "username": "Debbi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$34b7f671d79241e012615e6f4ca9432f$b8f977c76c40de0383b7c173a32be0284760f7dee7516bd6c3d81e53b5680cc3d9ff41883cc8d104f5e7f151ffd66481aa7d23190d46f0209b07a8245a91bcc8",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797003193850_6c9edeaf48879bba",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T15:32:23.198Z",
+      "activatedAt": "2026-12-11T15:43:39.122Z"
     }
   ]
 }
