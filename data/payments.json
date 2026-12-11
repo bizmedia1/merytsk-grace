@@ -10486,6 +10486,36 @@
       "createdAt": "2026-12-11T16:02:12.410Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T16:32:12.000Z"
+    },
+    {
+      "id": "mt_1797005290923_7d59da1d4e9a604f",
+      "registrationId": "e50872b1-2bc3-479f-9445-0cc5fb7b9156",
+      "reference": "mt_1797005290923_075aef57fe",
+      "customerName": "Goodness Okafor",
+      "firstName": "Goodness",
+      "lastName": "Okafor",
+      "email": "goodnessokaforokafor@gmail.com",
+      "phone": "+23408069191538",
+      "username": "goodness",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$95d298214caf3167dcda1162680b3e8b$0b39020fe0903a1d2896f39afab29f8a5f75b72b6c4d5c5e3650ee6a30d13daf93f0f494234c2b05194436fcc601d12d649a4d45046f482a145d2d7bb195da99",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2647995770",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "91adfa9526fdd390a822f6544167140f7ba775dd9da88dc464041e4cd0fd4871",
+      "activation": true,
+      "createdAt": "2026-12-11T16:08:12.098Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T16:38:11.000Z"
     }
   ]
 }
