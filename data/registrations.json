@@ -6579,10 +6579,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T14:19:34.800Z",
       "expiresAt": 1797085174800,
-      "selectedPackage": "master",
-      "paymentId": "mt_1797002103606_f59390de097939a4",
+      "selectedPackage": "director",
+      "paymentId": "mt_1797002112300_6c890b9dc18310e9",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T15:15:05.776Z"
+      "updatedAt": "2026-12-11T15:15:13.570Z"
     },
     {
       "id": "1a2bb63e-a481-4413-b6d1-acce0e44cb46",
