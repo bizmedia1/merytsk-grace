@@ -3786,6 +3786,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:22:29.148Z",
       "expiresAt": 1797074549148
+    },
+    {
+      "id": "e7cb7f98-18b9-4029-b60a-04a1018170de",
+      "firstName": "Ayomide",
+      "lastName": "Wuraola",
+      "fullName": "Ayomide Wuraola",
+      "email": "ewayomiwuraola520@gmail.com",
+      "phone": "+23409037146805",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayomide",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$a690fe07d190ad59cfee2caabab3dea0$2b0324d7c4179c9dd76b1e9c573a4b7d5c99d121b5e4b53ff00a53fab5cb0fc5e05743f6fcb2c1952d44aa3ec3545da8bf8f1a9f9be08efc751247e6f0cceb3e",
+      "registrationTokenHash": "93bcdfb3e9a5ad38156a95e2441ea42f33c65a85f285665d04251f7dc0a1bff8",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:22:51.293Z",
+      "expiresAt": 1797074571293
     }
   ]
 }
