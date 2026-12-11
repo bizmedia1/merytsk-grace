@@ -8179,6 +8179,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:33:40.984Z",
       "expiresAt": 1797104020984
+    },
+    {
+      "id": "a1d44eb9-5db7-4f10-93d6-64385577b2fc",
+      "firstName": "Emmanuel",
+      "lastName": "Davison",
+      "fullName": "Emmanuel Davison",
+      "email": "ejikemman23@gmail.com",
+      "phone": "+23407032380379",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chima002",
+      "referredBy": "",
+      "passwordHash": "scrypt$f79533246306f854e4f6c6fc02f90946$c6a28a5f44f40e88f2016233cbf1229b1b0e220858d2fd117d7a91debd873eab56e70cbcb58d95fcf973388173322dd519696c90065f32af5311fcd3062238ce",
+      "registrationTokenHash": "3755afed6f03e647c45c63122e55519d0070edc4e53f7d93250edf2afd599bdc",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:37:28.200Z",
+      "expiresAt": 1797104248200
     }
   ]
 }
