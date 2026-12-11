@@ -5258,6 +5258,36 @@
       "createdAt": "2026-12-11T11:23:48.886Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:53:48.000Z"
+    },
+    {
+      "id": "mt_1796988241127_eebdefee04bacf23",
+      "registrationId": "c87d0790-1416-432c-afcb-44a642c59ef9",
+      "reference": "mt_1796988241127_e56c0a4ff8",
+      "customerName": "Tosin Mary",
+      "firstName": "Tosin",
+      "lastName": "Mary",
+      "email": "omowumioluwatosin781@gmail.com",
+      "phone": "+23409034849424",
+      "username": "omowumiolu",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$30c5830b2de7b2c1b6c146d15224e70b$64f64016123ac3869b8d1f887ae636b391da87a672309e68984ac3fbe01222291c8c4ebc5e02381ea2311df0fd1510222b22b65bf40b0564d8e065aad5fa851e",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0639935726",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "abbfa42f03fabb10918864077d24eec6438037d4747122214bc9765b39c576bd",
+      "activation": true,
+      "createdAt": "2026-12-11T11:24:03.204Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:54:02.000Z"
     }
   ]
 }
