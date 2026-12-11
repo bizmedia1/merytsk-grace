@@ -11283,12 +11283,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "22dc65e9c359c7ff3459ef11d9844854edbdb8822edb0b7748c94a99a936137b",
       "activation": true,
       "createdAt": "2026-12-11T18:33:32.713Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T19:03:32.000Z"
+      "activationExpiresAt": "2026-12-11T19:03:32.000Z",
+      "supersededAt": "2026-12-11T18:39:43.026Z"
     },
     {
       "id": "mt_1797014061519_3d07a866b5017a47",
@@ -11349,6 +11350,36 @@
       "createdAt": "2026-12-11T18:34:55.712Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T19:04:55.000Z"
+    },
+    {
+      "id": "mt_1797014381912_59bfac7521de6404",
+      "registrationId": "7007354b-021d-430f-bcb6-57f03cac134a",
+      "reference": "mt_1797014381912_1f0d9992d4",
+      "customerName": "Kelly Duru",
+      "firstName": "Kelly",
+      "lastName": "Duru",
+      "email": "preciousduru.creates01@gmail.com",
+      "phone": "+23409063690963",
+      "username": "Kelly01",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4eb72aa25f3e1fd2cf6212ef6a76e0e2$be8f032a3136d0dc7ade01d123d4f565619b2b6da73bb9e46f2f1eb5620d44f51367c7b17371f78fc53222fe7ec34a3a1ec019ae8d83c62d99d031d15780dbb6",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2101946351",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "4227c14cdca7c64733de688eb75424cedb50b1a9188e2b81db2a2bb459bb0242",
+      "activation": true,
+      "createdAt": "2026-12-11T18:39:43.026Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T19:09:42.000Z"
     }
   ]
 }
