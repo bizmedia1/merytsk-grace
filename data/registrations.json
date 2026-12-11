@@ -3925,6 +3925,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:28:49.379Z",
       "expiresAt": 1797074929379
+    },
+    {
+      "id": "89bddcb4-0f24-4693-b3e0-19b74a76ad4f",
+      "firstName": "Chizaram",
+      "lastName": "Duru",
+      "fullName": "Chizaram Duru",
+      "email": "chizaramduru2009@gmail.com",
+      "phone": "+23408147939749",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Benita",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$abf84582d97466c7633d64f2d8bdc051$9dc909534ce2022957919a69380ba0986240f1a9c1751d7a089463b73618df1d908b59ec3a7011155ffe5957b222653a701d35717d57807aa99fe46cdf48903e",
+      "registrationTokenHash": "423c405eac6379bf26501049e1140e6226e8d146e76b3d5eba4a3a08a8156b3f",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:28:53.085Z",
+      "expiresAt": 1797074933085
     }
   ]
 }
