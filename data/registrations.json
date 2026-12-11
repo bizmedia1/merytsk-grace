@@ -8628,6 +8628,23 @@
       "paymentId": "mt_1797024414863_b1153c4f405c6d41",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-11T21:26:55.744Z"
+    },
+    {
+      "id": "fed664e1-e182-4ecd-8a36-4ab6976d6bf4",
+      "firstName": "Osaretin",
+      "lastName": "Adanegbe",
+      "fullName": "Osaretin Adanegbe",
+      "email": "kkbig4321@gmail.com",
+      "phone": "+23408071404782",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "adanegbe",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$630d4e9c4a2a3c65d61cd0935dc70a33$940db055c07651aa17c6d2571641ca4b2587bf97829c02997cf3431bd3e3d175ab8c448b99b880aa52a3173488d69b1e405f7dd25063aace3e6c723f338c9ed2",
+      "registrationTokenHash": "ea320e39a7c2e2d1451cb3dc4f98a4e42555ba9517c58d648d6ce3cb4f588878",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:30:33.433Z",
+      "expiresAt": 1797111033433
     }
   ]
 }
