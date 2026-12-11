@@ -5458,6 +5458,23 @@
       "paymentId": "mt_1796992618881_ca52c9be4f6aacc4",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:37:00.265Z"
+    },
+    {
+      "id": "2b164d04-790c-4cc7-b670-470566d905b0",
+      "firstName": "Aishat",
+      "lastName": "Aderonke",
+      "fullName": "Aishat Aderonke",
+      "email": "olaide@gmail.com",
+      "phone": "+23408110137229",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Neesha",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$7c7e379b8ac081c0421f5c57eebdee8a$fe27354a6e50727d8d28c2000db3611ed6be27239467f401e418b701afdb36c7c9f9fb95847f83f7f2ac07f23c3898dd05c4b90c4e13ef20a66f6c2a3073be75",
+      "registrationTokenHash": "44132824f4a2a6face57b445e8a66fb54823af762687fdb4083f56d1488fa6cd",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:37:15.647Z",
+      "expiresAt": 1797079035647
     }
   ]
 }
