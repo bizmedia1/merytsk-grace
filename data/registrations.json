@@ -2720,6 +2720,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:44:28.503Z",
       "activatedAt": "2026-12-11T10:46:19.230Z"
+    },
+    {
+      "id": "e67f9389-27cd-447c-a5b3-b8bcca5e0336",
+      "firstName": "Rebecca",
+      "lastName": "Adesina",
+      "fullName": "Rebecca Adesina",
+      "email": "beckygrambianca@gmail.com",
+      "phone": "+23407089546197",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Becky",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$2739256398c5d4d3dba94d538c085393$0a9471c0fd90225daa1c4b2501a01a54877dc97bf46e4945f093ad304313698fe4a63553cfd80bbfdaaae756799c0174f1df54a4017c14146d075230c112d45a",
+      "registrationTokenHash": "b84a2e35aa7a0424f311b7411297c0f169834b66d36088304199e0495817896d",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:46:32.652Z",
+      "expiresAt": 1797072392652
     }
   ]
 }
