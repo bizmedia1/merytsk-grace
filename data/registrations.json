@@ -3803,6 +3803,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:22:51.293Z",
       "expiresAt": 1797074571293
+    },
+    {
+      "id": "7779dbaa-0f84-464c-b3d0-15be83122fb9",
+      "firstName": "Merrily",
+      "lastName": "Okolie",
+      "fullName": "Merrily Okolie",
+      "email": "diamondmerrily@gmail.com",
+      "phone": "+23444701148264",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "jesusbaby",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$a49ef802c801983feb83698b92735b56$d70923118667e87f4a088f7d676555be08b68f007bad469f8639aa2811e25d8fc61b5d0aa22d0657c5d8d633c2cf851d4562ce6322dd51b9ed43d144ea9484a9",
+      "registrationTokenHash": "b408b5d7163263697d073da3975a3a7c3d70d530a1bad13aee67b9e9475d4ffe",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:23:46.705Z",
+      "expiresAt": 1797074626705
     }
   ]
 }
