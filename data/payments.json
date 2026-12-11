@@ -11743,6 +11743,36 @@
       "createdAt": "2026-12-11T19:36:39.737Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T20:06:39.000Z"
+    },
+    {
+      "id": "mt_1797018100504_1550e05476e270d9",
+      "registrationId": "51b927ae-51d5-4955-9671-be64c8a57646",
+      "reference": "mt_1797018100504_92ed6c9e36",
+      "customerName": "Kingsdon Oputa",
+      "firstName": "Kingsdon",
+      "lastName": "Oputa",
+      "email": "kingsdonoputa676@gmail.com",
+      "phone": "+23407043095810",
+      "username": "kingsdon",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$bb7edfd4f5182921c2de140cf05d57cc$aa3b557a1eee5607fd27b2a51bfa205923d4945ca8703147c8424af746d5081c80f31f220115252d3b9b589f4d9877118512a002aed3cf7740a9a7a9fba562db",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0063651102",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "777dd53580f00b8712a2176062bb689e1b6bf73b613e81229a9b05a3922c2a7d",
+      "activation": true,
+      "createdAt": "2026-12-11T19:41:41.836Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T20:11:41.000Z"
     }
   ]
 }
