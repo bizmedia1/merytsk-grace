@@ -2842,6 +2842,23 @@
       "paymentId": "mt_1796986643523_9acd5e6a60265e1a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:57:25.164Z"
+    },
+    {
+      "id": "6ae293b5-1fa2-4f60-898b-4c7c56318e0b",
+      "firstName": "Adejumobi",
+      "lastName": "Aliyat",
+      "fullName": "Adejumobi Aliyat",
+      "email": "adejumobialiyat@gmail.com",
+      "phone": "+23490138448804",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "adeyemi",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$1af0fe123ebe597e7d01dfb0709c3e37$f83d1f6879403f0bc2fc42549e244408b958d078403978f53f246bfd03ac3455b474d802c4cf4c26a9811963ef52315dd747d2c7564fd1ba183e44424e22a36c",
+      "registrationTokenHash": "e35cede6befde8974b9a2d0d28d7d6a1723d6602d714944e7427e5764ba0e569",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:58:04.269Z",
+      "expiresAt": 1797073084269
     }
   ]
 }
