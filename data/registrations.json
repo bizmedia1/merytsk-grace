@@ -3154,6 +3154,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:09:51.147Z",
       "expiresAt": 1797073791147
+    },
+    {
+      "id": "ba721351-20e9-41f5-b7eb-13c15554b06a",
+      "firstName": "Goodness",
+      "lastName": "Chidera",
+      "fullName": "Goodness Chidera",
+      "email": "chideraasa566@gmail.com",
+      "phone": "+23409069246318",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Good123",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$aae006ce6b5fa9c4859ed5ec0a76e278$f52c519b2e40c5b677f1070de3d5f9bd91dcb54dbdfd8a77b928b3fa2de109685d20ea80515f4c1792c65133455480e874e53848160bf6cc77839bc8f643807b",
+      "registrationTokenHash": "fd13609e8a97f584d24b0064236377b917ffa5ca1436356d098b1edb71b324e3",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:10:03.026Z",
+      "expiresAt": 1797073803026
     }
   ]
 }
