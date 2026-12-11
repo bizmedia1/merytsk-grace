@@ -6693,6 +6693,23 @@
       "paymentId": "mt_1796999588081_c82bc8cbae3f88dd",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:33:10.128Z"
+    },
+    {
+      "id": "b6ca9878-e15e-46d1-b3ee-7756e30dd524",
+      "firstName": "Miracle",
+      "lastName": "MiMi",
+      "fullName": "Miracle MiMi",
+      "email": "chizobamiracleokoro@gmail.com",
+      "phone": "+23409068143792",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Miracle",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$8f50dcfeff0b71bdcb42ca98a8743e33$c8ff152dc8ed595abe480df4ea4c77aed514d4ae757d03bd3a44d41bbcb092bdb0be713553a8f719dae183deebe566119b99c7c2616971c544520e52cff948c7",
+      "registrationTokenHash": "70f6d3eed2b7ac6229160e8a879f696218f331e65de43e6c4ce33980588861a7",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:33:38.218Z",
+      "expiresAt": 1797086018218
     }
   ]
 }
