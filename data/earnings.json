@@ -573,6 +573,20 @@
       ],
       "total": 2100,
       "updatedAt": "2026-12-11T09:50:46.265Z"
+    },
+    "mt_user_1796982204701_6724d3935952": {
+      "transactions": [
+        {
+          "id": "earn_upload_1796983182780_ccoydvnfsm",
+          "reference": "upload_2026-12-11_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-11T09:59:43.779Z"
+        }
+      ],
+      "total": 1090,
+      "updatedAt": "2026-12-11T09:59:43.779Z"
     }
   }
 }
