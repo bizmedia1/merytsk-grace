@@ -5126,6 +5126,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:15:13.423Z",
       "expiresAt": 1797077713423
+    },
+    {
+      "id": "262b195b-8acb-485f-bfa2-5200c12b93bb",
+      "firstName": "Stephen",
+      "lastName": "Edoh",
+      "fullName": "Stephen Edoh",
+      "email": "stephenedoh890@gmail.com",
+      "phone": "+23407078862205",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Stephen",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$433595e9d3c34f537ab6ff3c0d4504c9$066fdfb28bf62d60f697dd5fff552a1c2009b6a999102f4960d754a8b6cff4642e954f99027123d459380a3d8fe95774d20e30dedce904cebb9a70f9e2bb8166",
+      "registrationTokenHash": "2054060b12003fcab7ef1347faf959141def8496d04b8b93316828db3b675d6a",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:15:52.945Z",
+      "expiresAt": 1797077752945
     }
   ]
 }
