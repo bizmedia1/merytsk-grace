@@ -8010,6 +8010,23 @@
       "paymentId": "mt_1797015904069_d04e6691eed0e51a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T19:05:05.551Z"
+    },
+    {
+      "id": "2343b7e4-3e5b-4145-a8dd-04cd721c9aa0",
+      "firstName": "Lamidi",
+      "lastName": "Hikmat",
+      "fullName": "Lamidi Hikmat",
+      "email": "lamidihikmat093@gmail.com",
+      "phone": "+23407031197005",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Hikmat",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$819cfc1de9c05f3b903428234fee43e7$dea832d4ec5cbce18d9d5daac9415bb3cc0d71fa203aa90b4e4721efb1f7d34b10a4d124089254ebddc02a134d286d9c336d659a61981901a436abf53d6a95ad",
+      "registrationTokenHash": "832236bca5902d739d9ad7a2ec5aaa2328a1a3ece7dee635c5ff35906a5ed711",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:06:49.304Z",
+      "expiresAt": 1797102409304
     }
   ]
 }
