@@ -3485,6 +3485,23 @@
       "paymentId": "mt_1796987940785_029f8ac5b44be0ce",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:19:03.185Z"
+    },
+    {
+      "id": "2bb5d0cb-e472-41b8-afc8-9f43444ac9d6",
+      "firstName": "Raheem",
+      "lastName": "Islamiyyah",
+      "fullName": "Raheem Islamiyyah",
+      "email": "ayomideajolayo23@gmail.com",
+      "phone": "+23409057781093",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ajolayo",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$55bfb5317e3f8ed781cc1a983ebfd68b$afcd08131bf60e7e9fb33adbec4a982a81e10841a228142720ecb02d8a7da2777f4901c8255db5aabffc2703654b14a645f1137db8d12e26f19139dfeb7daeea",
+      "registrationTokenHash": "0823046f0c5f62687a96ddd513031f40a133e02a544edbb75bee064680df9370",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:19:27.907Z",
+      "expiresAt": 1797074367907
     }
   ]
 }
