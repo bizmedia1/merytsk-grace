@@ -3243,6 +3243,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:10:39.815Z",
       "expiresAt": 1797073839815
+    },
+    {
+      "id": "062e7e0f-7fa3-4bc3-b00d-6b269530e8db",
+      "firstName": "Monsurat",
+      "lastName": "Omolara",
+      "fullName": "Monsurat Omolara",
+      "email": "monsuratharikeade@gmail.com",
+      "phone": "+23408145736688",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ademide",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$de860b4282b9e59f00d8121e82f34636$8190b30a1106a752449aebc05b7092c95ec245610f9d600d7fda3b5455d3e4da3ca054bdb321f6fc946b2e62b94dd3e88d7b5339ecf6e628285b333c411a21c2",
+      "registrationTokenHash": "338b9ea24a8521e5348fa7a5d9132386e67c368748b2d66b2e1797bfadaa9cd4",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:11:01.963Z",
+      "expiresAt": 1797073861963
     }
   ]
 }
