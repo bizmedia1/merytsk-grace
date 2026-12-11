@@ -3463,6 +3463,23 @@
       "paymentId": "mt_1796987846122_7acce905e14d3db8",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:17:27.309Z"
+    },
+    {
+      "id": "36e935b1-8488-4e98-9604-fd2c87ac3e7c",
+      "firstName": "Chibuzo",
+      "lastName": "Marvelous",
+      "fullName": "Chibuzo Marvelous",
+      "email": "bellamarvin117@gmail.com",
+      "phone": "+23409011575850",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "marvin24",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$b4c51498d8888320a71f3a6ff0259cca$ddd51b11a8be977052e911ecb862a90f658ba2e923162a569a214d654ac74c1d122262f6190440fdb74b0c98edfad057c64eda753a8a4fb47004f1e204b8e354",
+      "registrationTokenHash": "f7ba34ec6475c008ffc45bbd741235d675c23b2056cc76c83a78e64eeecdbfe4",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:18:01.715Z",
+      "expiresAt": 1797074281715
     }
   ]
 }
