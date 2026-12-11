@@ -2036,6 +2036,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:06:28.635Z",
       "expiresAt": 1797066388635
+    },
+    {
+      "id": "fab09247-2845-4572-9499-8844ab25923b",
+      "firstName": "Sophia",
+      "lastName": "Rollins",
+      "fullName": "Sophia Rollins",
+      "email": "adejokegbolahan3@gmail.com",
+      "phone": "+23409125656820",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sophia",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$3833b55963f78df07eb41a2591ed27aa$6e27116d6aa802c49f899450b4fa3e8878282de336c05fc2fedc4497008926e244872552175a823d70127829309f0ea1f404406e1f4d1e59de2cd8390266363e",
+      "registrationTokenHash": "6519225be831e6cdd74413b15268f15ff7a5eb7c63e6b647fe40feda65849108",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:07:51.216Z",
+      "expiresAt": 1797066471216
     }
   ]
 }
