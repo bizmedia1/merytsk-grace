@@ -5224,6 +5224,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:16:32.416Z",
       "expiresAt": 1797077792416
+    },
+    {
+      "id": "fbb25e91-77f1-486e-b93c-ce4fab56f8dd",
+      "firstName": "Bliss",
+      "lastName": "Dc",
+      "fullName": "Bliss Dc",
+      "email": "superlayefa@gmail.com",
+      "phone": "+23409073468730",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Blissdc",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$93bf8d918218085e21291582e68e1a0a$b8ac5cb655e30a61fb6ed851bfd1b61c939dc1fe861f4497953566d5ec56386684a8c6bb364ff77ca7d6c81c65c4173a2f08398827fffadf7b4f35995b79a5ad",
+      "registrationTokenHash": "f7814d41fa51dddcabccd341bbfd00014ba07011635baa430f224ce91caf4383",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:17:15.304Z",
+      "expiresAt": 1797077835304
     }
   ]
 }
