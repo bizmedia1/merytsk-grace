@@ -4844,6 +4844,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:04:50.509Z",
       "expiresAt": 1797077090509
+    },
+    {
+      "id": "8abb4708-9dae-43f8-bfa3-2730dfef86ec",
+      "firstName": "Muhammed",
+      "lastName": "Maria",
+      "fullName": "Muhammed Maria",
+      "email": "muhammedmaryam611@gmail.com",
+      "phone": "+23408077600655",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "maria",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$6644e0c4a396224029d9c8ca476eeb98$c781338c771a94e45a7d5c833bbeef296e036b69dfca3cee8823182778de0ba80a240a7bc6d0d407dc0376a7b25b0971f69f7842708517d41f27f789d6c3455f",
+      "registrationTokenHash": "36110b424cd27238b4f0691e7c05f8abe2cf6223aa4ac110c07e737e51ac50c0",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:04:58.315Z",
+      "expiresAt": 1797077098315
     }
   ]
 }
