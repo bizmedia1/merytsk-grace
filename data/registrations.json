@@ -7169,6 +7169,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T15:45:00.078Z",
       "expiresAt": 1797090300078
+    },
+    {
+      "id": "f6684e38-83c9-49de-84d7-a6492207a216",
+      "firstName": "okwose",
+      "lastName": "Grace",
+      "fullName": "okwose Grace",
+      "email": "ogbudeborah65@gmail.com",
+      "phone": "+23408134934109",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gracy",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$7ee22b954bd954bce07890d37921741e$d7d9eaa9bed50cbf7e5661ee6b465307344c93b5d8132e09c9ba5d6ad0f101c441b734db561b0f906f533849e62e00bd930f19ea6e322f347fed5b13fcb078ae",
+      "registrationTokenHash": "641079fd6fc14600b56d5e54283b790bcbb987a4faf9d6d89bb0d4eb47e8601c",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:48:27.266Z",
+      "expiresAt": 1797090507266
     }
   ]
 }
