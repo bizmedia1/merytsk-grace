@@ -10042,6 +10042,36 @@
       "createdAt": "2026-12-11T15:06:52.604Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T15:36:52.000Z"
+    },
+    {
+      "id": "mt_1797001676640_b0618273a615f6ae",
+      "registrationId": "4dfc244f-eac1-4e71-9abd-d40352787eb7",
+      "reference": "mt_1797001676640_895cfb8a0b",
+      "customerName": "Etimfon Friday",
+      "firstName": "Etimfon",
+      "lastName": "Friday",
+      "email": "fridayetimfon@gmail.com",
+      "phone": "+23408056110942",
+      "username": "EtimfonFr",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$39a01a17b68185277700582f6df3d179$8c309d83236a588bf1e81880b5f2d79805cf679ee9349356a1c1b0873ac5a97d47fe93da0e4c6a78fc553db53a3334f2cf84b15af1aee2174b5d09bbf8ee2460",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2595187465",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "9c72ecaf3b828b54bc76cd93b3aac7bf5e19c41db3d10cb88ceaeaf931a4f724",
+      "activation": true,
+      "createdAt": "2026-12-11T15:07:57.762Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T15:37:57.000Z"
     }
   ]
 }
