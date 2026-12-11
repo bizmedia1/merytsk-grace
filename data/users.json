@@ -979,6 +979,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T12:13:48.021Z",
       "activatedAt": "2026-12-11T12:16:17.919Z"
+    },
+    {
+      "id": "mt_user_1796991530667_e6a362045587",
+      "firstName": "Hazeem",
+      "lastName": "Ademide",
+      "fullName": "Hazeem Ademide",
+      "name": "Hazeem Ademide",
+      "email": "hazeemademide@gmail.com",
+      "phone": "+23407013566960",
+      "username": "Ademide",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$93d5a86db34865049f99bf1402b5a26f$603dd121d0b5cff1e05ed47bd4c8e829b12631615c0348a5e7967729e93fc8974ac5b5c7c67a9075322e96f269fd6af15144ef6bd79f29ebd86c92e20c94d5bf",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796991479036_668527ed6176fba0",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T12:15:02.845Z",
+      "activatedAt": "2026-12-11T12:18:50.667Z"
     }
   ]
 }
