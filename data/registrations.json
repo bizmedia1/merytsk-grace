@@ -4928,10 +4928,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T12:06:36.105Z",
       "expiresAt": 1797077196105,
-      "selectedPackage": "trial",
-      "paymentId": "mt_1796991839351_e225c79b2c7f7ad8",
+      "selectedPackage": "director",
+      "paymentId": "mt_1796992089597_e12abbf6682f5a87",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T12:24:01.699Z"
+      "updatedAt": "2026-12-11T12:28:12.702Z"
     },
     {
       "id": "50ad30fa-9f4c-47c2-bb2a-6c984bb71850",
