@@ -1566,6 +1566,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:38:19.501Z",
       "expiresAt": 1797064699501
+    },
+    {
+      "id": "74f46b22-eef3-4ed9-be9e-6c3b63a7179b",
+      "firstName": "Blessed",
+      "lastName": "Blessed",
+      "fullName": "Blessed Blessed",
+      "email": "blessed12@gmail.com",
+      "phone": "+23407058584632",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "blessed12",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$ed3eb65618e5af7f904248afb9318ce7$06e9f51e1817fffc8f7b8e29cea7efa5b0d08ba27240fd7a043efa1f6e20dc1b58156806549b5b54b9684196b30ecc72a5bdcf55bc78b7b5dc32228757da0273",
+      "registrationTokenHash": "ebe47c32628a9210b578ca3bf3cd5ea5b2a1d0c899eab0c1bca5c4546cd5fc23",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:40:33.579Z",
+      "expiresAt": 1797064833579
     }
   ]
 }
