@@ -6359,6 +6359,23 @@
       "paymentId": "mt_1796997579397_414c68f1b77d4d0e",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:59:40.817Z"
+    },
+    {
+      "id": "1f50aa31-9cd0-483a-8478-1e53cd687dca",
+      "firstName": "Kelechi",
+      "lastName": "Ekeneme",
+      "fullName": "Kelechi Ekeneme",
+      "email": "kelechiekeneme1@gmail.com",
+      "phone": "+23408121739093",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Paschal",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$1c0fee80acc7ac4364c07ad9dbe77f4d$3442ccadb129856373925723972281ccd6b7f01550d842c1e23309a4260518c3eb4e3c0ed97794bb0a235f57c43b2b4ae1ab010f1562e5bd0bcba672a8a3b4c6",
+      "registrationTokenHash": "5ca8f798cfa9c368fb8f0a86c99299e7d2aafa5f2c5ca3cb705d62d3121280ee",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:01:46.784Z",
+      "expiresAt": 1797084106784
     }
   ]
 }
