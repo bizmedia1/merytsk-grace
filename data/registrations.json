@@ -4657,6 +4657,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:57:44.979Z",
       "expiresAt": 1797076664979
+    },
+    {
+      "id": "08cebee3-dab3-4835-a29d-86016700b53c",
+      "firstName": "Blessing",
+      "lastName": "Nebe",
+      "fullName": "Blessing Nebe",
+      "email": "adadiotublessing33@gmail.com",
+      "phone": "+23408165576296",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "adadiotubl",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$f29bdf1ae81162ae9ec3575f443329f1$0c802ee8559eb5ce3f5e5fc841779f2e2bfca54c7cf263caa2876d56a19c28934a1043d0af1827160935a677e197de8ffbc45399911f13aa638217e3e3b7825b",
+      "registrationTokenHash": "c7bde4d0aee7f948df8075ea709790b979559dc8072eb77150053a979f578d05",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:58:02.088Z",
+      "expiresAt": 1797076682088
     }
   ]
 }
