@@ -7928,6 +7928,36 @@
       "createdAt": "2026-12-11T12:40:43.288Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T13:10:42.000Z"
+    },
+    {
+      "id": "mt_1796992918521_13ed7d00adc850a3",
+      "registrationId": "97cd67e6-7982-4c92-badd-0abc097b33a8",
+      "reference": "mt_1796992918521_e735b242d9",
+      "customerName": "Olaito Rachael",
+      "firstName": "Olaito",
+      "lastName": "Rachael",
+      "email": "olaitorachy2023@gmail.com",
+      "phone": "+23407079196368",
+      "username": "Rachuu",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$88a2afb8b99fc5ba61398e89411e267a$422d0d994367fbe75a4a6d4b392859b48d69fcd2b2881d1a521d14e9c0d07a2f867d9410e3e4e5ddf350e68fb1ff409501bd89a81712168454328f521e085699",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2621321690",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "89fdc6e159a8b6d6b4478ae92b09e35facf7b95e2ff9335d002e5532c42beac2",
+      "activation": true,
+      "createdAt": "2026-12-11T12:41:59.585Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T13:11:59.000Z"
     }
   ]
 }
