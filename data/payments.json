@@ -11440,6 +11440,36 @@
       "createdAt": "2026-12-11T18:50:53.401Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T19:20:53.000Z"
+    },
+    {
+      "id": "mt_1797015620525_e9a0d1788f69a9d4",
+      "registrationId": "c4a6c7e8-4afb-4c3d-b2a1-3aca44209c9e",
+      "reference": "mt_1797015620525_e029660b25",
+      "customerName": "Jago Money",
+      "firstName": "Jago",
+      "lastName": "Money",
+      "email": "jagohoney475@gmail.com",
+      "phone": "+23408078678862",
+      "username": "jago",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3803c82a4819730cfbf752dd223d4c92$2c823c9f5757205ebdb6e38e46f94615cd628cef08546b01d00e1d774136bdf4d996ebf9b4afb44fb75095b44f15da6e5a24160087363110b76e1e8106adc0bf",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2972218542",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "ba06d4e912de71cde4d59e513ec68a301914caf7c2d139dd096f058202938a85",
+      "activation": true,
+      "createdAt": "2026-12-11T19:00:22.052Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T19:30:21.000Z"
     }
   ]
 }
