@@ -4973,6 +4973,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:09:08.291Z",
       "expiresAt": 1797077348291
+    },
+    {
+      "id": "86438905-8111-4aa0-b704-432b3a37a1a9",
+      "firstName": "Mary",
+      "lastName": "Bibitayo",
+      "fullName": "Mary Bibitayo",
+      "email": "bibitayookiki086@gmail.com",
+      "phone": "+23409154443719",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayo",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$f24e5af4dee8e7705847abfd59ee8137$4587e0b71e54133f5efdaaecc1662115d61207526de90fccbb8e6d519dbd641cc6bcc64908e4817b388fcfe1206ab781a8077be3f8b50e9bb2ddae5f81e126f9",
+      "registrationTokenHash": "4888b47e214e3b2a647046f369f140a4b62da6b57177bb31f06a1a74e0af2350",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:09:49.820Z",
+      "expiresAt": 1797077389820
     }
   ]
 }
