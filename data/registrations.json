@@ -957,6 +957,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-10T23:27:53.506Z",
       "activatedAt": "2026-12-10T23:30:32.302Z"
+    },
+    {
+      "id": "ed0c276b-0a57-4a62-b3ed-bca6a99095d1",
+      "firstName": "Praise",
+      "lastName": "Efemena",
+      "fullName": "Praise Efemena",
+      "email": "workyyyy001@gmail.com",
+      "phone": "+23408114363156",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Betty",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$ebc0a9c3598d768663ac766281607290$b6cb53ba3ac6d223326bad10817486f65935efdef88cfd4e694aafaa64a0d30363fbb97d4d5b845f51388a487a58bbdb6cc29dc8d1c6637c53199b638fe3ca89",
+      "registrationTokenHash": "9fa1e0445c7a7e5d6907a924528d4fdd921127c03c1fea9564ed7930e8a69ba2",
+      "status": "pending",
+      "createdAt": "2026-12-11T06:13:29.185Z",
+      "expiresAt": 1797056009185
     }
   ]
 }
