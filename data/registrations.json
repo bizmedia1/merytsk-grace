@@ -5958,6 +5958,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:22:38.837Z",
       "expiresAt": 1797081758837
+    },
+    {
+      "id": "0f9f19c5-3010-41ce-9a39-cee994d2f5a8",
+      "firstName": "Amina",
+      "lastName": "Liman",
+      "fullName": "Amina Liman",
+      "email": "limanaminamuntaka@gmail.com",
+      "phone": "+23407033335540",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Meenatuh",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$92e2ceabab53393172dbdac6b6498452$6da2a65e0cbbc82cae412310a6fe608decb6494d1d82f992ce74fcea5576afc1bda38ac862148854d808d47f6d5c269d3c3a3389480a59ea01526e3e8198ec22",
+      "registrationTokenHash": "f2c507def4a934ce2dc2bd11af223d67cf5d52cbb35cfe470127c9324a8f1709",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:22:46.285Z",
+      "expiresAt": 1797081766285
     }
   ]
 }
