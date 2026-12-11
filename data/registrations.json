@@ -6004,6 +6004,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:24:01.279Z",
       "expiresAt": 1797081841279
+    },
+    {
+      "id": "8f5710e9-d52c-4113-9269-d31c6c71d77e",
+      "firstName": "Gift",
+      "lastName": "Baby",
+      "fullName": "Gift Baby",
+      "email": "anointedstar98@gmail.com",
+      "phone": "+23408144399650",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gift10",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$c40808d61c522903e255f627930984a2$35c04cdade5828a03a060a8d9b5505996ad2d560af92b1e14d9f16a64002f67e76a3e740956bab7509b2474c57257d7ef2e63ebb282832f2c3bebf8a890cb77c",
+      "registrationTokenHash": "31f15b9fa164202578e7d5f00ce392099caa471b1a24777ae60085562cc16de4",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:25:44.442Z",
+      "expiresAt": 1797081944442
     }
   ]
 }
