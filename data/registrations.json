@@ -6216,6 +6216,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:53:22.170Z",
       "expiresAt": 1797083602170
+    },
+    {
+      "id": "2fb8586d-e3fd-4bbc-ba63-f94e4adbcec9",
+      "firstName": "Annabel",
+      "lastName": "Okoye",
+      "fullName": "Annabel Okoye",
+      "email": "onyinye170@icloud.com",
+      "phone": "+23407075981077",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Annabel1",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$c578091724ff7f8d25e4c8a519d64225$473dc68ec4d101839e44bfd2e74467b197b5618b607366d40e234f4557bef6c6ce1c7b407a5463292eb3e01050ee584d6f6c01b45dc441beca01d1b4be92594a",
+      "registrationTokenHash": "e814e983be6eaacb6c69a466ac1a468c2fef2793b3b3bf9ce2351ddc9563ba39",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:54:30.699Z",
+      "expiresAt": 1797083670699
     }
   ]
 }
