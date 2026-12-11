@@ -8445,6 +8445,23 @@
       "paymentId": "mt_1797022300561_523450da64b5176a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T20:51:42.095Z"
+    },
+    {
+      "id": "d7667c89-d844-4681-80ac-fcd72abd54be",
+      "firstName": "Okereafor",
+      "lastName": "Favour",
+      "fullName": "Okereafor Favour",
+      "email": "okereaforchigozie091@gmail.com",
+      "phone": "+23408103834715",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "favOO1",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$72a408e20e303ec4f7b34d2455e3b60d$b6a88a142c8261eb7a6e20e12a107be34616fd48fb5f68fea7325930fc3eaef16b5203aeb35a44edf167bcf43b2e5c5fd729f0f856bbe7318a621ae576a89fb8",
+      "registrationTokenHash": "f5fec37e118cf98d9f82d1d92ea48c5f3a0f7f1e9667cc49e4ba7baa12c174ec",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:53:16.175Z",
+      "expiresAt": 1797108796175
     }
   ]
 }
