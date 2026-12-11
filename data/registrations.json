@@ -7766,6 +7766,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T18:23:10.486Z",
       "expiresAt": 1797099790486
+    },
+    {
+      "id": "5099a2ec-cd9f-4617-b786-10f62fed322f",
+      "firstName": "Wealth",
+      "lastName": "Y.k",
+      "fullName": "Wealth Y.k",
+      "email": "olayinkawealth123@gmail.com",
+      "phone": "+23409036422146",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "UnusualYk",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$512b3f7c440d19dbe45aaec792f13de7$4671fb98f6a3e75243c076436816f96355e18c238187352cda1ffae84cff2ef49d927a0b7ed4ed03fde7b11664e20de2fac49ebc9949cd3d2b82c26fed906846",
+      "registrationTokenHash": "c62a28076a186a8f85f7a1f7219d24aff7b92b2c0f1ad12086437ad1986954f0",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:26:55.060Z",
+      "expiresAt": 1797100015060
     }
   ]
 }
