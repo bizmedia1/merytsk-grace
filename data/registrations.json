@@ -1050,6 +1050,23 @@
       "paymentId": "mt_1796974748009_98bb4de5f7307a71",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T07:39:09.071Z"
+    },
+    {
+      "id": "d831563d-8252-41a7-8e6b-1fd56270ac83",
+      "firstName": "Zainab",
+      "lastName": "Ayomide",
+      "fullName": "Zainab Ayomide",
+      "email": "ayomidezainab782@gmail.com",
+      "phone": "+23408105122351",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Muritala51",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$fc794610cd88788fcf9f17ffbd62a719$ae56639f570d654f70522311cb9386db36a4b4f998175295b51ce194427d800461f11e249503b584a85152333982525c573fcedfae252dad0351460e1d288cbe",
+      "registrationTokenHash": "acba9df64e24e71b1e147214ef2b4dab69b8de5e84da733827dd8a1ac5fa1053",
+      "status": "pending",
+      "createdAt": "2026-12-11T07:42:23.632Z",
+      "expiresAt": 1797061343632
     }
   ]
 }
