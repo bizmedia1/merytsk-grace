@@ -1414,6 +1414,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:30:38.330Z",
       "expiresAt": 1797064238330
+    },
+    {
+      "id": "50f1f848-f1b0-4267-8bd7-76358cf86cff",
+      "firstName": "Lambe",
+      "lastName": "Taofik",
+      "fullName": "Lambe Taofik",
+      "email": "lambetaofeek@gmail.com",
+      "phone": "+23409034743790",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Fekky",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$c4f9efb57893224dffdafe6c363973f1$9bdf1f335361718acbbf18bb51e59f1779c17e4e0803f7df0d982c25138158e3041a8fb5fdf5cfa31feccfebf49e88a72598a10c78db7ceefa607be1b109efb9",
+      "registrationTokenHash": "3f37aa7c25533ae9a0f82081c6d3682e911c34b8ccc8880c7d659e5240a6c8f6",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:31:01.028Z",
+      "expiresAt": 1797064261028
     }
   ]
 }
