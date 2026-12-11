@@ -5603,6 +5603,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:47:29.928Z",
       "expiresAt": 1797079649928
+    },
+    {
+      "id": "4f4ac6b9-781d-40f3-b9ea-91f6937a5f74",
+      "firstName": "Babasijibomi",
+      "lastName": "Vaughan",
+      "fullName": "Babasijibomi Vaughan",
+      "email": "babasijibomi.v@gmail.com",
+      "phone": "+23408032726966",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayomide",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$2afd7bf6720bef41e6ccf2b134717b02$eb02f5292fc6b5acdb1b945a73b9babec4da00290aa9464c979293a873599efd5583bb9705927cbbaa73c31383a94b8c5cfa6a269546da35104bce5155c51e8c",
+      "registrationTokenHash": "332184ea6386b747546231fe3ec21ba3f2ebf244c0f785efc5bc8ae121700add",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:51:20.162Z",
+      "expiresAt": 1797079880162
     }
   ]
 }
