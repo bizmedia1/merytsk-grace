@@ -1039,6 +1039,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T12:22:59.065Z",
       "activatedAt": "2026-12-11T12:24:45.824Z"
+    },
+    {
+      "id": "mt_user_1796992018979_d1caaee5855f",
+      "firstName": "Adelekun",
+      "lastName": "Blessing",
+      "fullName": "Adelekun Blessing",
+      "name": "Adelekun Blessing",
+      "email": "adelekunblessing08@gmail.com",
+      "phone": "+23407033836835",
+      "username": "faith",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f1b1eb5e765737a32bfef235e0857661$0f7cfe4a6e91c14032436643dd1918042516cb3d51a99db64c37906000c506febf2a9749ba6396b1619e1198ca7b0625c821568b6bdb937c40b947bb3f456d80",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796991895298_98b3b3ff02e4c29c",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-11T12:24:42.609Z",
+      "activatedAt": "2026-12-11T12:26:58.979Z"
     }
   ]
 }
