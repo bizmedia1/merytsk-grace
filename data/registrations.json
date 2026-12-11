@@ -1359,6 +1359,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:28:34.790Z",
       "expiresAt": 1797064114790
+    },
+    {
+      "id": "5ee26aff-595b-4f51-a946-369905eec6f8",
+      "firstName": "Arin",
+      "lastName": "Maryam",
+      "fullName": "Arin Maryam",
+      "email": "maryamadeyanju219@gmail.com",
+      "phone": "+23408157828668",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Arin123",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$d88968d88d75d376d91fb02400614133$74b37b1fb4035e3e9ec2471c1c16f723a62e84e2996203832d230e3406f43c0c2dcb71669612a23a545ad388d7930a016cff2f00f1b532c3e4092240d1bb01d3",
+      "registrationTokenHash": "4b24d89ecfa48c7b8507071fc34f20c93125ab2d077e5d4c26cef10a402e7bc0",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:29:41.269Z",
+      "expiresAt": 1797064181269
     }
   ]
 }
