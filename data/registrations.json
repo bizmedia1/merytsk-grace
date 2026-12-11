@@ -2897,6 +2897,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:02:53.720Z",
       "expiresAt": 1797073373720
+    },
+    {
+      "id": "30985498-b426-4e1b-9bb4-2b8596d7ac0d",
+      "firstName": "Favour",
+      "lastName": "Chuks",
+      "fullName": "Favour Chuks",
+      "email": "damichuks79@gmail.com",
+      "phone": "+23409156533716",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Dami",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$bd1885eeec5b1371bb7ed35133852452$cb2fcc50b6d130a58bb7501c0fd5127c05bf9bb4653081c7cfdc059dcd58985adcd2bb7e23245f18bace4e55e4c437c8038152b568ee154532c9272e4ca53b4f",
+      "registrationTokenHash": "61bbaf863e18848098b750439deaf96e1bf322613bc07f2986e732743ab7a1ba",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:04:41.222Z",
+      "expiresAt": 1797073481222
     }
   ]
 }
