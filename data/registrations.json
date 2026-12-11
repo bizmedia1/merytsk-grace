@@ -1673,6 +1673,23 @@
       "paymentId": "mt_1796978674383_17162d1c8795a51c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T08:44:35.655Z"
+    },
+    {
+      "id": "0175b6a6-cd69-4901-afe8-9e5946c71313",
+      "firstName": "Fadeyi",
+      "lastName": "Oyinlola",
+      "fullName": "Fadeyi Oyinlola",
+      "email": "fadeyioyinlola17@gmail.com",
+      "phone": "+23408051564894",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Vikky",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$58289bc4ac7863fa1b9e7648fe19a77f$b36bd7e65276245afd8ad5a5bace323d171a9112126a5035476a9c5fb143ca461e280a2dbc5c971dd4675bb13acdaa1f82d858e24fce4474bb55c6021bdfbfdd",
+      "registrationTokenHash": "5d6eeedd593e169168c90ca40501048d667d6e8056ff7c36ade63723d737ec85",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:45:13.355Z",
+      "expiresAt": 1797065113355
     }
   ]
 }
