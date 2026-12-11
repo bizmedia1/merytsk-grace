@@ -8772,6 +8772,23 @@
       "paymentId": "mt_1797025903851_6dcbdb54bdfc937f",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-11T21:51:44.932Z"
+    },
+    {
+      "id": "5c85ed58-43d0-4517-a393-2d084a318dae",
+      "firstName": "Daniel",
+      "lastName": "Earetter",
+      "fullName": "Daniel Earetter",
+      "email": "dd3601325@gmail.com",
+      "phone": "+23408108891967",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "DanielEare",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$2b8674269b982de03663f94e8cc479a6$35c85bc43f37767dcb9a1a398305bab646e91d9628561e9ab62ba2342cf7bd5be48e382ead3bf13d1ed3a685db031d4ca05c0546eef16600937c09103159dc8b",
+      "registrationTokenHash": "7bfe98991339d7970d0b7d7e8fd6deb584e995e45813168b44870c9d20bcc180",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:59:44.332Z",
+      "expiresAt": 1797112784332
     }
   ]
 }
