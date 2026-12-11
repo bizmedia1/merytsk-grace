@@ -4060,6 +4060,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:31:19.637Z",
       "expiresAt": 1797075079637
+    },
+    {
+      "id": "50cfb52c-fa65-4d28-8061-28350898864f",
+      "firstName": "ijeoma",
+      "lastName": "Gloria Anekwe",
+      "fullName": "ijeoma Gloria Anekwe",
+      "email": "piusgloriaonyinye@gmail.com",
+      "phone": "+23408081416031",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ijeoma77",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$50877d969c7f3e76871b0592ea3bfbf5$541ec0ae58cb43ff7bc7bba92362577e3c6a44673fa9cf61a858c1e7e4f08ab700bc4bfbda9063c39b7c11d45a444b56916ebc8a3150d37b9c16b5419add0d90",
+      "registrationTokenHash": "a059d8ce886a1247edf163c1953b24045c5689075d67aa646afd3a2841cc5c96",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:31:53.928Z",
+      "expiresAt": 1797075113928
     }
   ]
 }
