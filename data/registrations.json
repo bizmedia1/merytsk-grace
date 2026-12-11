@@ -8976,6 +8976,23 @@
       "paymentId": "mt_1797030000743_419ad276fed47a13",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-11T23:00:02.053Z"
+    },
+    {
+      "id": "28c44595-fc55-40b7-a3e5-e86282093125",
+      "firstName": "Paul",
+      "lastName": "Solomon",
+      "fullName": "Paul Solomon",
+      "email": "solomonknight78@gmail.com",
+      "phone": "+23407055732291",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Solomon",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$5f6fb60a8c5bb56e5a49e3d3e764cd12$bd992d35742f092f015ca639c10cd4b7b11292af2a012d6fcef12435a142c6e6ff1f77ea72018cddbc8995ec2726d2b616ec5c372e3b49baf9a69ea01fa06349",
+      "registrationTokenHash": "a3ce524c9bc062fe8387701117fd22b72492c15bb940f2f8856a191c88889909",
+      "status": "pending",
+      "createdAt": "2026-12-11T23:02:06.813Z",
+      "expiresAt": 1797116526813
     }
   ]
 }
