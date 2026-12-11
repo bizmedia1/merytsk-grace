@@ -859,6 +859,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T11:51:23.475Z",
       "activatedAt": "2026-12-11T11:54:32.435Z"
+    },
+    {
+      "id": "mt_user_1796990486312_862b748de7c1",
+      "firstName": "Aisha",
+      "lastName": "Omotoyosi",
+      "fullName": "Aisha Omotoyosi",
+      "name": "Aisha Omotoyosi",
+      "email": "moyosoreaisha613@gmail.com",
+      "phone": "+23408167963779",
+      "username": "Moyosore",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$17b4615bccaa3d795442e03577617482$c0fb32a75ed448e10465f6e0124b971c27ac5a8ed04aaf18a4acfc9ca2899b4a61f605a9897b48f154971f8c0c5059ecbf819c9ff6ac03ecd49452a93cb9a6f1",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1796990435144_0c4d010ed4a4a697",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T11:57:44.979Z",
+      "activatedAt": "2026-12-11T12:01:26.312Z"
     }
   ]
 }
