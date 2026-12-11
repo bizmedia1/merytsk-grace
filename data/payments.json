@@ -9494,6 +9494,36 @@
       "createdAt": "2026-12-11T14:17:21.165Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:47:20.000Z"
+    },
+    {
+      "id": "mt_1796998881551_d3238331e921b1ea",
+      "registrationId": "41060e74-f2ba-45bc-8d37-31e8bbb33319",
+      "reference": "mt_1796998881551_f3cf498aff",
+      "customerName": "Ajifa Achile",
+      "firstName": "Ajifa",
+      "lastName": "Achile",
+      "email": "ajifaachile8@gmail.com",
+      "phone": "+23408056493795",
+      "username": "Ajifa30",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d25a3cc6ae3e21094e5384b186671464$f44074ac14c205d3c2b35f8f28d7afd2716dc4de1dfc39a0a5a828178f568e4dab889b1cc8e72783d3790133f06b9528acc0d99de6fbdbd934294428ae76fdd5",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3690165280",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "b480968adb33dd4807cf168b702651486392221294e35c3b6cb57df0827076af",
+      "activation": true,
+      "createdAt": "2026-12-11T14:21:24.779Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:51:23.000Z"
     }
   ]
 }
