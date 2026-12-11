@@ -8607,6 +8607,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T21:25:48.466Z",
       "expiresAt": 1797110748466
+    },
+    {
+      "id": "9e7259e0-0342-465c-8953-904262f6c4d2",
+      "firstName": "Ojim",
+      "lastName": "Favour",
+      "fullName": "Ojim Favour",
+      "email": "okoe4333@gmail.com",
+      "phone": "+23408066711538",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "favourojim",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$e10e99d2a35448b746befd10d5abb1d2$b148732a3d4b29ab8327a7a84f33f2798e0dfcf673b3755ddd896c5ce82bafc23201900925f645c89f5c0a4139025c4f2ee81028118b41dfed8e818588aeb0ff",
+      "registrationTokenHash": "57a2029f0567c199c89698e75422a154b3f971fa972744c4ff990da4ff584514",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:26:36.903Z",
+      "expiresAt": 1797110796903
     }
   ]
 }
