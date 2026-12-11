@@ -919,6 +919,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T10:56:57.883Z",
       "activatedAt": "2026-12-11T12:06:19.789Z"
+    },
+    {
+      "id": "mt_user_1796991050983_1a49897fa995",
+      "firstName": "Ibrahim",
+      "lastName": "Mimi",
+      "fullName": "Ibrahim Mimi",
+      "name": "Ibrahim Mimi",
+      "email": "ayomide005xx@gmail.com",
+      "phone": "+23408144756928",
+      "username": "Mumi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3cc740fb38ebebeed66ad3d0895b0e78$2d86315087958b842b32734d0e5db5ed1c65854bb90cace706893e3e9b599cffbc8125f989b0e804d54c2815b3a9b177fc1af07c7c6b07910297436d2ea1f55f",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796990875826_ac25541832a84ae3",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T12:07:28.174Z",
+      "activatedAt": "2026-12-11T12:10:50.983Z"
     }
   ]
 }
