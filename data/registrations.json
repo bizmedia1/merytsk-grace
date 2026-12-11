@@ -4509,6 +4509,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:54:44.249Z",
       "expiresAt": 1797076484249
+    },
+    {
+      "id": "16f919aa-5934-49ad-9fea-2e44a2740d3b",
+      "firstName": "Aderogba",
+      "lastName": "Eniola",
+      "fullName": "Aderogba Eniola",
+      "email": "eniolaaderogba21@gmail.com",
+      "phone": "+23408100706169",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Reekeh",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$82f95fff811bbccc72a5e6e60dd3fe42$e7278266303ff64d2e955afc4cb4fbadc631511995fc395ffd5acb8968de0a91c9061066c56795a0804e52e944f3a2a182e3b5204a69f24a32ead4ebe7547c09",
+      "registrationTokenHash": "f05c6f775026c0db91827c2e14f34821af3dd386c995afa61d226570d1f88361",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:55:17.722Z",
+      "expiresAt": 1797076517722
     }
   ]
 }
