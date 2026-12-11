@@ -4979,12 +4979,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "0f11e540d422a71e85f91f814d8227a00d4a6b96960b91784ddfc40c2577675e",
       "activation": true,
       "createdAt": "2026-12-11T11:20:32.049Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T11:50:31.000Z"
+      "activationExpiresAt": "2026-12-11T11:50:31.000Z",
+      "supersededAt": "2026-12-11T11:20:51.119Z"
     },
     {
       "id": "mt_1796988029949_e8f57b2815d5cbd0",
@@ -5075,6 +5076,36 @@
       "createdAt": "2026-12-11T11:20:35.051Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:50:34.000Z"
+    },
+    {
+      "id": "mt_1796988049348_bb60f1bd09cece09",
+      "registrationId": "7150c28c-ec70-4ffb-bec2-08f616089365",
+      "reference": "mt_1796988049348_c4ccc9def9",
+      "customerName": "Olatunde Tosin",
+      "firstName": "Olatunde",
+      "lastName": "Tosin",
+      "email": "oluwatosinolaniyi894@gmail.com",
+      "phone": "+23407043693973",
+      "username": "Prophet285",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$46e755eafd3fde888daa2133b4b45fcf$15b61e5c67775bf0c051251a946f2c8b9b0635f92a19a5f46d03addaa431d03db2cfb592f74619f74bba946379ca0a8a21add917952c541deeafa079f35dc5f1",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0404565613",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "f118087c0c854bb68fe934c24bef25a0570cb65fbf8c12974926d9672d8ce503",
+      "activation": true,
+      "createdAt": "2026-12-11T11:20:51.119Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:50:50.000Z"
     }
   ]
 }
