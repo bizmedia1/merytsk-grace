@@ -7863,6 +7863,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T18:34:23.103Z",
       "expiresAt": 1797100463103
+    },
+    {
+      "id": "dbd5ea7a-65ad-4ce5-8738-6355bad02ffa",
+      "firstName": "Chinaza",
+      "lastName": "Emmanuella",
+      "fullName": "Chinaza Emmanuella",
+      "email": "chinazaemmanuellaokeke@gmail.com",
+      "phone": "+23409161826713",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "nuellasava",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$eaf4fa21ec9f79c415b64d79d505b1af$bd1ae8736f545b8330e85f4ad5aea8684e625f02c49bfb3f8483c34349cc6d12032b88b9c17676f0c1e8aa80aa346c4bd778e1e47e377981bff9f9f78f2adeda",
+      "registrationTokenHash": "313114021689b0cbb8b9f8dfcd8f594f819fff11ec377e90f017b447be236a34",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:34:29.834Z",
+      "expiresAt": 1797100469834
     }
   ]
 }
