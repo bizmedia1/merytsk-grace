@@ -2112,6 +2112,23 @@
       "paymentId": "mt_1796981896243_7e4a9536f27f4db0",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:38:17.554Z"
+    },
+    {
+      "id": "7d578825-4705-4edb-81cb-2b1eba892f3d",
+      "firstName": "Emmanuel",
+      "lastName": "King",
+      "fullName": "Emmanuel King",
+      "email": "emmanuelking0@gmail.com",
+      "phone": "+23408161630740",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "emmzyco50",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$cec058a26e6ae239ce9942cdbfbdc7d6$297d22c89374e15b7b59ce11c2d805f6f1cc1d1dc957ceef56f34119d63d477ce04e4bca5c959a16b610b6a141aa0ccd556824a90ba69965d0378b4e773b5817",
+      "registrationTokenHash": "6c139c3774d9ea10d24ecdda364472c99292e671e158539e9a295c19389d6a9c",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:39:38.730Z",
+      "expiresAt": 1797068378730
     }
   ]
 }
