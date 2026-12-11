@@ -1110,6 +1110,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T07:49:18.871Z",
       "expiresAt": 1797061758871
+    },
+    {
+      "id": "707aa399-a525-4152-8b97-2da8ed18d166",
+      "firstName": "Esther",
+      "lastName": "Demilade",
+      "fullName": "Esther Demilade",
+      "email": "estherdemilade70@gmail.com",
+      "phone": "+23407047778498",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Anuoluwapo",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$399c854d8fe6cf80c78ab09b2c2aa8af$8069d8ce6470c776ba2952a39c703704323b5bcb1cba6727fc04ec7546befe57d340c51d142282c6bd8d0a522ccf26859f35be9f235db0f568bab42aaa6cfa4d",
+      "registrationTokenHash": "231fbdec58a4eceede0ebb54c9309396f9d2a26080090ae518e288a7dc7902aa",
+      "status": "pending",
+      "createdAt": "2026-12-11T07:49:22.639Z",
+      "expiresAt": 1797061762639
     }
   ]
 }
