@@ -459,6 +459,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T07:42:23.632Z",
       "activatedAt": "2026-12-11T07:45:42.794Z"
+    },
+    {
+      "id": "mt_user_1796975669140_906c162076a2",
+      "firstName": "Esther",
+      "lastName": "Ayomide",
+      "fullName": "Esther Ayomide",
+      "name": "Esther Ayomide",
+      "email": "adeoyeayomide889@gmail.com",
+      "phone": "+23408084434700",
+      "username": "Esterina",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0219e8bd4fce17051e37cd3e36b7cca6$444b88336d381f6a0553d1603b3fdcd09182497791400e99e2cea97a9982556996367e6df40bf2554981683f118655a015e88913e5a92703a9ef0764429fb56e",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796975566545_0548f42a344a0e53",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T07:36:43.377Z",
+      "activatedAt": "2026-12-11T07:54:29.139Z"
     }
   ]
 }
