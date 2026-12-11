@@ -1857,6 +1857,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T08:52:28.468Z",
       "activatedAt": "2026-12-11T08:53:21.097Z"
+    },
+    {
+      "id": "80eeb111-61b3-4d01-9d6c-c619ed433a70",
+      "firstName": "Akanni",
+      "lastName": "Toheebat",
+      "fullName": "Akanni Toheebat",
+      "email": "akannimoyosore08@gmail.com",
+      "phone": "+23408101940783",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mide",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$c90c3733b8841aaebc2caaa4fea91e3f$1073cfbeb2182c6d8395051c14a73efb1624dd1b858984ce137558f6f000c0e466df6e37565ca0ec10fa0b5cb20948c059f21c531a0d96207a4c7b54de617e40",
+      "registrationTokenHash": "827d5b55e63ac4883f1f81393280ec460e1848534bf8e68c5a8b59059f17ff8f",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:53:46.763Z",
+      "expiresAt": 1797065626763
     }
   ]
 }
