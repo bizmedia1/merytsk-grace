@@ -1511,6 +1511,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:35:48.879Z",
       "expiresAt": 1797064548879
+    },
+    {
+      "id": "9e8c51b4-793c-4f67-8be6-636f15ac2651",
+      "firstName": "Idris",
+      "lastName": "Sumayah",
+      "fullName": "Idris Sumayah",
+      "email": "sumayahidris777@gmail.com",
+      "phone": "+23407010068191",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "sum",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$dc8c82ceefae773f449b77fe650ab682$cfe3b5afbf5c6056cb22f8b3fec6aca2f1f2a91c77a2fddf43644580d20bdab0cc33e2ccf062be811a07595696f0fc9c3fa2e4b5c427dfc98162005bdd008d89",
+      "registrationTokenHash": "32e006b8fc18d0985c85752f66a9bd965c4c43bf56ce8fb7d7edb165931cf9af",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:35:56.610Z",
+      "expiresAt": 1797064556610
     }
   ]
 }
