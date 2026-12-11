@@ -1431,6 +1431,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:31:01.028Z",
       "expiresAt": 1797064261028
+    },
+    {
+      "id": "285b66d7-2b3e-4828-b733-9fdd13c6d5ab",
+      "firstName": "Oluwafisayomi",
+      "lastName": "Princess",
+      "fullName": "Oluwafisayomi Princess",
+      "email": "owiefisayomi@gmail.com",
+      "phone": "+23409132551603",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Princess09",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$8a16d08437006ba369555f8ec326eacc$fbb555af8a58dd3126cbbcf167bde8428d9410330d575562455ebc0ffda4e7bd057d2212612988060b867bd426821702e90ae0d2cd22582636d5a06184001212",
+      "registrationTokenHash": "f14afe954c1ec7638c65efb933e066cefe54f9923d1e39be2780bfcb7fcc1415",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:31:45.477Z",
+      "expiresAt": 1797064305477
     }
   ]
 }
