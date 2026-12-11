@@ -8807,9 +8807,13 @@
       "referredBy": "netife",
       "passwordHash": "scrypt$c0e1bcb0d71eeeabd98b9b9e917ffbb2$9468c3c45bcd84ee64ddb68de57cc94f4144fc8e0b77e4886dec20cc86e8cbf65f1fef246c4c29d63a0d146a4d79a810f156c31eae8212c520bea94659bddf37",
       "registrationTokenHash": "b835d2d59ccb03ef9a0b206d0ed4d924fd44ef43a19fa7eb7c897af6812cd071",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-11T22:03:47.834Z",
-      "expiresAt": 1797113027834
+      "expiresAt": 1797113027834,
+      "selectedPackage": "master",
+      "paymentId": "mt_1797026658113_1363ce3e5e9809e0",
+      "paymentMethod": "checkout",
+      "updatedAt": "2026-12-11T22:04:18.970Z"
     },
     {
       "id": "b8fa6fad-e7f8-42d0-9049-177e287c0953",
