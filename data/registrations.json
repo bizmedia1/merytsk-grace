@@ -4394,10 +4394,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T11:49:30.466Z",
       "expiresAt": 1797076170466,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1796989975231_b3b662b80346261a",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1796990376352_74237cff18f24baf",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T11:52:56.100Z"
+      "updatedAt": "2026-12-11T11:59:37.614Z"
     },
     {
       "id": "cc112f97-e504-4f0e-a8d2-3807638ea79c",
