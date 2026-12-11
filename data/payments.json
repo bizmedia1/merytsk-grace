@@ -9831,6 +9831,36 @@
       "createdAt": "2026-12-11T14:38:25.711Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T15:08:24.000Z"
+    },
+    {
+      "id": "mt_1797000061084_2b746fe8fb5db8ad",
+      "registrationId": "08eeb9f8-6436-4bf0-98d9-ebd63a507346",
+      "reference": "mt_1797000061084_afa7fe8faf",
+      "customerName": "Samuel Precious",
+      "firstName": "Samuel",
+      "lastName": "Precious",
+      "email": "samuelprecious2433@gmail.com",
+      "phone": "+23409067290221",
+      "username": "Precious",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d13fa53f65647b23722ddfc9962fd85c$29c7a611e6481d19ede931a09efd5314789a59f88c686fff7dbaa04d97c89c5df7f327aebae78168b7aacf1e4bcc088a77af78cd32aa00481c3a65eb7c7dd3e2",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2554564498",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "b1e11c39df7f87a4320a7af9b887510c9af34b5ce1f7b256547e17873a4117f2",
+      "activation": true,
+      "createdAt": "2026-12-11T14:41:02.890Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T15:11:02.000Z"
     }
   ]
 }
