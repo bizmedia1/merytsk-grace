@@ -8213,6 +8213,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:37:59.164Z",
       "expiresAt": 1797104279164
+    },
+    {
+      "id": "51b927ae-51d5-4955-9671-be64c8a57646",
+      "firstName": "Kingsdon",
+      "lastName": "Oputa",
+      "fullName": "Kingsdon Oputa",
+      "email": "kingsdonoputa676@gmail.com",
+      "phone": "+23407043095810",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kingsdon",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$bb7edfd4f5182921c2de140cf05d57cc$aa3b557a1eee5607fd27b2a51bfa205923d4945ca8703147c8424af746d5081c80f31f220115252d3b9b589f4d9877118512a002aed3cf7740a9a7a9fba562db",
+      "registrationTokenHash": "5f576a150e10f1b37fba1f796aa0b24f90e180548e7ee1a26bbf3549e174b4dc",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:40:19.289Z",
+      "expiresAt": 1797104419289
     }
   ]
 }
