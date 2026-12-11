@@ -1758,6 +1758,23 @@
       "paymentId": "mt_1796978918876_0f4d5df640aec3c5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T08:48:39.998Z"
+    },
+    {
+      "id": "185ff209-f4e6-4cb8-bc95-4d2ac4038d29",
+      "firstName": "Arike",
+      "lastName": "Ade",
+      "fullName": "Arike Ade",
+      "email": "gbbvbbhhby@gmail.com",
+      "phone": "+23408142190321",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "arike",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$fdb265a09a1ee3729dade454bd3e59f1$6dffb00cea2c02c393e86c370a721bad22f5ca81847709f67bd5dddb6a1ff3fd784a0099b0dace901294901cbb9edcb52ed7abd08f777eb19b55d3fa054a0b68",
+      "registrationTokenHash": "0c73af1a1b78b5965bd6d448aef38442b1f1e26898217f49c4fb498e5c76ba8d",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:49:27.067Z",
+      "expiresAt": 1797065367067
     }
   ]
 }
