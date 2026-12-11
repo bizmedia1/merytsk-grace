@@ -7241,6 +7241,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T15:58:52.849Z",
       "expiresAt": 1797091132849
+    },
+    {
+      "id": "5417865d-26a5-4002-9b12-bf7499388e85",
+      "firstName": "Oluomachukwu",
+      "lastName": "Blossom",
+      "fullName": "Oluomachukwu Blossom",
+      "email": "blossomojikeoluomachukwu@gmail.com",
+      "phone": "+23407044582714",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bloom0423",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$95c2168f46c1f761800cfbae63af435b$2e04d8e9b552c22cbe5887aaaf77390183cf99e947cddd0398029231383b54039c08402dfd89f9bdfcef08a77dfc6b8a3caa3b75a606df14805d50b51cd809d7",
+      "registrationTokenHash": "1b1c0ed30a27fdff9e92acf8bced8dc6315e6537a564f5fd0f44429baa91772c",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:01:31.893Z",
+      "expiresAt": 1797091291893
     }
   ]
 }
