@@ -5920,6 +5920,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:22:10.214Z",
       "expiresAt": 1797081730214
+    },
+    {
+      "id": "3b889709-ac55-4974-84d5-157153eca9c3",
+      "firstName": "Muritala",
+      "lastName": "Islamiyah",
+      "fullName": "Muritala Islamiyah",
+      "email": "muritalaislamiatayomide@gmail.com",
+      "phone": "+23407047836484",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayomide",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$218b51d57c62b0cd7d1deca927c3b8a5$6c7b422d97dbb2e3d4ae70f6e4de465b053533819d51c11f7c192f68379d951105674071db1564f0783a434c8e482e0d52e1b4531e7e3adfe7c346dcf568c89a",
+      "registrationTokenHash": "69b9e122888bf242cab5ec46730328742be00a820d854aad3b74a6cbdf3b321a",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:22:18.019Z",
+      "expiresAt": 1797081738019
     }
   ]
 }
