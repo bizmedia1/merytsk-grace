@@ -6622,10 +6622,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T14:26:02.304Z",
       "expiresAt": 1797085562304,
-      "selectedPackage": "master",
-      "paymentId": "mt_1797001814137_33d51fe09e5d17a1",
+      "selectedPackage": "director",
+      "paymentId": "mt_1797003890554_c6d0428a3462c78c",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T15:10:15.249Z"
+      "updatedAt": "2026-12-11T15:44:51.884Z"
     },
     {
       "id": "d3ec1d6b-1093-4beb-8ed6-52cae5d09dc2",
