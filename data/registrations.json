@@ -6890,10 +6890,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T14:54:17.148Z",
       "expiresAt": 1797087257148,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1797000908429_6072b5f5794ffb0a",
-      "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T14:55:09.834Z"
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797027626933_0cb10e12ebb28bc9",
+      "paymentMethod": "checkout",
+      "updatedAt": "2026-12-11T22:20:27.675Z"
     },
     {
       "id": "9d7f6c3a-33b5-40d2-a06f-03c8e7f857a7",
