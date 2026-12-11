@@ -2507,6 +2507,23 @@
       "paymentId": "mt_1796984756082_98aa882261480708",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:25:57.330Z"
+    },
+    {
+      "id": "a1fa8716-36fd-435b-9012-c3e2d1f5f2da",
+      "firstName": "Treasure",
+      "lastName": "Keme",
+      "fullName": "Treasure Keme",
+      "email": "treasurekeme376@gmail.com",
+      "phone": "+23408150698030",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Trebaby2",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$f0921eca11bade9a87ffeae050df08ce$1880935fd1a1e916e7662bd62ec729aec82fbda33f421a62fdc4b34f2acf142769dcbaa6767bea0700b109b20cfc62ed71439af49d415e835d3308e83e04a890",
+      "registrationTokenHash": "2014800e73656b5f291b90e085a74f3f1406319bb7ad465b015db3b465840b60",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:26:16.386Z",
+      "expiresAt": 1797071176386
     }
   ]
 }
