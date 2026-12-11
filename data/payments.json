@@ -3088,12 +3088,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "fb5338e0d7ad3886b47cf92eb9002925afd6106561cdafc63d695ff053d36129",
       "activation": true,
       "createdAt": "2026-12-11T09:44:50.363Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T10:14:50.000Z"
+      "activationExpiresAt": "2026-12-11T10:14:50.000Z",
+      "supersededAt": "2026-12-11T09:45:20.069Z"
     },
     {
       "id": "mt_1796982302025_ca4fb1aaffcf73ec",
@@ -3124,6 +3125,36 @@
       "createdAt": "2026-12-11T09:45:02.964Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T10:15:02.000Z"
+    },
+    {
+      "id": "mt_1796982319040_02a5939bfe52ca93",
+      "registrationId": "5ac59f31-562f-4bd4-8ad5-01b2c13c9098",
+      "reference": "mt_1796982319040_cce19a5f20",
+      "customerName": "Money Water",
+      "firstName": "Money",
+      "lastName": "Water",
+      "email": "moneywater@gmail.com",
+      "phone": "+23407012365698",
+      "username": "money12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$01bc8acb9d9937b418780231b0d8b606$8b80fb1ce5345935db81ddfb8e473a811d37ed7bccc407940922f47f18682820177c4c2f87e95530060f5f4edb2c17b1d236e181c18257befb4fce86163da815",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0322218356",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "f78b430391d15e6e020f3c393a176cd91d5d21068929333183e9ee1a6ece75bf",
+      "activation": true,
+      "createdAt": "2026-12-11T09:45:20.069Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T10:15:19.000Z"
     }
   ]
 }
