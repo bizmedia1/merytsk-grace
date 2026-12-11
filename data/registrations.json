@@ -1300,10 +1300,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T08:24:10.737Z",
       "expiresAt": 1797063850737,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1796977475068_3798bf57d96ba0d7",
+      "selectedPackage": "director",
+      "paymentId": "mt_1796979525549_7322fcc50c0c46f3",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T08:24:36.347Z"
+      "updatedAt": "2026-12-11T08:58:46.600Z"
     },
     {
       "id": "c7e931ef-6664-40b7-87c8-c402783878ad",
