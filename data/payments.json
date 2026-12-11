@@ -9127,6 +9127,36 @@
       "createdAt": "2026-12-11T13:58:37.619Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:28:37.000Z"
+    },
+    {
+      "id": "mt_1796997529556_b1a06bbb66ca4a1b",
+      "registrationId": "ef058f16-0ba4-4a1e-9dfc-8c4e6b70f91e",
+      "reference": "mt_1796997529556_7de17edad0",
+      "customerName": "Okechukwu Princess",
+      "firstName": "Okechukwu",
+      "lastName": "Princess",
+      "email": "op632951@gmail.com",
+      "phone": "+23409131179206",
+      "username": "okechukwu",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$106763d879ab577ba3524d863266505a$4b251b28ea223c316a89943cb27157b35fec323b88236b6ef5c2af7355bf4c9ffb93f88806317a34f8edf18c1825a630046db3d6dc9b26a661549b5f4163829c",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0461913112",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "ea936eddb1fa62d95b3b54ae5da6474aa9188793a0cf9653c9b22c28ba0dd287",
+      "activation": true,
+      "createdAt": "2026-12-11T13:58:50.719Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:28:50.000Z"
     }
   ]
 }
