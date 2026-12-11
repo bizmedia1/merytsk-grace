@@ -5903,6 +5903,23 @@
       "paymentId": "mt_1796995286581_c00c0cf656cd8594",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:21:28.024Z"
+    },
+    {
+      "id": "fb91b839-cea2-4dd6-a5e3-7d2e5e409abc",
+      "firstName": "Jumoke",
+      "lastName": "Oyeniwa",
+      "fullName": "Jumoke Oyeniwa",
+      "email": "olajumokeoyeniwa@gmail.com",
+      "phone": "+23409151768331",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "jummycruis",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$f42db9d4819dc0cd6f431d767ddf661d$e0f4bfedba780976a0805374a19dfbce5774040bee68f7d45ba08c485c22a05346f523bd2bee658ad09e559c64a98cf9fa74c5237cbdabb14e3dfb5ef83eb26f",
+      "registrationTokenHash": "5475d527bcc35134324da82bc8ee22e98e8a8648c4c1a3597df8b1a03b6c1b6f",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:22:10.214Z",
+      "expiresAt": 1797081730214
     }
   ]
 }
