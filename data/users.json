@@ -999,6 +999,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T12:15:02.845Z",
       "activatedAt": "2026-12-11T12:18:50.667Z"
+    },
+    {
+      "id": "mt_user_1796991650597_15e04cf7eeec",
+      "firstName": "Adebimpe",
+      "lastName": "Christianah",
+      "fullName": "Adebimpe Christianah",
+      "name": "Adebimpe Christianah",
+      "email": "ayilogeadebimpechristianah@gmail.com",
+      "phone": "+23408065828108",
+      "username": "Adechris26",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$80d15ecfb0910c69ec79954de3119871$9c2cac22524549a3bd6f613bd0e9718eb7d96a70e31748136e1b53af6393f4524ee1caf0c3ea776311dcd34eacaffda55e203e1b4ff25be4b1043970ab214705",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796991602378_558cdee2acf66a17",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-11T11:45:11.553Z",
+      "activatedAt": "2026-12-11T12:20:50.597Z"
     }
   ]
 }
