@@ -7926,6 +7926,23 @@
       "paymentId": "mt_1797014575177_89d89ed7e33abb56",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T18:42:56.455Z"
+    },
+    {
+      "id": "2a897d68-d395-4ca5-9d7f-8b8a3c22998d",
+      "firstName": "kjuyg hgg",
+      "lastName": "j",
+      "fullName": "kjuyg hgg j",
+      "email": "iiy@gmail.com",
+      "phone": "+23408166665999",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "jjlkkhjjjj",
+      "referredBy": "",
+      "passwordHash": "scrypt$d110388a71d526f54a0b130b34bbf999$06ce65a031d0146e1d7fd7b77121a9708867754530b154c02f3ac5d94f7b5dda47441dfba798264fbccb3ac60b78ffa27bbd93a3f2c5a494dab47ec9d7cd4cd7",
+      "registrationTokenHash": "d4aaa1af09276a10eed32b279e32f35c78cc5c82a6f2d982bcd571e9dfb33125",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:50:34.396Z",
+      "expiresAt": 1797101434396
     }
   ]
 }
