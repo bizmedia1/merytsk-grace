@@ -4376,6 +4376,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:48:22.364Z",
       "expiresAt": 1797076102364
+    },
+    {
+      "id": "aa70166f-6c77-4281-98d3-ccce06baf9c0",
+      "firstName": "Okereke",
+      "lastName": "Comfort",
+      "fullName": "Okereke Comfort",
+      "email": "comfortokereke033@gmail.com",
+      "phone": "+23409136712862",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "comfort",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$795983ced558bb9b0a819a6fc84f8e2c$b8688f3341d9cf44b72aa250cc47e793859b48dc80e5039ef89d6d46eb0e1c12db874dd1ea425e931a57de8206059a12353b92bab1e10e947e5c9d4313a42a30",
+      "registrationTokenHash": "8474602a82e5aaf52ca17e9ac0a329377fd9d33fb0002af9ec0be80a1a5b5566",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:49:30.466Z",
+      "expiresAt": 1797076170466
     }
   ]
 }
