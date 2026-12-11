@@ -5894,6 +5894,36 @@
       "createdAt": "2026-12-11T11:43:26.477Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:13:25.000Z"
+    },
+    {
+      "id": "mt_1796989498047_093eafda416c5d04",
+      "registrationId": "af4034ec-8832-464c-aa5d-5d40e089d8ef",
+      "reference": "mt_1796989498047_eeb7e2af44",
+      "customerName": "Gift Ekanem",
+      "firstName": "Gift",
+      "lastName": "Ekanem",
+      "email": "ginaedet12@gmail.com",
+      "phone": "+23409024625965",
+      "username": "rukky",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$226221ef0d7389935d1cd45e877908dd$7e233f0dd95acd9e2a4fc14fece9ac8cca90e82426f4632896e7babeb419e77d272afdb9a7c438e5fd2c102edb46c4b6e80bfcbfa8454b3980a749e35e6de5c1",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2381100263",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "2377c83d3e80a9878f7caca49c38c1e2937d8a0aae522137017dbe62c2a66184",
+      "activation": true,
+      "createdAt": "2026-12-11T11:44:59.879Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:14:58.000Z"
     }
   ]
 }
