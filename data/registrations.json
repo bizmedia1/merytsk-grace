@@ -1810,6 +1810,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:50:05.598Z",
       "expiresAt": 1797065405598
+    },
+    {
+      "id": "0bd23616-6bc5-4734-bc2c-837d87075b4a",
+      "firstName": "Somto",
+      "lastName": "Chukwu",
+      "fullName": "Somto Chukwu",
+      "email": "somtoc284@gmail.com",
+      "phone": "+23407078973505",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "sommyx",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$75d3388240d300f7eddeabd7324f36e1$10928a36f7e3a9563765e4405c181aede5683ac4459c5535e9df70888018cb921919f3281aac24843f1ea2d4704a6760aae03cbed8f54938dee997d62548fd74",
+      "registrationTokenHash": "957843bfd9e29d5330de2d7dd51d07dadd52a32dd5d944c796f26143580dffe5",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:50:24.139Z",
+      "expiresAt": 1797065424139
     }
   ]
 }
