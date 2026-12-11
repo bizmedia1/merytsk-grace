@@ -6334,6 +6334,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:59:06.724Z",
       "expiresAt": 1797083946724
+    },
+    {
+      "id": "2d3b1a18-a077-4d29-97a7-dbd930d3e373",
+      "firstName": "Sommy",
+      "lastName": "bestie",
+      "fullName": "Sommy bestie",
+      "email": "sommybestie890@gmail.com",
+      "phone": "+23407048512744",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "sommybesti",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$7596e558fdbfe5143284ec308efb6558$7aa9b790b05d0cdd49702a3f9f56d85296b658281145e16c338c0b9c6dccec49535e0b715a0bee5c5bd2a6ca621ece6cd1f3e8f6b7945bc63fcf330f8e06ddc6",
+      "registrationTokenHash": "cdc5b474231b907c2b45dcc8f1d405196d5170ccfc375aa90d057ebcb1f9dcca",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:59:18.503Z",
+      "expiresAt": 1797083958503
     }
   ]
 }
