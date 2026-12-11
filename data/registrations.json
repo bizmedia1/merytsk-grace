@@ -2313,6 +2313,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:50:18.412Z",
       "expiresAt": 1797069018412
+    },
+    {
+      "id": "4a872b5c-0a0f-4e6c-8168-7b1ddfd32b35",
+      "firstName": "Larry",
+      "lastName": "Lax",
+      "fullName": "Larry Lax",
+      "email": "larrylax541@gmail.com",
+      "phone": "+23407073266274",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Larry1",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$ec4f4bcab3f439e74672ca383d32708d$1b3351006521cab7ecd3b5c73d1010a703e70687b7d09580a87d3aade4b1c06ffa5fe34037a2f8b717af6a8a8bbc380d248340ac3d0992ff72da3c86552fd25c",
+      "registrationTokenHash": "42f945a5eeb70a78018691d37eea135222d78139bd7fc6d4bbfedea5c14f396a",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:52:40.968Z",
+      "expiresAt": 1797069160968
     }
   ]
 }
