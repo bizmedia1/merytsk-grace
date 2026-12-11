@@ -4254,6 +4254,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:41:14.925Z",
       "expiresAt": 1797075674925
+    },
+    {
+      "id": "5702b8fe-5245-49e1-857c-d2b64fe1384d",
+      "firstName": "Victor",
+      "lastName": "Ikechukwu",
+      "fullName": "Victor Ikechukwu",
+      "email": "edenikechukwu@gmail.com",
+      "phone": "+23408065215884",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Slick12",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$eb87cf9fbf41e7423a01baab36d7eb4c$4250cbd67ae99eb316f996a3b8e1152e7ea2c5c7781d7f6b21f65d3a96f4a45a4d7e818ab319991b7e307d2b50df08ef82737e78c83c05aa199a7e31bd76b833",
+      "registrationTokenHash": "23452dd58a82b653717c3829fc7b4703ae67ce6bbdd3c369234c9e49576000b2",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:42:57.539Z",
+      "expiresAt": 1797075777539
     }
   ]
 }
