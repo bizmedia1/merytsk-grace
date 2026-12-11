@@ -5738,6 +5738,23 @@
       "paymentId": "mt_1796994088624_1767a747999597aa",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:01:32.447Z"
+    },
+    {
+      "id": "e033051b-a90f-4205-99cb-9bd5b6e0901c",
+      "firstName": "Ikechukwu",
+      "lastName": "Chibuike",
+      "fullName": "Ikechukwu Chibuike",
+      "email": "ikechukwuchibuike240@gmail.com",
+      "phone": "+23409125874965",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chibuike",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$da91926ba7c92d83554fe8478e075dff$4056196ae079499a979af8ba5938be32bd4ca2a2cdf2dd928b848373f66f976cb5258bb698e267e7439caac6c552036c2956d9730432835f8c96f76cd63e0e5b",
+      "registrationTokenHash": "08eb8dfeee02daced6810fc66c7695b923f2b952d4dc63ac02d14208bc45a6bb",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:01:49.316Z",
+      "expiresAt": 1797080509316
     }
   ]
 }
