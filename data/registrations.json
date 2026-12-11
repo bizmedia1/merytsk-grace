@@ -3521,9 +3521,13 @@
       "referredBy": "Queen01",
       "passwordHash": "scrypt$46e755eafd3fde888daa2133b4b45fcf$15b61e5c67775bf0c051251a946f2c8b9b0635f92a19a5f46d03addaa431d03db2cfb592f74619f74bba946379ca0a8a21add917952c541deeafa079f35dc5f1",
       "registrationTokenHash": "47a79ab543306213b33cda64fa2cec72afab11e80100dc586d0571ac23b9fe91",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-11T11:19:33.387Z",
-      "expiresAt": 1797074373387
+      "expiresAt": 1797074373387,
+      "selectedPackage": "master",
+      "paymentId": "mt_1796988049348_bb60f1bd09cece09",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-11T11:20:51.119Z"
     },
     {
       "id": "9cdd87ff-0eb6-4c79-a97b-2fd52860d84a",
@@ -3668,6 +3672,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:20:52.055Z",
       "expiresAt": 1797074452055
+    },
+    {
+      "id": "7dfe3130-55f9-45bb-8eef-1aef49047bc3",
+      "firstName": "Zainab",
+      "lastName": "Safiyanu",
+      "fullName": "Zainab Safiyanu",
+      "email": "babyzina62@gmail.com",
+      "phone": "+23408059267836",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "babyzina6",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$9cb8a585f37f0d46114137649dab2943$5c1d03f3806de494c5aaa931a25ef4d1b03c53411d7cb65b2793446d8d21ec0e5f2b073b5b2f68367c1023bf2d2a40c4b0009649cb61f1ea6555703aaf51f799",
+      "registrationTokenHash": "612184e5ffa1dbded70d6e7686d963fd122d4524d83ac7160922b27d3cdb3c7d",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:20:56.656Z",
+      "expiresAt": 1797074456656
     }
   ]
 }
