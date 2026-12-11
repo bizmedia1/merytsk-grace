@@ -6153,6 +6153,23 @@
       "paymentId": "mt_1796996853164_13528a572b125572",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:47:34.975Z"
+    },
+    {
+      "id": "c3273f2e-a661-43dd-83fa-019af0a205b6",
+      "firstName": "Mimi",
+      "lastName": "Mimi",
+      "fullName": "Mimi Mimi",
+      "email": "olaitana025@gmail.com",
+      "phone": "+23409065783358",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mimi",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$2be8a111c673a87d296032fc8d70e2bb$11bd150cef57ae47a045b327baec42de03c82135e4be1f5592156f76d893f0950743dccacde266be99427a6a4ab7a910092ab86330432df5a2c1a4f3d6e22234",
+      "registrationTokenHash": "b0d19ab8519573b96bef4509eafd375b95f50bd475681f815807dc6805715078",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:49:25.049Z",
+      "expiresAt": 1797083365049
     }
   ]
 }
