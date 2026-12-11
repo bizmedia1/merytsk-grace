@@ -4416,12 +4416,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "aa2bd64eca880d130ec6bf24740354944cb161e78fb7ba0b7c08205ede0a24e0",
       "activation": true,
       "createdAt": "2026-12-11T11:10:26.868Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T11:40:26.000Z"
+      "activationExpiresAt": "2026-12-11T11:40:26.000Z",
+      "supersededAt": "2026-12-11T11:10:49.809Z"
     },
     {
       "id": "mt_1796987430601_09dae837da4222b2",
@@ -4452,6 +4453,36 @@
       "createdAt": "2026-12-11T11:10:32.672Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:40:31.000Z"
+    },
+    {
+      "id": "mt_1796987448187_8a413cd53eff85ed",
+      "registrationId": "ba721351-20e9-41f5-b7eb-13c15554b06a",
+      "reference": "mt_1796987448187_7b72ffa2a8",
+      "customerName": "Goodness Chidera",
+      "firstName": "Goodness",
+      "lastName": "Chidera",
+      "email": "chideraasa566@gmail.com",
+      "phone": "+23409069246318",
+      "username": "Good123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$aae006ce6b5fa9c4859ed5ec0a76e278$f52c519b2e40c5b677f1070de3d5f9bd91dcb54dbdfd8a77b928b3fa2de109685d20ea80515f4c1792c65133455480e874e53848160bf6cc77839bc8f643807b",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3419464018",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "d84d024afc30ecff471a69ff2e9691d18a5c058eb558e59fd84afa1f33328be2",
+      "activation": true,
+      "createdAt": "2026-12-11T11:10:49.809Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:40:49.000Z"
     }
   ]
 }
