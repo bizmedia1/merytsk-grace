@@ -539,6 +539,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T08:42:53.444Z",
       "activatedAt": "2026-12-11T08:44:18.585Z"
+    },
+    {
+      "id": "mt_user_1796978898403_c53878249887",
+      "firstName": "Timoty",
+      "lastName": "tomilola",
+      "fullName": "Timoty tomilola",
+      "name": "Timoty tomilola",
+      "email": "holuwatomilolatimothy1@gmail.com",
+      "phone": "+23409169799266",
+      "username": "tomilola",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ddf97eef6e20ce9c049b6d30f10bdc55$f3daed734216da64a516a25b42ed6403bb774f8f933969e2e96cae66b45a8907cfcb2ab1f2a543a50bf47a54f703b6afec85832c35cbecb1d250d491fa8f2e9d",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796978803029_49c245eb60bcc731",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T08:43:20.907Z",
+      "activatedAt": "2026-12-11T08:48:18.403Z"
     }
   ]
 }
