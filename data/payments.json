@@ -4142,12 +4142,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "85c4906571aa08e9f2615b5eaad8e00764de174216b72c0381ccc47c4efaa5db",
       "activation": true,
       "createdAt": "2026-12-11T11:08:05.335Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T11:38:04.000Z"
+      "activationExpiresAt": "2026-12-11T11:38:04.000Z",
+      "supersededAt": "2026-12-11T11:08:50.690Z"
     },
     {
       "id": "mt_1796987301252_96c3148a2de0bcaa",
@@ -4208,6 +4209,36 @@
       "createdAt": "2026-12-11T11:08:45.114Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:38:44.000Z"
+    },
+    {
+      "id": "mt_1796987326536_37857bcd8dbb6255",
+      "registrationId": "65bf1a97-e699-459e-8e8e-fdc5762e2282",
+      "reference": "mt_1796987326536_fb435c72a6",
+      "customerName": "John Chinese",
+      "firstName": "John",
+      "lastName": "Chinese",
+      "email": "johnchinese070765@gmail.com",
+      "phone": "+23409011702025",
+      "username": "Chinese3",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$019800deee16af1085ce64cfa57294b3$f153163ecb211b0de2ef149472bd27297652857711382d1af3f12f19b39ca9f8aa426e86aeb296971fb05d0d26d37b3159a86473308183cae5e5c504243a1ff5",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0160689008",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "22cbe8979ca861a021330e40b84f8a896eb2083fe1645db28ac013b5af748553",
+      "activation": true,
+      "createdAt": "2026-12-11T11:08:50.690Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:38:50.000Z"
     }
   ]
 }
