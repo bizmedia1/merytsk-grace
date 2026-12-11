@@ -4394,9 +4394,26 @@
       "createdAt": "2026-12-11T11:49:30.466Z",
       "expiresAt": 1797076170466,
       "selectedPackage": "creator",
-      "paymentId": "mt_1796989800867_4e5c16d6a77868b0",
+      "paymentId": "mt_1796989813956_5b8e82944a4d38a3",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T11:50:02.273Z"
+      "updatedAt": "2026-12-11T11:50:15.051Z"
+    },
+    {
+      "id": "cc112f97-e504-4f0e-a8d2-3807638ea79c",
+      "firstName": "Grace",
+      "lastName": "Emecheta",
+      "fullName": "Grace Emecheta",
+      "email": "graceantoinettee@gmail.com",
+      "phone": "+23409015964254",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "grace",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$dabb43a2dbe4059013c7f912fa524cc9$e9d6bdf8784acf0cea918c7c5d2bc1908301fbb1ce79398a39ff6f1ad3737e3e77e5d778fc384233e26f2d663695693fdec90aa5bd04fe864763c5f4762760da",
+      "registrationTokenHash": "faced5edca24f68c25aae924436a7b9208a00a6541f87bce81a427ea400a51f7",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:50:04.349Z",
+      "expiresAt": 1797076204349
     }
   ]
 }
