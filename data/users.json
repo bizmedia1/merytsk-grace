@@ -1079,6 +1079,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-11T12:20:00.393Z",
       "activatedAt": "2026-12-11T12:27:37.480Z"
+    },
+    {
+      "id": "mt_user_1796992149103_3382147f6e86",
+      "firstName": "Duru",
+      "lastName": "Precious",
+      "fullName": "Duru Precious",
+      "name": "Duru Precious",
+      "email": "precioussparkles295@gmail.com",
+      "phone": "+23409048757438",
+      "username": "Precious01",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5503f6dffb6d8b8895ddec22c373bd48$e9a7858f85ada21cad2a813a6b37994a22019a31fc90901c058337d0aa8700fe50226b7796ab9a2a08b9b02bc4a81ed5479f40261da130b55c8accb10608511b",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796992089597_e12abbf6682f5a87",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T12:06:36.105Z",
+      "activatedAt": "2026-12-11T12:29:09.103Z"
     }
   ]
 }
