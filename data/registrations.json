@@ -3745,9 +3745,30 @@
       "referredBy": "netife",
       "passwordHash": "scrypt$4736e1d7773befafd2ef7f3d128b8157$188fe9843ee842cc089910b0314bea68f773d64bc407e15a5bc1c6f656eb1038920694a7a0d072f1e5afa0d8247d1dfe408a254fc40564c892ae19f73b1e2106",
       "registrationTokenHash": "0ee7a2a734daa607830a85c99142f43619f0a584f93bfb5ba3ef53e5f728d6ab",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-11T11:22:03.028Z",
-      "expiresAt": 1797074523028
+      "expiresAt": 1797074523028,
+      "selectedPackage": "director",
+      "paymentId": "mt_1796988131730_a8ead98d62993065",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-11T11:22:12.748Z"
+    },
+    {
+      "id": "c51f9d30-f755-46cc-8eb5-d744f3aec25b",
+      "firstName": "Ayomide",
+      "lastName": "Wuraola",
+      "fullName": "Ayomide Wuraola",
+      "email": "ayomidewuraola03@gmail.com",
+      "phone": "+23409037146805",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayomide",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$7d07aa8ae0a3dc49ca9e50fda1e39a6d$c8e935f1a9ca3076e37a6fd6636150560f1ac734545526c9ebf2944fcec84a20c898f5aa4183e8b72ed0dd8d4aa7231f62f3ca065024e5ae4e62e64a1b50cbec",
+      "registrationTokenHash": "62c5e43298939804a4aa919b626ccbfa6d6f1e07e7230f55e7a83b0c4226806e",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:22:03.916Z",
+      "expiresAt": 1797074523916
     }
   ]
 }
