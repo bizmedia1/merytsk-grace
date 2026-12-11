@@ -6089,6 +6089,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:38:15.508Z",
       "expiresAt": 1797082695508
+    },
+    {
+      "id": "661f8470-16c6-44ec-9c06-b43f755d7ee5",
+      "firstName": "Afolabi",
+      "lastName": "Serah",
+      "fullName": "Afolabi Serah",
+      "email": "abikes382@gmail.com",
+      "phone": "+23407078607207",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Abikeade",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$a90af91b9f16da802be976dadcba864b$a653fb0d248c7f6bb720a76fa2939023bbb65b46998ab30b219d7ad672a3a54dd9af2d1d84988732ccf57651ed0ff4e2e68fd6d6079f917f299ed0b891642e5b",
+      "registrationTokenHash": "2378a829ab399ec7e906b5b2a2d22453d720ff56fb29a8bd748c528f94e5a3e4",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:42:04.004Z",
+      "expiresAt": 1797082924004
     }
   ]
 }
