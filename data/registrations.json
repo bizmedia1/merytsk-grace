@@ -6237,6 +6237,23 @@
       "paymentId": "mt_1796997301502_44a004f4c9a21131",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:55:03.902Z"
+    },
+    {
+      "id": "8af47a66-b167-44e9-9f88-3124359d0b74",
+      "firstName": "Sommmie",
+      "lastName": "Fav",
+      "fullName": "Sommmie Fav",
+      "email": "sommieoluchi@gmail.com",
+      "phone": "+23409160106839",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sommieee14",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$7d6accad2e8389841dbaa90fd1d19be9$a8c44648e1369f9d476a14fff6515cbaa14301e04429dfbf95899fcb517d3dfb1ed21ebcf56760e78606d66a8b7f5ce4c00e51b9c9c5ebc5bca031c0f2ed21fc",
+      "registrationTokenHash": "6ceee283d0a584eaab716a1772e35a95956dd2f2ed7f387b223d9b2eb556a904",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:55:52.174Z",
+      "expiresAt": 1797083752174
     }
   ]
 }
