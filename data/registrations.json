@@ -8938,6 +8938,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T22:34:27.191Z",
       "expiresAt": 1797114867191
+    },
+    {
+      "id": "38605c3f-fd82-4d12-bbec-fc1eca136e79",
+      "firstName": "Faola",
+      "lastName": "Dorcas",
+      "fullName": "Faola Dorcas",
+      "email": "faolaflorence92@gmail.com",
+      "phone": "+23409130580651",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Biglight21",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$773181406b4d52de70b6a897e6baecee$cdbec302565e075ec59c4f95530189a0dcb0e24c128dbc4908be72b817b911fd1ea00d81a12dfb2ad41e491f9caeddf00932a6c3021c9237596165db45f01617",
+      "registrationTokenHash": "452048c6f36ac0a4d9f87c8715f28e98e67f3ffebe49bb3395a36f394d38ce92",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:37:08.770Z",
+      "expiresAt": 1797115028770
     }
   ]
 }
