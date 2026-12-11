@@ -4237,6 +4237,23 @@
       "paymentId": "mt_1796989263725_eacd5512eac0f179",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:41:04.884Z"
+    },
+    {
+      "id": "b5160af3-24cc-46fa-bf9c-4878f3d69942",
+      "firstName": "Esther",
+      "lastName": "Kaiyewunmi",
+      "fullName": "Esther Kaiyewunmi",
+      "email": "niffycruzz@gmail.com",
+      "phone": "+23408167382168",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nifemi",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$a7225aa5e0c223777203394db6215233$f860aa1f0fdf98b4181c6b28fcba72965aa19e57f9e8e72193388fc0c3a1079777132aa617726c3960dd1e9fc7c9596a99ec5cb6d5bfb394031a74b266acd943",
+      "registrationTokenHash": "5c5e084f9525f57ec2887701c93e0d4bcad6ea5c0202dc99a475ff5b908d0296",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:41:14.925Z",
+      "expiresAt": 1797075674925
     }
   ]
 }
