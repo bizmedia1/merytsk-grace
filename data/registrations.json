@@ -6292,6 +6292,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:58:21.158Z",
       "expiresAt": 1797083901158
+    },
+    {
+      "id": "3357d9ae-8beb-476a-bed9-248ece2f2f27",
+      "firstName": "Favour",
+      "lastName": "Akpan",
+      "fullName": "Favour Akpan",
+      "email": "fakpan157@gmail.com",
+      "phone": "+23407018605931",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kokomma56",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$79d40b85d3196bc09e334f23989c886d$290cd2f45fe947a56a01aa2cd86a19b757d6204afaa859f4a7a49a4656d2f04debedcdb840c4bacafd1195664525d863bd27a2c12155aebb6195462d5008f45f",
+      "registrationTokenHash": "fe5299f0c06a0a3d2016f46572dde24a9039828a34d5a0f43a4c190d00211997",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:58:28.708Z",
+      "expiresAt": 1797083908708
     }
   ]
 }
