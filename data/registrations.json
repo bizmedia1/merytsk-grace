@@ -5195,6 +5195,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:16:26.213Z",
       "expiresAt": 1797077786213
+    },
+    {
+      "id": "c45ad9ef-7b1e-4154-bf56-b404e23c4536",
+      "firstName": "Faith",
+      "lastName": "Nelson",
+      "fullName": "Faith Nelson",
+      "email": "nelsonfaith831@gmail.com",
+      "phone": "+23407058205501",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "nelson4",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$ca4d64441281f952b868376af647e050$9df7c5f1b754a4b2bf842477cc13d32c33ebb9ea4f5c2d5a2d97a25b82b23eb5f355ee363dfbf21fd2e4425885543d0dd5372c345af2888268bc747f918bd3f3",
+      "registrationTokenHash": "3543aa196710a026cb4fae9d005bdf8130575455669f11e7bebc6b1c2fba003a",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:16:32.416Z",
+      "expiresAt": 1797077792416
     }
   ]
 }
