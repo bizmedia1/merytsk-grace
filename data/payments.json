@@ -9826,12 +9826,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "418db99646615f1b46613390ab7d3a109221e07c550589cc6313448d3ade48e2",
       "activation": true,
       "createdAt": "2026-12-11T14:38:25.711Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T15:08:24.000Z"
+      "activationExpiresAt": "2026-12-11T15:08:24.000Z",
+      "supersededAt": "2026-12-11T15:15:05.776Z"
     },
     {
       "id": "mt_1797000061084_2b746fe8fb5db8ad",
@@ -10102,6 +10103,36 @@
       "createdAt": "2026-12-11T15:10:15.249Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T15:40:15.000Z"
+    },
+    {
+      "id": "mt_1797002103606_f59390de097939a4",
+      "registrationId": "41060e74-f2ba-45bc-8d37-31e8bbb33319",
+      "reference": "mt_1797002103607_b19d2ceab1",
+      "customerName": "Ajifa Achile",
+      "firstName": "Ajifa",
+      "lastName": "Achile",
+      "email": "ajifaachile8@gmail.com",
+      "phone": "+23408056493795",
+      "username": "Ajifa30",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d25a3cc6ae3e21094e5384b186671464$f44074ac14c205d3c2b35f8f28d7afd2716dc4de1dfc39a0a5a828178f568e4dab889b1cc8e72783d3790133f06b9528acc0d99de6fbdbd934294428ae76fdd5",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1604010116",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "be85a5466017574672d3e1fe171416c4603c924dd8b06c620267ab5d1975773d",
+      "activation": true,
+      "createdAt": "2026-12-11T15:15:05.776Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T15:45:04.000Z"
     }
   ]
 }
