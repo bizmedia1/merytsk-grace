@@ -2914,6 +2914,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:04:41.222Z",
       "expiresAt": 1797073481222
+    },
+    {
+      "id": "84ff7a61-3892-4ae5-8fd1-36a8a88ea6bd",
+      "firstName": "Egbejimi oluwasola",
+      "lastName": "Titilayo",
+      "fullName": "Egbejimi oluwasola Titilayo",
+      "email": "sholartitilayo@gmail.com",
+      "phone": "+23408089534474",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "layourmee",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$2a545c28eb15a9afc2fd3ec43865b215$b2a29de86ab42d7a9a34bf035ffeb5e5bad48b2cdf1ba6546232ee0f5c0bd0c3a697a6860231ca023d6ff9da63f2c6566642ebf174ac31e6079a5ca74909f6a3",
+      "registrationTokenHash": "0385ec53c25d29ae1a01c5330246c458b12dddd2fa37b7e5a253b7a04ea99faf",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:05:05.799Z",
+      "expiresAt": 1797073505799
     }
   ]
 }
