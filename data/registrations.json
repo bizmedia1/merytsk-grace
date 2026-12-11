@@ -8882,6 +8882,23 @@
       "paymentId": "mt_1797027458271_e09c0e82a6de36fd",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-11T22:17:39.098Z"
+    },
+    {
+      "id": "cf3682a8-07a8-45d0-9dce-7d2b0b6dddca",
+      "firstName": "Sunday",
+      "lastName": "Wisdom",
+      "fullName": "Sunday Wisdom",
+      "email": "wisdomsunday09078622949@gmail.com",
+      "phone": "+23409078622949",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "doncoketo",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$bd5f92f6af108799b23acd660bbddac9$f551933c47d22d312128904987b368de11bce6e91efc6f5214a710b954f5d62454b0b6f2349b2f72ab60a50c4b09f322daa52300ecf902c7b06f557bd4144d45",
+      "registrationTokenHash": "c3f47f815b107833947f52bdac8461682f2682bd239eb508ceb190a48ee07e80",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:20:12.731Z",
+      "expiresAt": 1797114012731
     }
   ]
 }
