@@ -2193,6 +2193,23 @@
       "paymentId": "mt_1796982267928_a446d8f466de0bf4",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:44:29.071Z"
+    },
+    {
+      "id": "5ac59f31-562f-4bd4-8ad5-01b2c13c9098",
+      "firstName": "Money",
+      "lastName": "Water",
+      "fullName": "Money Water",
+      "email": "moneywater@gmail.com",
+      "phone": "+23407012365698",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "money12",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$01bc8acb9d9937b418780231b0d8b606$8b80fb1ce5345935db81ddfb8e473a811d37ed7bccc407940922f47f18682820177c4c2f87e95530060f5f4edb2c17b1d236e181c18257befb4fce86163da815",
+      "registrationTokenHash": "2aaba642cf06666f92c77dd4aa447cfc20a341e93aa80ca769fe4933c5730426",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:44:42.284Z",
+      "expiresAt": 1797068682284
     }
   ]
 }
