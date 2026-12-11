@@ -2931,6 +2931,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:05:05.799Z",
       "expiresAt": 1797073505799
+    },
+    {
+      "id": "129e4a61-4952-4be7-bb02-a30b753e178f",
+      "firstName": "Eke",
+      "lastName": "Louis",
+      "fullName": "Eke Louis",
+      "email": "ekelouiszi4@gmail.com",
+      "phone": "+23407050441005",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "louiszi",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$09bbdb289215f69aa3bc9861bf292e91$5a188fba4a601daacc3a9b2c9b5399c7785104225065e8b35915e7567982776337b7e210a3c18116cccd25d5c0909ce34268ad63afad2c44ed39b23690b94cdb",
+      "registrationTokenHash": "a4bab3b08bebbf53233b3c1c52e8bef8e4ec8fa9d8a1000304b4304d0f0585cd",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:05:34.944Z",
+      "expiresAt": 1797073534944
     }
   ]
 }
