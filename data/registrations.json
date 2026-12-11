@@ -7627,6 +7627,23 @@
       "paymentId": "mt_1797009944768_0356448c39d4e91c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T17:25:45.871Z"
+    },
+    {
+      "id": "a85cddbd-0d9b-4bc3-b65d-66d73f02ce46",
+      "firstName": "Alabi Josiah",
+      "lastName": "Olanrewaju",
+      "fullName": "Alabi Josiah Olanrewaju",
+      "email": "oluwatimileyinalabi581@gmail.com",
+      "phone": "+23407054663646",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Josiah",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$1eba84f7f34684c52ce1acb4cee70be9$9ef7b4f929b94a13a77ce3437d016beffe142b60204188d734f3b232887dccc45cfabbd606cb4fea7adad90620fd7b68f0a91e6ad45e537496f04ce8953a6345",
+      "registrationTokenHash": "1414b31c2deb353e0b00f2ecdb545345243d5834f63ec4e3d31033a18efd5eb1",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:32:48.967Z",
+      "expiresAt": 1797096768967
     }
   ]
 }
