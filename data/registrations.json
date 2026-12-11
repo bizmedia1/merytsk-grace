@@ -3592,6 +3592,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:20:17.106Z",
       "expiresAt": 1797074417106
+    },
+    {
+      "id": "27cc7349-2527-47f5-8544-057e3f234262",
+      "firstName": "Joshua",
+      "lastName": "Maxwell",
+      "fullName": "Joshua Maxwell",
+      "email": "joshuamaxwell351@gmail.com",
+      "phone": "+23407071239490",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "juice22",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$0704c545d6fa665c6683fe71594447d2$4501e567016c6e107cebede2f241f3de89d34cde71fab9802115adb5ca96429fc8d236ca808ccf61b755080397bcc6176041a5226216ea2e272a9a5bea5d728c",
+      "registrationTokenHash": "3c04265ba0b4888dd282349233a995727e7486f1322d84f84bca293e695612d0",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:20:26.463Z",
+      "expiresAt": 1797074426463
     }
   ]
 }
