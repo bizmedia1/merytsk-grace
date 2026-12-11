@@ -1262,6 +1262,23 @@
       "paymentId": "mt_1796977144552_97db5f46b7b35ba4",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T08:19:05.973Z"
+    },
+    {
+      "id": "8fab0528-bc80-4576-82ff-7f93b0611709",
+      "firstName": "Are",
+      "lastName": "Oluwatobi",
+      "fullName": "Are Oluwatobi",
+      "email": "areoluwatobit123@gmail.com",
+      "phone": "+23408050335960",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Wolfiequee",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$d808f38a072ba397d4e466b751a15a06$1bbe3c07a4ade15690e1b3f67afaed76d394b7615165a0ef292bf4185fbbd64441428203fb7bc45572f939e32e28d42e4e149875845c9fccd37d39c4e33ab0b5",
+      "registrationTokenHash": "82aeaf82f2d9c6c74697f14896b8471868442b9d88329b07097c2d69271df9fe",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:23:37.928Z",
+      "expiresAt": 1797063817928
     }
   ]
 }
