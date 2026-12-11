@@ -1339,6 +1339,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T16:20:26.580Z",
       "activatedAt": "2026-12-11T16:21:37.493Z"
+    },
+    {
+      "id": "mt_user_1797006483255_fd25b4cf70a9",
+      "firstName": "DINMA",
+      "lastName": "Great",
+      "fullName": "DINMA Great",
+      "name": "DINMA Great",
+      "email": "basiratbakare54@gmail.com",
+      "phone": "+23409132284707",
+      "username": "DINMA",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9472871725b80acc4681f8186d2c947c$b7fb8eaced478941e1fd9cd84fefa8a40f1c8068128ab931da4aef21d905cded993dd56393d3bbb0551135e7ca443b72d3ea35ad5212c9b17b470c9a5e8de5f0",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797006389283_4091b507a2bf9ea5",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T16:26:21.649Z",
+      "activatedAt": "2026-12-11T16:28:03.255Z"
     }
   ]
 }
