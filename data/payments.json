@@ -5136,6 +5136,36 @@
       "createdAt": "2026-12-11T11:21:14.724Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:51:14.000Z"
+    },
+    {
+      "id": "mt_1796988116066_1b1d1c369b9f0ce4",
+      "registrationId": "8c017d80-69a0-41a0-af12-d9d1c87e1db4",
+      "reference": "mt_1796988116066_e48b3e5717",
+      "customerName": "Gift Gift",
+      "firstName": "Gift",
+      "lastName": "Gift",
+      "email": "giftg9387@gmail.com",
+      "phone": "+23409168534233",
+      "username": "giftlove",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$485fe7b2494db9893ed9761246478bc6$47f354b3786c08160f4bc1c13ddde804e4e42d2615ca5e947bd484e7d1a3a18cad31ff99900125a1ca38c53444f6475e4f53039a34164f941e1b3ee1b7fba4e9",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1338484603",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "72ea621c82157ff7f1bed96b9ff8921a76dd573a3ffaebb6b6fa03067e08f096",
+      "activation": true,
+      "createdAt": "2026-12-11T11:21:57.463Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:51:57.000Z"
     }
   ]
 }
