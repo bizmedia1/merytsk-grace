@@ -7749,6 +7749,23 @@
       "paymentId": "mt_1797013320207_837e47c46ce77766",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T18:22:01.175Z"
+    },
+    {
+      "id": "466e3218-0687-491c-88f4-8ec6d1c4c336",
+      "firstName": "Divine",
+      "lastName": "Emefiene",
+      "fullName": "Divine Emefiene",
+      "email": "emefiene123@gmail.com",
+      "phone": "+23408134548331",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Divine40",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$d16b62ce60c35316c30ce65393753159$3c5ca56a39d9b8e6e586b3dd1436d317a9c7dec252aebb0f07f05f019804cfba36713988d34c11693b6d7acfa50022eca428b743ed51aafefbf736588a67a6aa",
+      "registrationTokenHash": "46d37e82e8f9847f62ea72e0745619de1693a85274805d991d1936d7ccc6729f",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:23:10.486Z",
+      "expiresAt": 1797099790486
     }
   ]
 }
