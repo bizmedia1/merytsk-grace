@@ -1157,6 +1157,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:05:45.739Z",
       "expiresAt": 1797062745739
+    },
+    {
+      "id": "b8ae9f75-edab-493a-8c74-6cb2fed6e239",
+      "firstName": "Oyewole",
+      "lastName": "mariam",
+      "fullName": "Oyewole mariam",
+      "email": "oyewolemariam.225@gmail.com",
+      "phone": "+23409059213609",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Niniola",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$7172e7b499ce51eec020d14430996233$f99542d09da9659fa06665bf4629e2f2c8f7975cf2f4df5bb84082cee2025d9332533348699f29e0fcac8ba6179197459730103aa9057ef59f3029ccec5da7c2",
+      "registrationTokenHash": "057664dde392f51fe4015820831fc87a1ba5edc08e8f2fa3d1ce257dac5d4af7",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:11:10.449Z",
+      "expiresAt": 1797063070449
     }
   ]
 }
