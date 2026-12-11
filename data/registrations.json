@@ -2053,6 +2053,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:07:51.216Z",
       "expiresAt": 1797066471216
+    },
+    {
+      "id": "2701aed6-5987-4a2d-83f8-ee9b7116e471",
+      "firstName": "Omowonuola🫩❤️",
+      "lastName": "Balogun",
+      "fullName": "Omowonuola🫩❤️ Balogun",
+      "email": "omowonuolabalogun@gmail.com",
+      "phone": "+23409036704466",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Wonuola",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$45ed08f60be9a6b5ed7b3ebe4befb182$4de9af693310f0e1cfb04c6cdec02444cad9ee67dabc4a790dc7f99dc35546ec0bb202c642994670614953e52e99684d8763cb8c3706eec11a4c975de3c14368",
+      "registrationTokenHash": "ab5c9cd198d6bab5340694d33db5b289f4beac2bfcc6719ca09a521c9f4776cc",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:08:01.802Z",
+      "expiresAt": 1797066481802
     }
   ]
 }
