@@ -8751,6 +8751,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T21:48:05.009Z",
       "expiresAt": 1797112085009
+    },
+    {
+      "id": "e15c4740-5fcd-40e1-8c58-156c2ac4375c",
+      "firstName": "Michael",
+      "lastName": "Precious",
+      "fullName": "Michael Precious",
+      "email": "fxfxfxgirl2012@gmail.com",
+      "phone": "+23407039483463",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bbygirl",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$c3c754b5b902ea02d58af3a72d9d7224$5fc73eb9e8803aeb77bab9ba5675263b9919eec6d84e65156556362c075bd5f1958b24d38f05d6c0461eba64946dd716b15cb745490a5e023512347e0d9fcc16",
+      "registrationTokenHash": "3e27a15d35ca9740c942dc7f82bcb2b23a53bc81df627171a706025acaddc59f",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:51:25.209Z",
+      "expiresAt": 1797112285209
     }
   ]
 }
