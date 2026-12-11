@@ -8569,6 +8569,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T21:20:02.474Z",
       "expiresAt": 1797110402474
+    },
+    {
+      "id": "4d9bcc88-22e9-4e75-8679-11eef395e1f5",
+      "firstName": "Mariam",
+      "lastName": "ANIKE",
+      "fullName": "Mariam ANIKE",
+      "email": "adegboyegaanike@gmail.com",
+      "phone": "+23409022356308",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Adegboyega",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$d8cbdf07e823e47612ea4d29a798a18f$240a16ffdf663f219c07699ea2151d2669ff9bd3fb02ffff4d6d72487e5e7a51e9f8764c96a21107798379f451ba3b528ca007def635b928bc1aef9344f2832b",
+      "registrationTokenHash": "4a039e722858929b7fa4140397e48055c750cb8d39dd6628cf1dd615f2ca5988",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:23:28.564Z",
+      "expiresAt": 1797110608564
     }
   ]
 }
