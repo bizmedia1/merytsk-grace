@@ -12206,6 +12206,36 @@
       "createdAt": "2026-12-11T21:03:52.529Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T21:33:52.000Z"
+    },
+    {
+      "id": "mt_1797023059257_222246356a2f3776",
+      "registrationId": "058b6cb4-3b16-4a8d-b344-3d7d13eadf79",
+      "reference": "mt_1797023059257_29c11d693e",
+      "customerName": "Chris Ehenai",
+      "firstName": "Chris",
+      "lastName": "Ehenai",
+      "email": "ejemaigodwin42@gmail.com",
+      "phone": "+23407050443878",
+      "username": "playboy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$fdc970bd61039442079ea0bda0e8573e$92e51203f34433c15b2caf48ca43c82db4d8003ac5cc35d34c1991c98d550efde9eb740817543c3b611bd46d2eecf261e5a9c89b4165d11c33c18c0b5569da38",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0836015531",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "2c808203ddbcb227361f2fc14504e5d06cee331a9fc7d549abbc62b8bfab8e19",
+      "activation": true,
+      "createdAt": "2026-12-11T21:04:20.373Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T21:34:20.000Z"
     }
   ]
 }
