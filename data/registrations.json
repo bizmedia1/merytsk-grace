@@ -8065,6 +8065,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:19:11.339Z",
       "expiresAt": 1797103151339
+    },
+    {
+      "id": "1941afba-c6d2-4f0e-9faf-b189ac02bce0",
+      "firstName": "Damilola",
+      "lastName": "Imoleayo",
+      "fullName": "Damilola Imoleayo",
+      "email": "taiwoimoleayo646@gmail.com",
+      "phone": "+23408022483102",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Aramide",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$d604a58dbb367eb66771c4ab0f18d47d$6b9371b0f08818c45bfd5827a66b49a62f8c165d50955a6868ffaf04d16dbaebe061bd9b75e123a6f62ecc4d079f87d6371e1edd6ffea78ff1f6e7d3ba2f0e2a",
+      "registrationTokenHash": "92046ad8733f4a5590167b83bffa17d3993960f03b1f7336c3f15728910e1e79",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:28:03.541Z",
+      "expiresAt": 1797103683541
     }
   ]
 }
