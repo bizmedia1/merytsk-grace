@@ -4883,6 +4883,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:05:48.659Z",
       "expiresAt": 1797077148659
+    },
+    {
+      "id": "c40590f3-c5c9-41e7-b01a-c7199b24fb1c",
+      "firstName": "Christabel",
+      "lastName": "Amaka",
+      "fullName": "Christabel Amaka",
+      "email": "christabelamaka72@gmail.com",
+      "phone": "+23407054638726",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "queenbeaut",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$ca3a1c6adb5d6d679b742f195d489908$223ca8bcd74a1390a54ec3617fa0be81c0a45def7d015e847263a5ec4f15d1d032dc1a66a5f26e55e0d1771f316a86d70440c52198c672adb2a1cde6a976c9be",
+      "registrationTokenHash": "14e13ab45dcdb3b2fe721512b63e232bb69f21224c2705edd4a41d84f239151d",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:05:56.506Z",
+      "expiresAt": 1797077156506
     }
   ]
 }
