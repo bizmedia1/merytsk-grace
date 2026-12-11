@@ -4956,6 +4956,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:07:40.898Z",
       "expiresAt": 1797077260898
+    },
+    {
+      "id": "a80356a8-427e-4d06-a47d-1d188dc62876",
+      "firstName": "Lucky",
+      "lastName": "Catherine",
+      "fullName": "Lucky Catherine",
+      "email": "catherinelucky814@gmail.com",
+      "phone": "+23408085972129",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "luckychild",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$d3a8fe701e3ecb69b0bafd2a5099fb4d$dfa99d80509efeb9b844f10550ed65b80bf434eb3c9126b0a2921e8a47ea1e5e6d7050f7ce33377bacb0247b3efba8b7c87e52ec377d4e5f40fef2519b5fc50a",
+      "registrationTokenHash": "30796b4a917da63b6a8fe975801f1dd3943d818f37d60d06c6592cb89c337ea3",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:09:08.291Z",
+      "expiresAt": 1797077348291
     }
   ]
 }
