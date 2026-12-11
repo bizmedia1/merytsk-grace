@@ -6862,6 +6862,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:54:10.817Z",
       "expiresAt": 1797087250817
+    },
+    {
+      "id": "9d071ff6-0b13-4e02-b120-7e61084da74f",
+      "firstName": "Alia",
+      "lastName": "Pelumi",
+      "fullName": "Alia Pelumi",
+      "email": "akeredolualia909@gmail.com",
+      "phone": "+23408148250153",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Lyahhh",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$cdc139dfd97c22e8138009c9f58fc84c$a3859a4df1b73481f850b55c921479cd14f50345b77e00b2faa69312512077597304f35dfd908ba8d23006dd7af984a9e389217e8b696c01367503a87c765e61",
+      "registrationTokenHash": "198bb931fcf29c76861fbb2059e138c1c00e00784b264c567ccee12f79daa6a5",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:54:17.148Z",
+      "expiresAt": 1797087257148
     }
   ]
 }
