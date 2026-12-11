@@ -679,6 +679,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T09:44:48.572Z",
       "activatedAt": "2026-12-11T09:46:15.990Z"
+    },
+    {
+      "id": "mt_user_1796982709360_aaa841da7bca",
+      "firstName": "Nwaneri",
+      "lastName": "Excel",
+      "fullName": "Nwaneri Excel",
+      "name": "Nwaneri Excel",
+      "email": "nwaneriexcel2009@gmail.com",
+      "phone": "+23408033095215",
+      "username": "Zara0123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4bb2daf97149c6a34b02ecd08a88fdb7$251285ae3e5d2a602dc93b4fca8415e0e774bdfa9a82436e06f33123cb495a887d9694be9fb76fa2847bb94f8ba6b4571bda1e436ed84b785b1d44d287f097bc",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1796982267928_a446d8f466de0bf4",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T09:44:11.386Z",
+      "activatedAt": "2026-12-11T09:51:49.360Z"
     }
   ]
 }
