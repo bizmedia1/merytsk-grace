@@ -7648,6 +7648,23 @@
       "paymentId": "mt_1797010563197_bf1cea6f6e6501cc",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T17:36:05.592Z"
+    },
+    {
+      "id": "937f3ec6-b602-4ccf-a89c-073600279a3c",
+      "firstName": "Joshua",
+      "lastName": "Marshall",
+      "fullName": "Joshua Marshall",
+      "email": "marshalljoshua473@gmail.com",
+      "phone": "+23407026715558",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "john",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$3c30181eb040005a5c921da1b24e1ae1$6b8ddee5d2df752a7f7c93aea92a6561fe2acf9bf50cd5c2a23670ac2211473f16e25026756ddb59dad66d822d7f03574c0598d0b7f99941e2e25cf6c2b1c72d",
+      "registrationTokenHash": "6cc6b9b16f5aab868e0ba0729aa20bafb4f1b8f7bb4a5811b4d54ed13b4252db",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:41:35.188Z",
+      "expiresAt": 1797097295188
     }
   ]
 }
