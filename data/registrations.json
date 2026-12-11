@@ -3942,6 +3942,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:28:53.085Z",
       "expiresAt": 1797074933085
+    },
+    {
+      "id": "410278ae-ede4-49bf-8788-fc2066ad9824",
+      "firstName": "Vivian",
+      "lastName": "Nikky",
+      "fullName": "Vivian Nikky",
+      "email": "viviannikky171@gmail.com",
+      "phone": "+23407089477862",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Stella",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$1e2b79932e211cd04e439f3c27e21d63$dc78e2fe9027da0a1cd4b9fd3c529e7f9a4c56786da9d1a355c366550d5d2b21bf279fcfb90ea580d6db946118592ea9432563030c6645bc41fd9fa1191ec7ae",
+      "registrationTokenHash": "44c37e6949f5e075224a8b6a24182736287df4b1fd01eb9e9b14b659af1150dc",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:29:10.152Z",
+      "expiresAt": 1797074950152
     }
   ]
 }
