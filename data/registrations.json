@@ -6376,10 +6376,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T14:01:46.784Z",
       "expiresAt": 1797084106784,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1796997712942_3e0cce1354722d6e",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1796997745470_68a49aa484cb9180",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T14:01:54.204Z"
+      "updatedAt": "2026-12-11T14:02:26.699Z"
     }
   ]
 }
