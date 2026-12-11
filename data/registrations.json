@@ -5700,6 +5700,23 @@
       "paymentId": "mt_1796993956516_fd9a9d6f054f50d9",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:59:17.753Z"
+    },
+    {
+      "id": "ed30d324-3bb0-42c3-93b3-b8c9600a7ce1",
+      "firstName": "Blessing",
+      "lastName": "Chinonso",
+      "fullName": "Blessing Chinonso",
+      "email": "solomonuchechukwu477@gmail.com",
+      "phone": "+23408103289232",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "daberechi",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$4694570aa316d21495bed4eb1dfda7de$41d371310372a54ea257595bfa465efb58116003d8df9506d8cb9c336662e6890999daac6f70a092fd570ec7c6d8c5e28281882f050cc3b0eefa0f2efbe97593",
+      "registrationTokenHash": "22e8d68aa2b8659f112433413901ed9a83bca8192bae92b053abf43347519281",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:00:38.605Z",
+      "expiresAt": 1797080438605
     }
   ]
 }
