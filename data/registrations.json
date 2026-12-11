@@ -5373,6 +5373,23 @@
       "paymentId": "mt_1796992129161_762be621cb91bbbc",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:28:50.908Z"
+    },
+    {
+      "id": "0288ce62-fe44-4750-9da8-1df4b2683a59",
+      "firstName": "Great",
+      "lastName": "Obinna",
+      "fullName": "Great Obinna",
+      "email": "obinnagreat123@gmail.com",
+      "phone": "+23409030273938",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Lordrex",
+      "referredBy": "",
+      "passwordHash": "scrypt$2886f712343f43a650512a52945cbee7$1d1ba3fb523940250e3451c9eecbf7be25a4086f6eb89c89825a91591655c0ac82e86ea70b05e677007629fd96fab3a0213040bc54fbd166b68cd3443b473755",
+      "registrationTokenHash": "67d514db9ef30dfadcf99995923cb245262b974f029dfe86b72e957c7a2ff3e9",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:30:35.062Z",
+      "expiresAt": 1797078635062
     }
   ]
 }
