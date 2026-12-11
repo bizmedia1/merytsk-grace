@@ -5415,6 +5415,23 @@
       "paymentId": "mt_1796992389713_e207615de2d46083",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:33:11.508Z"
+    },
+    {
+      "id": "ea364e6e-615f-4f6e-94f1-8775f14fd61b",
+      "firstName": "Salami",
+      "lastName": "Zainab",
+      "fullName": "Salami Zainab",
+      "email": "salamizainab073@gmail.com",
+      "phone": "+23409031399469",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Olatunbosu",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$30cda219fd58ba2493f2a63b84dce3d9$47f799544ef64b9e740ed53ac6ce4d4dadc4c6092fd7cf5f0366e69281168bff18eb06b6095dc6de65d4046db11b6ddd16926f0e7f2a179292082dc7b947b5d5",
+      "registrationTokenHash": "d9e2c07facf9023d79080fe02efdcead112b25b55b8759fd5ed649008aee9548",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:34:04.551Z",
+      "expiresAt": 1797078844551
     }
   ]
 }
