@@ -7031,6 +7031,23 @@
       "paymentId": "mt_1797003102818_d2847174357817ba",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:31:44.000Z"
+    },
+    {
+      "id": "c33e2b1d-51db-4865-ba25-21f4191b8239",
+      "firstName": "Ogbu",
+      "lastName": "Deborah",
+      "fullName": "Ogbu Deborah",
+      "email": "ogbudeborah63@gmail.com",
+      "phone": "+23409073252305",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Debbi",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$34b7f671d79241e012615e6f4ca9432f$b8f977c76c40de0383b7c173a32be0284760f7dee7516bd6c3d81e53b5680cc3d9ff41883cc8d104f5e7f151ffd66481aa7d23190d46f0209b07a8245a91bcc8",
+      "registrationTokenHash": "4bd4474a6a0461f6caaf05183eede3dc297a5b83aac695949b940a117a646ca5",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:32:23.198Z",
+      "expiresAt": 1797089543198
     }
   ]
 }
