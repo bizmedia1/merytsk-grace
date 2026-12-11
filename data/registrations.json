@@ -6744,6 +6744,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:35:29.931Z",
       "expiresAt": 1797086129931
+    },
+    {
+      "id": "75a38eda-7089-4976-9416-ab220573c860",
+      "firstName": "Temitope",
+      "lastName": "Oluwaseun",
+      "fullName": "Temitope Oluwaseun",
+      "email": "1temitopeoluwaseunebinizar101@gmail.com",
+      "phone": "+23408159863832",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Thorpman",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$9668b3a1704b4af61a6736112451f879$ddef3ddf1b6aea99ee2e15bfbf1033cea13f47b1883d376833fcc71c9d6a3bf92e0992f071e13ba6319793ff11d976227eb93eedd53229f58d213fdfa2e618f0",
+      "registrationTokenHash": "0f9a77063130bb9da783b0b21d158c7601eda2b2d56b049708087dbd5d70257c",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:36:07.400Z",
+      "expiresAt": 1797086167400
     }
   ]
 }
