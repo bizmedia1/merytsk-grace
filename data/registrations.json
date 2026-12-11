@@ -2448,6 +2448,23 @@
       "paymentId": "mt_1796984168631_1933ba8076d6a168",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:16:09.955Z"
+    },
+    {
+      "id": "46b3c5ec-7ca3-4202-9da3-4637d9e75d7c",
+      "firstName": "Chiemeria",
+      "lastName": "Udegbunam",
+      "fullName": "Chiemeria Udegbunam",
+      "email": "chiemeriaudegbunam3@gmail.com",
+      "phone": "+23408034645688",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Divine1111",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$81929481244cddb224ef2fd1ad3944b9$831727d80bd9adedf1dad20179e1f82a6ace7bae81d6793783343b3b5ce0c7b7a0b8405998954e1fbe32d24737b7fd2983dd9b6dc376a9a64a8b386968acac09",
+      "registrationTokenHash": "d1ae9bf48dc2274bbccd54b96c978144d68172f7a25e296825507e4543530524",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:16:34.733Z",
+      "expiresAt": 1797070594733
     }
   ]
 }
