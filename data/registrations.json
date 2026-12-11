@@ -2998,6 +2998,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:06:37.927Z",
       "expiresAt": 1797073597927
+    },
+    {
+      "id": "e00708db-e799-4d19-9f2b-0d17a4352faa",
+      "firstName": "Awele",
+      "lastName": "Sunday",
+      "fullName": "Awele Sunday",
+      "email": "awelesunday732@gmail.com",
+      "phone": "+23407050590731",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Clevy678",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$6be1429a2cff99fac247e51c8b283878$16eac9b7c326555e6839242fb327c3fa3e16c3f4afd720de81b00ee8bdaaabf2caca4dfa8b31671a6e4ed8ac899b40b8d006050890930b1c0d22e00e87b4da15",
+      "registrationTokenHash": "babb378f22a0a9bf94ad445dd55e82e1547165a29f35214bc040b9c5a8c05923",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:08:00.141Z",
+      "expiresAt": 1797073680141
     }
   ]
 }
