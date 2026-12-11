@@ -6050,6 +6050,23 @@
       "paymentId": "mt_1796995802805_138a9c51988476a1",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:30:05.124Z"
+    },
+    {
+      "id": "88ecbd8f-d3b3-466d-bc7e-c1ccfb6ad197",
+      "firstName": "Tega",
+      "lastName": "Emma",
+      "fullName": "Tega Emma",
+      "email": "temma2499@gmail.com",
+      "phone": "+23409135196645",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "TegaBio123",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$88c9e24adfede119347d0826679e9a22$f548fe692ca638aa5bfb81e463e64c68fd8612db1a5dc8b6b3dbea41c5caef7d8d983ba5c6ecb0606180d636b24d79d4ab060c09cc2b3ccf7a2b874a27097d9d",
+      "registrationTokenHash": "1c52a863f613658be46efe4ea9dfddd750f1cfe1cae4fc6ad7aa0f9355482cf3",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:32:57.181Z",
+      "expiresAt": 1797082377181
     }
   ]
 }
