@@ -1690,6 +1690,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:45:13.355Z",
       "expiresAt": 1797065113355
+    },
+    {
+      "id": "85b29e1d-6620-4bf8-bc54-5ae9d98876f7",
+      "firstName": "Lawal",
+      "lastName": "Zainab",
+      "fullName": "Lawal Zainab",
+      "email": "wbacky72@gmail.com",
+      "phone": "+23407026527707",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Zayna",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$9129aa6d2ad70abc0df87901e4eaf9f1$4ffddb7d8a48a243c0197c8e214f647f0c0f9c8d2a8d1cdf3fdc01df9a5fed6f569ea3e347912d8b74f590a9bd8799ea13699036b7caeed198d25ed0ca657b17",
+      "registrationTokenHash": "2f28ea6d25b5f19c5fbf237955ef157ed87d4aa925b26a535e7c78822f5af674",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:46:20.420Z",
+      "expiresAt": 1797065180420
     }
   ]
 }
