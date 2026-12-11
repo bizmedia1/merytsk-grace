@@ -3188,6 +3188,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:10:05.864Z",
       "expiresAt": 1797073805864
+    },
+    {
+      "id": "9196e545-9f4c-4d91-8928-787ca7ebb4a8",
+      "firstName": "Mariam",
+      "lastName": "Adenuga",
+      "fullName": "Mariam Adenuga",
+      "email": "wasilatadenuga336@gmail.com",
+      "phone": "+23408159486153",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "keji",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$53f7e6af4ebf68cce35a490329b6491a$1d54e1624005b8595d38c30c4339ce436835b39d06ba63a40a027758e08eb299486a7aca315803eda44db79f56356a9f62eeb3b6fcd116a390769d687459a29a",
+      "registrationTokenHash": "b656d11d2a8d3e0639bf8c3d84a3c16d061703da25cec3d13da8725af62c826e",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:10:08.571Z",
+      "expiresAt": 1797073808571
     }
   ]
 }
