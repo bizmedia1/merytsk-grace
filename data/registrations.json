@@ -7839,9 +7839,30 @@
       "referredBy": "Queen01",
       "passwordHash": "scrypt$03c819e88dfcc8a8ed3c48ff970fb5ab$9b006837459b14661480c3df6d370f34feb59e61deffbac45bcac6f2207c0c4afac493e95eb548eebdd7f6524f61feefc1525159017183156260fcdaa2f3899a",
       "registrationTokenHash": "92d0d75b21911abadc4890426c2b88c248a52187b5d83daf688b2fc11d544a70",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-11T18:34:09.624Z",
-      "expiresAt": 1797100449624
+      "expiresAt": 1797100449624,
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797014061519_3d07a866b5017a47",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-11T18:34:22.835Z"
+    },
+    {
+      "id": "38af2092-1a97-43d8-b3f7-d5ba5420e474",
+      "firstName": "Deborah",
+      "lastName": "Light",
+      "fullName": "Deborah Light",
+      "email": "deborahurhupke@gmail.com",
+      "phone": "+23407042813384",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "d3b0r4h",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$0f6e4cf02714ce23eb712f8d2314f58e$98e460b713e8bc5cdf2dfa84ce4a281874f3fa68425d90e615a638cf891c3d4af07644a64c04d068feee099169575ba74bb103267785db4b7a9df975e3c4f090",
+      "registrationTokenHash": "3558322610dcad3125644243f9bc1ddc97fcc0fb1fcce2f808b1772d80616f50",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:34:23.103Z",
+      "expiresAt": 1797100463103
     }
   ]
 }
