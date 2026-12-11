@@ -8285,6 +8285,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:51:30.066Z",
       "expiresAt": 1797105090066
+    },
+    {
+      "id": "2021658c-c593-4a1d-b7fe-aba4583631ed",
+      "firstName": "Priscillah",
+      "lastName": "Adeniyi",
+      "fullName": "Priscillah Adeniyi",
+      "email": "priscillahadeniyi@gmail.com",
+      "phone": "+23408054451410",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ade",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$0bda681abb5f0bb32ad98c20db65ac04$f415b5debcebf0c43926d2415ecca19c2c0b5523f0d1b096c9eadb15eb72f7b9922f411bc5ab4646d98c03a6fac8a2c0d4bcf3bac8aa90f031e77697ff62502a",
+      "registrationTokenHash": "3cd65b27cbdfcd855bdd5fdd1f76b10118605f5894820c413e00053eb7663ddb",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:56:37.681Z",
+      "expiresAt": 1797105397681
     }
   ]
 }
