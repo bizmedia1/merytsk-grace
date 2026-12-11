@@ -1179,6 +1179,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-11T12:38:45.493Z",
       "activatedAt": "2026-12-11T12:46:54.992Z"
+    },
+    {
+      "id": "mt_user_1796996318665_061495299958",
+      "firstName": "Ayomide",
+      "lastName": "Aramide",
+      "fullName": "Ayomide Aramide",
+      "name": "Ayomide Aramide",
+      "email": "isholafaridat66@gmail.com",
+      "phone": "+23408061483382",
+      "username": "Oyinade",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b7eb20d042cad89b22efc7b44e98be73$7b0cd8c51f4a5676b03ad7c46a3fb74a5ccfd2884786b5eb221d03240e26cfcc386098ffd274b18225bc785b73607e1f3c8d7f4d0b82381ceb296079bdd8e41b",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1796996102245_84d721084863aedc",
+      "referredBy": "netife",
+      "createdAt": "2026-12-11T13:13:10.534Z",
+      "activatedAt": "2026-12-11T13:38:38.665Z"
     }
   ]
 }
