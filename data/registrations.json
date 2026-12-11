@@ -9031,6 +9031,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T23:44:47.501Z",
       "expiresAt": 1797119087501
+    },
+    {
+      "id": "efcda24f-4066-43c4-8135-b7bd11dd720f",
+      "firstName": "Dami",
+      "lastName": "Lola",
+      "fullName": "Dami Lola",
+      "email": "damilolaprincess284@gmail.com",
+      "phone": "+23409135809428",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sabit",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$952c25dc04d771ee01e170afdc06b71d$c9485cd2f208224e24eda19ea22f46e05f91514d5d3a86ca6b57394b06fb00e1d6605413ce9bd3914a78ce6a585dac7aab65494439cb6bafa0a1940de30aa202",
+      "registrationTokenHash": "c70066e0f4325f5fd1bde5a6917625fe60e8ea77ea7d2f7b8b424eb90fdc2521",
+      "status": "pending",
+      "createdAt": "2026-12-11T23:45:44.020Z",
+      "expiresAt": 1797119144020
     }
   ]
 }
