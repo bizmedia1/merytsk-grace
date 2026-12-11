@@ -8861,6 +8861,23 @@
       "paymentId": "mt_1797027272178_b622cc8f588c1796",
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-11T22:14:32.992Z"
+    },
+    {
+      "id": "42fa58d6-b8dd-49e3-abf4-5954fb20f9dc",
+      "firstName": "IMUENTIYAN",
+      "lastName": "Cynthia",
+      "fullName": "IMUENTIYAN Cynthia",
+      "email": "imuentiyancynthia@gmail.com",
+      "phone": "+23409030526886",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "123456",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$47ff0644a3f43d8d0894f9662627dd08$9568d593f556d90405f6a18cfb7d3d2bda37985de163a390f607536be43097e9f08de72e407ad2b65ff09966c76a5124ed63716991a7bcb544a99929ef528c77",
+      "registrationTokenHash": "010e2894f22abb563e189d2a3dfcb5d451c4300d27c1a32428a09bfd52a917cc",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:15:52.042Z",
+      "expiresAt": 1797113752042
     }
   ]
 }
