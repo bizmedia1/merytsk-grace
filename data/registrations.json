@@ -2334,6 +2334,23 @@
       "paymentId": "mt_1796982787233_14cac6fdfff18076",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:53:08.686Z"
+    },
+    {
+      "id": "dd1cab2c-0471-4112-9718-c183d2965d99",
+      "firstName": "Yejide",
+      "lastName": "Ilori",
+      "fullName": "Yejide Ilori",
+      "email": "yejideilori@gmail.com",
+      "phone": "+23407042640771",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "yej",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$2da063efcdf2f86c5b39ca6832c3a2a7$c586e5f0574ed40d1ac439619c2ad2979166fc3a1217f702f5ce08685bafe64083fc15b9bca1f5069ea62342a201b2d239eb0913b4d585b45d1c6eb5ace43b20",
+      "registrationTokenHash": "586a8a1313d8b3b7a1ae94cada2ea17c79a83eba34c0a4c4ed557dfbb978249d",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:54:28.436Z",
+      "expiresAt": 1797069268436
     }
   ]
 }
