@@ -4492,6 +4492,23 @@
       "paymentId": "mt_1796990003393_d381b0db10785210",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:53:25.219Z"
+    },
+    {
+      "id": "60adcac0-fcc5-4d45-9b4c-19700a229729",
+      "firstName": "Teeehzz",
+      "lastName": "Shemeli",
+      "fullName": "Teeehzz Shemeli",
+      "email": "abdullahiahmadtijjani23@gmail.com",
+      "phone": "+23408076167435",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Teejay22",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$b3e5196bd5d7248f10acb893fb3a5e78$74105446d713fb71b08d84d96ea7278be8f0ee06844baf30881d1956961ff288c1d4f179fd7dc735b1c9786a97713f0b8f0f897f915ddd29895bc09c5065a7d0",
+      "registrationTokenHash": "e2bf06654bd8e9d4b45c5fc28cf800f6c2b5f45a984033b538ed934d5bdd4e5b",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:54:44.249Z",
+      "expiresAt": 1797076484249
     }
   ]
 }
