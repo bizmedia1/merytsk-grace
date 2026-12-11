@@ -9014,6 +9014,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T23:04:19.307Z",
       "expiresAt": 1797116659307
+    },
+    {
+      "id": "bee49a0c-d190-40c3-aa33-50826887e979",
+      "firstName": "Osondu",
+      "lastName": "GODSWILL",
+      "fullName": "Osondu GODSWILL",
+      "email": "brynoice611@gmail.com",
+      "phone": "+23409032550682",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bryno",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$ee05f7bc58b03a197f78f6bcb35a1b7a$6661d261ca62e1340bc0da5e0718f611f09db0cf3a92b7f0893b271dc48746befd5892a54ee4fe99c6146b9427f2e162bb391fa667cb1a25ee7dc5f909197a7c",
+      "registrationTokenHash": "4294786e026fd7f9a86664bde6df1aa9b66006867a3fcd9eadda50a3b17203f0",
+      "status": "pending",
+      "createdAt": "2026-12-11T23:44:47.501Z",
+      "expiresAt": 1797119087501
     }
   ]
 }
