@@ -8268,6 +8268,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:48:47.141Z",
       "expiresAt": 1797104927141
+    },
+    {
+      "id": "70a33977-7e24-4bde-ab07-6ba9ce1036d8",
+      "firstName": "Nwachukwu",
+      "lastName": "Blessing",
+      "fullName": "Nwachukwu Blessing",
+      "email": "nwachukwub816@gmail.com",
+      "phone": "+23408165099858",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "00011adora",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$c5ca4c6c094597719d51d0b6a68c000e$3c9d334f6361445684d5802e4e37dcef9731869ddfe6ec94f295e83c5a85616fb48bfc6aa1b4a51039a5b1c04013efc838334386c10608d2424835d9b2ee38be",
+      "registrationTokenHash": "a17b97cb405845c5448546bd9f374ffa4025e51673fa8f8490d7af6b291c44ce",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:51:30.066Z",
+      "expiresAt": 1797105090066
     }
   ]
 }
