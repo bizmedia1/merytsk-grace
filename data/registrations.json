@@ -7073,6 +7073,23 @@
       "paymentId": "mt_1797003271873_80543dc518aff292",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:34:33.218Z"
+    },
+    {
+      "id": "9a5a0746-df9f-4f95-a079-34e4f98d8c5a",
+      "firstName": "Chinonso",
+      "lastName": "Asolaibe",
+      "fullName": "Chinonso Asolaibe",
+      "email": "asolaibechinonso@gmail..com",
+      "phone": "+23409010471000",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mimi",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$c86cc07993e98f35215fef7c46b6a2ec$888a3b1fc4ddb53a0bf2c590ccdb03baf7ddb5006c39b0918c94bec0649f2dd62ae9511262ef25d6195f528fdd028a24af3f7e13d495cdd3495afd7c2b89b2ea",
+      "registrationTokenHash": "774c6df07afb9222a7744040f20309af5880ebf30cac12e257a4f44db64aa00f",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:34:55.349Z",
+      "expiresAt": 1797089695349
     }
   ]
 }
