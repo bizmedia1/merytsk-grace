@@ -5411,6 +5411,36 @@
       "createdAt": "2026-12-11T11:27:54.284Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:57:54.000Z"
+    },
+    {
+      "id": "mt_1796988517625_cbd43d84f1301cc1",
+      "registrationId": "94f5cf15-7e5c-4cc4-80ae-9e21547fc872",
+      "reference": "mt_1796988517625_214b5c4d92",
+      "customerName": "Favour Chinasa",
+      "firstName": "Favour",
+      "lastName": "Chinasa",
+      "email": "chinasafavourokoye0@gmail.com",
+      "phone": "+23408149255912",
+      "username": "favegold",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$323075cf358c86d86cfd1d977aaa092e$e7b8e01de4a415610782d58ff6d408e1a39199d0eb3ffa28da4b8e04e75ec674ef50aaa45ca873fe1fb9ae2a202bb76ea0d24053dca1234486f30ef221b991fb",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3195628659",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "093ac959cc898c5168c86efbcb98c2cbd195355f81087a8b0c0fdce3ffbaa878",
+      "activation": true,
+      "createdAt": "2026-12-11T11:28:38.857Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:58:38.000Z"
     }
   ]
 }
