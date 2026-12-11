@@ -5088,6 +5088,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:14:48.241Z",
       "expiresAt": 1797077688241
+    },
+    {
+      "id": "becfb49b-6174-4ce1-9089-655a0bb736d6",
+      "firstName": "Hazeem",
+      "lastName": "Ademide",
+      "fullName": "Hazeem Ademide",
+      "email": "hazeemademide@gmail.com",
+      "phone": "+23407013566960",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ademide",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$93d5a86db34865049f99bf1402b5a26f$603dd121d0b5cff1e05ed47bd4c8e829b12631615c0348a5e7967729e93fc8974ac5b5c7c67a9075322e96f269fd6af15144ef6bd79f29ebd86c92e20c94d5bf",
+      "registrationTokenHash": "538e49e01c3289d9a8847a550847b9a38d1896d9673699e1409668040cbd8307",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:15:02.845Z",
+      "expiresAt": 1797077702845
     }
   ]
 }
