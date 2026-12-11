@@ -8687,10 +8687,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T21:43:10.415Z",
       "expiresAt": 1797111790415,
-      "selectedPackage": "master",
-      "paymentId": "mt_1797025425897_184779f15ddb2f43",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797025438650_9a6f7cb7af14d05c",
       "paymentMethod": "checkout",
-      "updatedAt": "2026-12-11T21:43:46.546Z"
+      "updatedAt": "2026-12-11T21:43:59.494Z"
     }
   ]
 }
