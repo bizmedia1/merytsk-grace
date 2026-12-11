@@ -4605,6 +4605,36 @@
       "createdAt": "2026-12-11T11:11:57.097Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:41:56.000Z"
+    },
+    {
+      "id": "mt_1796987526439_bc90157901b7f62d",
+      "registrationId": "f8a4908a-cac1-4fbb-b0a3-e38f766a9d70",
+      "reference": "mt_1796987526439_8d56f45339",
+      "customerName": "Debbie Oluchi",
+      "firstName": "Debbie",
+      "lastName": "Oluchi",
+      "email": "oluchidebbie76@gmail.com",
+      "phone": "+23409079831932",
+      "username": "oluchidebb",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0c7b022acc1d52ea7d4951d3fc2bded2$d90b279becda7120229da1958076eafcd1c8f4ca4be342ca32fa37bf11b23abdb489eae0111fba615edb0ae8b593e0bdbdaa95b07ee14e7f84b9521bf1502d8a",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0782954904",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "4625686c2673c8f3cbb1b3ca48b8b444c33dc20e7420fc4d2b84b6199c12b574",
+      "activation": true,
+      "createdAt": "2026-12-11T11:12:07.931Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:42:07.000Z"
     }
   ]
 }
