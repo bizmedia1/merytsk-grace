@@ -2351,6 +2351,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:54:28.436Z",
       "expiresAt": 1797069268436
+    },
+    {
+      "id": "29137863-4b5a-45e7-ad2a-25159dd1e56e",
+      "firstName": "Nmesoma",
+      "lastName": "Divinegrace",
+      "fullName": "Nmesoma Divinegrace",
+      "email": "nmesomadivinegchigozie@gmail.com",
+      "phone": "+23407066990402",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kiana",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$3ad0418e4b8adcc30a01d72bad377959$cb7746190a435458683c7b722e6c74af9653989487b01901a55f7fe2cfac2df24327aa848043bfbb16d62d449943c72d4269a9fc2bd8d5feddc15a40ae6bf3df",
+      "registrationTokenHash": "a5132de6230f9c5cdd4521a0a52a5b1c6d140287414cf469f3ece0d33c7c8048",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:54:42.573Z",
+      "expiresAt": 1797069282573
     }
   ]
 }
