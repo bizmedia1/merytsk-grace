@@ -1219,6 +1219,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T13:42:04.004Z",
       "activatedAt": "2026-12-11T13:43:57.972Z"
+    },
+    {
+      "id": "mt_user_1796997831535_1c8d08b68043",
+      "firstName": "Favour",
+      "lastName": "Akpan",
+      "fullName": "Favour Akpan",
+      "name": "Favour Akpan",
+      "email": "fakpan157@gmail.com",
+      "phone": "+23407018605931",
+      "username": "kokomma56",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$79d40b85d3196bc09e334f23989c886d$290cd2f45fe947a56a01aa2cd86a19b757d6204afaa859f4a7a49a4656d2f04debedcdb840c4bacafd1195664525d863bd27a2c12155aebb6195462d5008f45f",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1796997516498_299f04c35548121d",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-11T13:58:28.708Z",
+      "activatedAt": "2026-12-11T14:03:51.535Z"
     }
   ]
 }
