@@ -3234,10 +3234,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T11:10:38.940Z",
       "expiresAt": 1797073838940,
-      "selectedPackage": "trial",
-      "paymentId": "mt_1796987526439_bc90157901b7f62d",
+      "selectedPackage": "creator",
+      "paymentId": "mt_1796993311117_05f21d497fa9772c",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T11:12:07.931Z"
+      "updatedAt": "2026-12-11T12:48:32.410Z"
     },
     {
       "id": "0122e2fe-49c1-49ea-ba14-361302449fba",
