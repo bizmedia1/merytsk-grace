@@ -8196,6 +8196,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:37:28.200Z",
       "expiresAt": 1797104248200
+    },
+    {
+      "id": "d5ac1d89-49be-46cd-8c29-9ef7030e61f0",
+      "firstName": "Iyabode",
+      "lastName": "Shodiya",
+      "fullName": "Iyabode Shodiya",
+      "email": "yetundeshodiya8@gmail.com",
+      "phone": "+23409118971613",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "bodesho",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$98c7241f4624e2f1e0096710e651c029$4196bfd2c2efa9067287e58065046fb88a4a64de71edf1405793df28d15308581fd2d807251d1fc21128785842f13d083c37244cf72dc704cc7c0590e0800621",
+      "registrationTokenHash": "05112066622da2332dffed16c595d73bd4c8b4d2e6e29649c4601980c435b55f",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:37:59.164Z",
+      "expiresAt": 1797104279164
     }
   ]
 }
