@@ -1304,6 +1304,23 @@
       "paymentId": "mt_1796977475068_3798bf57d96ba0d7",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T08:24:36.347Z"
+    },
+    {
+      "id": "c7e931ef-6664-40b7-87c8-c402783878ad",
+      "firstName": "Gospel",
+      "lastName": "dike",
+      "fullName": "Gospel dike",
+      "email": "gospeldike70@gmail.com",
+      "phone": "+23409066260195",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "gospeldike",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$3f7e09f7a19877822941d265446c43dd$f1852574b2fe32dcca6deb0a581de9850e719d90a9fbb0b96520a73a73eef14bf084beb2e87a731f6c79ced29f2d0d7ea46ef4818864de4c570676ce2d9ee84f",
+      "registrationTokenHash": "19a5e20f20e8456db0b87a1afdf386009e3516387830679236f4a00ddd41b6e4",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:26:28.726Z",
+      "expiresAt": 1797063988726
     }
   ]
 }
