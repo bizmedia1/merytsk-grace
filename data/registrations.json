@@ -3824,6 +3824,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:23:46.705Z",
       "expiresAt": 1797074626705
+    },
+    {
+      "id": "bc3c73a3-9b3f-4507-8f9f-619b3d64d162",
+      "firstName": "Wasiu",
+      "lastName": "Hikmot",
+      "fullName": "Wasiu Hikmot",
+      "email": "morenikejigold433@gmail.com",
+      "phone": "+23409064699179",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "bukola",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$ee872eaf3ec4c3c8bf346a8bbde028f7$18d2129ce63ac324bce51ef2c7802c258b034ef2271dc8c449a80c418450fb7f6df37902dd6ee3a71fc65e4489aeaa67a6d42523388f26d40f5f86be351bbaf7",
+      "registrationTokenHash": "a8c50680df8850492d2e633b8ea2d8b8ba7cd1ca999756b6eb204c7a3af55366",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:24:09.466Z",
+      "expiresAt": 1797074649466
     }
   ]
 }
