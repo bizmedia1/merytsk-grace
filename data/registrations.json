@@ -8836,6 +8836,23 @@
       "paymentMethod": "checkout",
       "updatedAt": "2026-12-11T22:04:27.522Z",
       "activatedAt": "2026-12-11T22:05:33.597Z"
+    },
+    {
+      "id": "545d059b-f805-40d6-8169-358612eec5e6",
+      "firstName": "Evelyn",
+      "lastName": "Alex",
+      "fullName": "Evelyn Alex",
+      "email": "evelynalex263@gmail.co",
+      "phone": "+23407011080227",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Evelyn",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$c84b6c065aa7787e2ab92135fd9217c2$46ccf03fc8e88018d273965c892a4eaa358e93dd1f9b76ec12aed2c875503c8323748e9b150379727e6f4e530dfcbe3224467b55b3984696ca8845e4c2322ffe",
+      "registrationTokenHash": "83148657c8af4dbd96d961621c08f8054c1f6f14c137e583352c0b3d475db71f",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:13:27.790Z",
+      "expiresAt": 1797113607790
     }
   ]
 }
