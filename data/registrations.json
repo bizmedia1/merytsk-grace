@@ -9448,6 +9448,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T07:23:02.040Z",
       "expiresAt": 1797146582040
+    },
+    {
+      "id": "d591d369-20e6-4103-a42d-5cda5c09da93",
+      "firstName": "Collins",
+      "lastName": "Boy",
+      "fullName": "Collins Boy",
+      "email": "collinsonuorah94@gmail.com",
+      "phone": "+23408076026806",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Collins1",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$d95c4258faacac89a6c547e2ed00f94c$f567cdb68ddcdd18a8f71ba888ec4c23624a098adf568d4ea5c57e6f7be4d7f88ddfd9d128aba465a7db3b75180f653627cb32f5ab676e542b0ba957f857734d",
+      "registrationTokenHash": "3c2ef592fbca5f6ba7c9bc1ffcc9a8d85c37d8046107f2c93f117c97be5a882c",
+      "status": "pending",
+      "createdAt": "2026-12-12T07:25:20.648Z",
+      "expiresAt": 1797146720648
     }
   ]
 }
