@@ -10616,6 +10616,23 @@
       "paymentId": "mt_1797093497959_ebf6b3e6f2bd5ba3",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T16:38:18.881Z"
+    },
+    {
+      "id": "14d58214-53ab-4a60-9552-f1e69c38cda1",
+      "firstName": "John",
+      "lastName": "Iheoma",
+      "fullName": "John Iheoma",
+      "email": "jj6155063@gmail.com",
+      "phone": "+23409130863703",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "iheoma",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$17c4ec19f9b85e3f21d17a3d95b9fa7d$c3becd774582dc4f4efc7503c03ce6befd77d8393bd6c0e156b1699f0e50225e26c0d45ac3a07f681a851ad8c0ceb0d8c56df1e125f2352c8bbf948691ec9bfa",
+      "registrationTokenHash": "0bdc775dfd37d92bef1469649ac238a8e9c992526de7f025852562383328a2fe",
+      "status": "pending",
+      "createdAt": "2026-12-12T17:08:38.835Z",
+      "expiresAt": 1797181718835
     }
   ]
 }
