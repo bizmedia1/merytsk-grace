@@ -10004,6 +10004,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T12:06:31.668Z",
       "expiresAt": 1797163591668
+    },
+    {
+      "id": "883ab1fd-c825-4666-8e66-fd744a56dd01",
+      "firstName": "Jackson",
+      "lastName": "Believe",
+      "fullName": "Jackson Believe",
+      "email": "jacksonbelieve78@gmail.com",
+      "phone": "+23408084141012",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "jacksonbel",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$2a92581402bbd96683b64333002dd90b$332b03581add363ac0d81f558cee3ad868e7484872791f8fb01a9bf72ff1c11e2e06d79d3b5f3f7d13258593d103feb662e919fdaa2c028b238d15de6ba429bb",
+      "registrationTokenHash": "e512a029bb37564d49c3588eaaf3059668c5143284f77e221a5c67b9bf92310f",
+      "status": "pending",
+      "createdAt": "2026-12-12T12:08:31.952Z",
+      "expiresAt": 1797163711952
     }
   ]
 }
