@@ -10105,6 +10105,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T12:31:17.570Z",
       "expiresAt": 1797165077570
+    },
+    {
+      "id": "1d7d37ec-b385-4b11-bd56-b303fcb57125",
+      "firstName": "Chiamaka",
+      "lastName": "Okafor",
+      "fullName": "Chiamaka Okafor",
+      "email": "okaforchiamaka587@gmail.com",
+      "phone": "+23409011086359",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Anita",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$7c98a80126ff12d0791827bb5ed458db$4c36da41fb48b95d56cdd1a64f34fcd4e13e6b0dc00e37860e5d6105184d06bc0249cbe49fa92f3249ade32871f43a4d274cd0b29f7e8225ed815da7434ae796",
+      "registrationTokenHash": "2aed3ff5c2fef308ba0d7e8c3be804822ac19652c8418c07f50cdc4a7d4e8046",
+      "status": "pending",
+      "createdAt": "2026-12-12T12:33:42.498Z",
+      "expiresAt": 1797165222498
     }
   ]
 }
