@@ -10067,6 +10067,23 @@
       "paymentId": "mt_1797077834066_1ef98ddeb801229a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T12:17:15.349Z"
+    },
+    {
+      "id": "7988cfd4-75c3-43f4-bd49-ea66e1bc6415",
+      "firstName": "Jirhevwe",
+      "lastName": "Omonigho",
+      "fullName": "Jirhevwe Omonigho",
+      "email": "jirhevweomonigho28@gmail.com",
+      "phone": "+23409078600665",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayoolamiku",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$d33a8b5aeceb1f1816913834607708aa$26490657b50d34e09d8f7681de096b69bc6053c8ace360a3fb0552aa1b7df2b5886a95063474088971abb34f1e86170cf575a52be47260c852fb1f9903353804",
+      "registrationTokenHash": "937efd447e447e9558154f3a805627b9c7f8800ef39565f4b5f2395a86c51b5f",
+      "status": "pending",
+      "createdAt": "2026-12-12T12:30:31.774Z",
+      "expiresAt": 1797165031774
     }
   ]
 }
