@@ -9111,6 +9111,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T03:30:21.537Z",
       "expiresAt": 1797132621537
+    },
+    {
+      "id": "d9ae2758-c82c-4b87-96c8-2e3d74d30c33",
+      "firstName": "Joy",
+      "lastName": "Ogunmodede",
+      "fullName": "Joy Ogunmodede",
+      "email": "ogunmodedeolajumoke353@gmail.com",
+      "phone": "+23409150299195",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ogunmodede",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$9eeedf2c8406a146a75f4871b8dc4594$894398ea64318558714a12c3a45dab1053738da91c2fddaef7ea45a2f868846a4f883f910e4f75505c0e926f944784c291a871917af24baeff5fb29c514e3e11",
+      "registrationTokenHash": "a8e88193a4ea7d84375327cd7cb3cafde01e04f94c22ee8ece3dc8f86d5f6b0f",
+      "status": "pending",
+      "createdAt": "2026-12-12T03:34:34.662Z",
+      "expiresAt": 1797132874662
     }
   ]
 }
