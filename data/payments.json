@@ -13983,6 +13983,36 @@
       "createdAt": "2026-12-12T11:21:32.917Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-12T11:51:32.000Z"
+    },
+    {
+      "id": "mt_1797074570387_4b4a2f7802f2666c",
+      "registrationId": "796d2b53-5acf-422c-8b47-86db3b2a7a84",
+      "reference": "mt_1797074570388_be14f8284b",
+      "customerName": "Rofia Morenikeji",
+      "firstName": "Rofia",
+      "lastName": "Morenikeji",
+      "email": "obikunlerofiat@gmail.com",
+      "phone": "+23409061804420",
+      "username": "Keji",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$516a070df32cd53c04d985b291abf1e3$3476f59a6ddbd2d3815c3f076616450d9ee1c4e5a0aaad1d35b771d04faafc84c066e496b505d9f44fc7788b52743f7b8e5d969ce3c9a22d55c0ee59f41b3af7",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0555512863",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "67d0e209377b5138f432cbb7bc30c964b488e1f3df5c70f0563768f9ec4bf6cc",
+      "activation": true,
+      "createdAt": "2026-12-12T11:22:52.306Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T11:52:51.000Z"
     }
   ]
 }
