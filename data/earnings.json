@@ -2709,10 +2709,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-12T08:14:15.555Z"
+        },
+        {
+          "id": "earn_recommendation_1797062996245_pkm77bogoi",
+          "reference": "recommendation_2026-12-12_2026-12-12-product-117-180",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-12T08:14:16.868Z"
         }
       ],
-      "total": 1050,
-      "updatedAt": "2026-12-12T08:14:15.555Z"
+      "total": 2100,
+      "updatedAt": "2026-12-12T08:14:16.868Z"
     }
   }
 }
