@@ -9962,10 +9962,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-12T12:04:56.262Z",
       "expiresAt": 1797163496262,
-      "selectedPackage": "master",
-      "paymentId": "mt_1797077241818_d89ea79f54f7e834",
+      "selectedPackage": "director",
+      "paymentId": "mt_1797077260785_bc47631dd048c2ce",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-12T12:07:24.611Z"
+      "updatedAt": "2026-12-12T12:07:42.549Z"
     },
     {
       "id": "5676b2ce-b8c7-44ca-9680-6876d8488724",
