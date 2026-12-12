@@ -9153,6 +9153,23 @@
       "paymentId": "mt_1797047625833_a782b0e326165799",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T03:53:47.103Z"
+    },
+    {
+      "id": "e3f89d52-5fe0-49e5-b18a-3aefcaac8f16",
+      "firstName": "Iremide",
+      "lastName": "Ajoke",
+      "fullName": "Iremide Ajoke",
+      "email": "praiseobaniran@gmail.com",
+      "phone": "+23407031028212",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "praiseoban",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$e5c5b909a635ee1043a942d8a3d70e39$e1704c2e3000bdc4aa25433c3a2e0bd1a76b807195d22fcd66af30d242a849e7ec77403aa127b16a5af3cd14788351535fedb9e19cc3b0ad7166b42920c44ade",
+      "registrationTokenHash": "50ad1b78dd08cf06525bad3e02b4f174f0cedf877bfc74142eaa9c5b1cb91203",
+      "status": "pending",
+      "createdAt": "2026-12-12T04:12:20.417Z",
+      "expiresAt": 1797135140417
     }
   ]
 }
