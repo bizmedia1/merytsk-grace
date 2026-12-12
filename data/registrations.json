@@ -9254,6 +9254,23 @@
       "paymentId": "mt_1797055162435_b00bbb688cc1b0e6",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T05:59:23.540Z"
+    },
+    {
+      "id": "da8570e1-7d3e-4929-9a64-219dcd05eb72",
+      "firstName": "TARI",
+      "lastName": "MEETING",
+      "fullName": "TARI MEETING",
+      "email": "meetingtari@gmail.com",
+      "phone": "+23409036837680",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Irene",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$1056bd02d03d7f2e6017e555c3d9b5a0$64df1b1bcbe93cb9924408958951d7bf0876ae6757713bb00ec31e298958214a131076374a6b7b8bb7b28eaa9f51ed93b02099d1d89cb33023ac3a6707cbe720",
+      "registrationTokenHash": "d83f3d761264e99678ca69395d00b129c00dd151bf51c3d14c4ed79ff15e1db6",
+      "status": "pending",
+      "createdAt": "2026-12-12T06:22:20.776Z",
+      "expiresAt": 1797142940776
     }
   ]
 }
