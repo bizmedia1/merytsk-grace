@@ -9983,10 +9983,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-12T12:05:54.324Z",
       "expiresAt": 1797163554324,
-      "selectedPackage": "trial",
-      "paymentId": "mt_1797077402952_071ab9392109564f",
+      "selectedPackage": "creator",
+      "paymentId": "mt_1797077412274_c345584616cbe7af",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-12T12:10:04.362Z"
+      "updatedAt": "2026-12-12T12:10:15.449Z"
     },
     {
       "id": "432771b0-98ae-4854-9aff-5f3b6439fc00",
