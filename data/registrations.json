@@ -9288,6 +9288,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T06:23:47.554Z",
       "expiresAt": 1797143027554
+    },
+    {
+      "id": "7e9a09b3-b7b1-4f3f-a6a8-25a3b24e2753",
+      "firstName": "Greatforce",
+      "lastName": "Aduadu",
+      "fullName": "Greatforce Aduadu",
+      "email": "greatforceaduadu@gmail.com",
+      "phone": "+23408169907808",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "zolo",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$11643b0f3d7da98fb47dff816991e95c$a6674b32e7a5a6ad52f5a43bf09d4331af034633314626938c4127898dbf99738e0e171376844d6adc3e478348241c3c9ac27ae0baa501db823a389687a3f505",
+      "registrationTokenHash": "3184d3ffe65f60eccd7a9fd934fc43ab5d1ed0475682549c808eec8973df2875",
+      "status": "pending",
+      "createdAt": "2026-12-12T06:25:57.200Z",
+      "expiresAt": 1797143157200
     }
   ]
 }
