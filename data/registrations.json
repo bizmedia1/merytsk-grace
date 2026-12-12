@@ -9170,6 +9170,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T04:12:20.417Z",
       "expiresAt": 1797135140417
+    },
+    {
+      "id": "07529af2-2721-408b-bb9e-1f8612ec6136",
+      "firstName": "Evans",
+      "lastName": "Stefan",
+      "fullName": "Evans Stefan",
+      "email": "eveisgoldsharp22@gmail.com",
+      "phone": "+23408057556451",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Evans19",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$a2aa6031e97983762db01d0720a478ff$15ca9b45031a690103a76a9d99b446456fccbdfbf3dd8e53deed1ad885d7ea98a5ffdc034469ed142095465fe733e552f7c715a2453e5f58383f9e4c95268754",
+      "registrationTokenHash": "4ee877f004fd8efd91be17973cdd574befb932b9904d9b4cca65e442a13c0282",
+      "status": "pending",
+      "createdAt": "2026-12-12T04:32:56.567Z",
+      "expiresAt": 1797136376567
     }
   ]
 }
