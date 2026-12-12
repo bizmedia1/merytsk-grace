@@ -9743,6 +9743,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T09:19:42.870Z",
       "expiresAt": 1797153582870
+    },
+    {
+      "id": "1af4e78b-1a8d-4820-ace2-8d446d3f87c8",
+      "firstName": "Yusuf",
+      "lastName": "Abdulrazak",
+      "fullName": "Yusuf Abdulrazak",
+      "email": "abdulrazakyusuf004@gmail.com",
+      "phone": "+23407041821640",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Yusuf",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$b468a97de88c9a5bc168001643d3fc06$94ff8ca4511ed89903f2b892f1af06c2fb24f3267ae628de84e3b7816efceddf667e3eb4954420633c112052446d1b02296d4087145b188849094ac3ed633dfd",
+      "registrationTokenHash": "2633cf7105beafa9915e08974ea82688c9e8a5bc1e53e53867912f3bfe123d6a",
+      "status": "pending",
+      "createdAt": "2026-12-12T09:31:33.883Z",
+      "expiresAt": 1797154293883
     }
   ]
 }
