@@ -15335,6 +15335,36 @@
       "createdAt": "2026-12-12T15:24:56.799Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-12T15:54:56.000Z"
+    },
+    {
+      "id": "mt_1797089609282_f92330228027ce16",
+      "registrationId": "af6eec1f-c84e-4b25-bba1-9de88ed408f8",
+      "reference": "mt_1797089609282_4e1c9d8f3f",
+      "customerName": "Joe Lee",
+      "firstName": "Joe",
+      "lastName": "Lee",
+      "email": "joeleeph2026@gmail.com",
+      "phone": "+23409013173194",
+      "username": "NwaGBoy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c7fa67bf81179810a38d03b73633755c$9dfcfa9bc03743484c83c209d3bf3ca632eb39fd1e5714e59d88e19dd9919cf4411a1627104a170fef9f7370a3f79aff7ee3ecd41881e9ffd1179d574b7b1147",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0045970256",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "2ab4e411073841cae21e6dfbf6da4564d21ce48ccbc373d131656f888e7db5a5",
+      "activation": true,
+      "createdAt": "2026-12-12T15:33:30.440Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T16:03:30.000Z"
     }
   ]
 }
