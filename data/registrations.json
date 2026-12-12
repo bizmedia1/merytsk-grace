@@ -10540,6 +10540,23 @@
       "paymentId": "mt_1797089609282_f92330228027ce16",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T15:33:30.440Z"
+    },
+    {
+      "id": "12e10928-0d52-4b54-85fe-bad6eaf4e386",
+      "firstName": "Ogundimu",
+      "lastName": "Boluwatife",
+      "fullName": "Ogundimu Boluwatife",
+      "email": "bigmide200424@gmail.com",
+      "phone": "+23408107820977",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayinke2004",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$9adc21b82cacc99f89c0cc0864d3eee3$bb92ee8ad1056dc06a73ba9f040fd61343697a4991e3bfaf459b9a20536d696a6ed4ac8e6bc992312b89756a92080f335eb9cda52695e7bca904028c83782e70",
+      "registrationTokenHash": "45646b44611bddd11472512201f5cf74b33ad93e3b2207133d0ec8bffb48340f",
+      "status": "pending",
+      "createdAt": "2026-12-12T15:38:21.630Z",
+      "expiresAt": 1797176301630
     }
   ]
 }
