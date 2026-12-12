@@ -11834,12 +11834,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "c64df83f92137414c42d7e4d0f1dcf1a2c9214792fb0741b868a4e204ecfcc86",
       "activation": true,
       "createdAt": "2026-12-11T20:13:14.910Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T20:43:14.000Z"
+      "activationExpiresAt": "2026-12-11T20:43:14.000Z",
+      "supersededAt": "2026-12-12T07:42:42.258Z"
     },
     {
       "id": "mt_1797020221121_5d6c3c83253eb6af",
@@ -13508,6 +13509,36 @@
       "createdAt": "2026-12-12T07:26:43.791Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-12T07:56:43.000Z"
+    },
+    {
+      "id": "mt_1797061361016_c0b87d376cd65a73",
+      "registrationId": "d044521c-5a8d-4f93-b483-5b59766a441e",
+      "reference": "mt_1797061361016_219d8f913e",
+      "customerName": "Priscillah Adeniyi",
+      "firstName": "Priscillah",
+      "lastName": "Adeniyi",
+      "email": "priscillahadeniyi@gmail.com",
+      "phone": "+23408054451410",
+      "username": "Priscillah",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8ee9bb6ea9d414358aab718914b9fa1b$8ada0e1ffc5d0a291472bca9de899be323c08d57cb562550f131860a4b03cee257a3d147d7ff2bbfedbf299b32cb9ff4234844aa0320b79855015ea0b729eca5",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3854764160",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "53e9f1ea5ea0d01b58e3401807f836f89bb4a8ce9ab8e847466e3b8864d5b1cd",
+      "activation": true,
+      "createdAt": "2026-12-12T07:42:42.258Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T08:12:42.000Z"
     }
   ]
 }
