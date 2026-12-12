@@ -3363,10 +3363,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-12T13:26:15.924Z"
+        },
+        {
+          "id": "earn_recommendation_1797081995154_w25mepappn",
+          "reference": "recommendation_2026-12-12_2026-12-12-product-163-12",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-12T13:26:36.952Z"
         }
       ],
-      "total": 1090,
-      "updatedAt": "2026-12-12T13:26:15.924Z"
+      "total": 2140,
+      "updatedAt": "2026-12-12T13:26:36.952Z"
     }
   }
 }
