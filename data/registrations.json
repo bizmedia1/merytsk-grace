@@ -10088,6 +10088,23 @@
       "paymentId": "mt_1797078654171_a97c620648cd9a0c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T12:30:55.579Z"
+    },
+    {
+      "id": "c2967a49-31de-49d9-86d6-f76a97b30dd3",
+      "firstName": "Itunuoluwa",
+      "lastName": "Akinsola",
+      "fullName": "Itunuoluwa Akinsola",
+      "email": "iamitunuoluwa1104@gmail.com",
+      "phone": "+23407088570272",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "bluepea",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$9c6ed1867fb9d31888ac651cfd9bcf55$c46174f676fadd753f20a6591876a484fafe59dfb67856b3456826d86731aefa4347e6beef20b215673c9edb9c4e9692abf29fe5ab82c59f38fbe343586fa9d9",
+      "registrationTokenHash": "ab83f749576271b331bcf4825690d969906dc9c0d85a7e2c613f7c6c49ad89b0",
+      "status": "pending",
+      "createdAt": "2026-12-12T12:31:17.570Z",
+      "expiresAt": 1797165077570
     }
   ]
 }
