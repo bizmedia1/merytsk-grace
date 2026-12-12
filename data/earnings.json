@@ -877,10 +877,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-12T06:31:16.037Z"
+        },
+        {
+          "id": "earn_upload_1797058545285_naky1hzdmr",
+          "reference": "upload_2026-12-12_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-12T06:56:23.278Z"
         }
       ],
-      "total": 5370,
-      "updatedAt": "2026-12-12T06:31:16.037Z"
+      "total": 6460,
+      "updatedAt": "2026-12-12T06:56:23.278Z"
     },
     "mt_user_1796982806546_a61a5379ab13": {
       "transactions": [
