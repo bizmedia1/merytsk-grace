@@ -9403,9 +9403,13 @@
       "referredBy": "Abeomi",
       "passwordHash": "scrypt$61d207c22ed831c93f50241c988d3a88$6a1e5b3a85f5a0c561b945fbba6df3fd674bccc8e95b1129a198cfbd84966af9e22f6d8954487893676f24a7b58ea05849c9c40234c72e24aaef6d65b3d2b13b",
       "registrationTokenHash": "beb1f2f8b3439bf569626e4af899e9c762c74de6cc54ea3b63f83d8cccf2a2ee",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-12T06:49:52.906Z",
-      "expiresAt": 1797144592906
+      "expiresAt": 1797144592906,
+      "selectedPackage": "creator",
+      "paymentId": "mt_1797058242032_272856e26f3567c1",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-12T06:50:43.296Z"
     }
   ]
 }
