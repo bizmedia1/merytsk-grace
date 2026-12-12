@@ -1479,6 +1479,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-11T14:54:17.148Z",
       "activatedAt": "2026-12-11T22:21:56.338Z"
+    },
+    {
+      "id": "mt_user_1797062210685_863893ec1ede",
+      "firstName": "Ugwu",
+      "lastName": "Blessing",
+      "fullName": "Ugwu Blessing",
+      "name": "Ugwu Blessing",
+      "email": "osazeeblessing54@gmail.com",
+      "phone": "+23408139130449",
+      "username": "blessing",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$abdcc9bf996c21721aa08f232cdc3ca3$190e44e8a199a15bc7c2a4419c1f05222525e30ca97d1a95e881b47501bf8b3051ec5147aa2d6cc30455cac9c2bc203ebb333251c0a5a2d63e3ae389d716cadb",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797062079390_64caa82c39aef009",
+      "referredBy": "netife",
+      "createdAt": "2026-12-12T07:49:45.184Z",
+      "activatedAt": "2026-12-12T07:56:50.685Z"
     }
   ]
 }
