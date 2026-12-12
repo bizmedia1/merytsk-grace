@@ -10561,6 +10561,23 @@
       "paymentId": "mt_1797089918260_1a78a6e4232b7c88",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T15:38:39.610Z"
+    },
+    {
+      "id": "08a83991-8277-44e1-869f-da6cd45f2811",
+      "firstName": "Ugoh",
+      "lastName": "Happiness",
+      "fullName": "Ugoh Happiness",
+      "email": "ugohhappiness43@gmail.com",
+      "phone": "+23407079878186",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bae43",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$46d2008f7dc12e8aea63ff6b7e2548c8$1d6340a320dd735bdcf8d7da0fa3bec59c77f34fccc8975d13a95e3d5193c4a48e88f781e0eddc5697d282ad4e69129c59356c246e47dd38bb1fc04a6680fc1b",
+      "registrationTokenHash": "3c5713556e975f1291debc1a496cd0d3a93d3b556eb4e71637612388f7a354b6",
+      "status": "pending",
+      "createdAt": "2026-12-12T15:49:43.681Z",
+      "expiresAt": 1797176983681
     }
   ]
 }
