@@ -10578,6 +10578,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T15:49:43.681Z",
       "expiresAt": 1797176983681
+    },
+    {
+      "id": "af523d13-c4c5-443f-a6c1-0fa6ace36cb8",
+      "firstName": "Cynthia",
+      "lastName": "Nwokogba",
+      "fullName": "Cynthia Nwokogba",
+      "email": "cynthianwokogba08@gmail.com",
+      "phone": "+23408060471059",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Amarachi",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$79af9fd92da25e87d041272d98f397b7$a2c7b6c6fff470ff76d568799957580263bf464a59726798e60dafe09b8948b00ab414974c8fff529d9826e35cb3a32691cc0eab766efca592acb5fa6014b58a",
+      "registrationTokenHash": "2bdfc1f1c5df58bed02e6cd65a2daa82e95f000cf1444bc2e7c74ad45c29466e",
+      "status": "pending",
+      "createdAt": "2026-12-12T16:23:58.798Z",
+      "expiresAt": 1797179038798
     }
   ]
 }
