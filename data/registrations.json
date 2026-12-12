@@ -9490,6 +9490,23 @@
       "paymentId": "mt_1797061361016_c0b87d376cd65a73",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T07:42:42.258Z"
+    },
+    {
+      "id": "def15f0e-b62d-4cf5-83cf-83ea2a9cc72f",
+      "firstName": "Hope",
+      "lastName": "Precious",
+      "fullName": "Hope Precious",
+      "email": "hopeprecious975@gmail.com",
+      "phone": "+23408128089160",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "preshy",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$e69e48b3a9bed66123fbced4e3bca6e3$50b7081fcb5ec25f1a73fff3694dd9473dfecb5a0b7715edc090dec868d0d23c3f3b8e36c071a1ac812a93694ec8996a52ddad810c02b9692d7888b7bcf98b11",
+      "registrationTokenHash": "8d760884f860e75686574fef640d45fd5e2d67a29efaeb759b317e3a9ef55bbc",
+      "status": "pending",
+      "createdAt": "2026-12-12T07:48:24.168Z",
+      "expiresAt": 1797148104168
     }
   ]
 }
