@@ -1619,6 +1619,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-11T15:35:26.323Z",
       "activatedAt": "2026-12-12T13:52:56.324Z"
+    },
+    {
+      "id": "mt_user_1797095394981_63e154f96eaf",
+      "firstName": "John",
+      "lastName": "Iheoma",
+      "fullName": "John Iheoma",
+      "name": "John Iheoma",
+      "email": "jj6155063@gmail.com",
+      "phone": "+23409130863703",
+      "username": "iheoma",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$17c4ec19f9b85e3f21d17a3d95b9fa7d$c3becd774582dc4f4efc7503c03ce6befd77d8393bd6c0e156b1699f0e50225e26c0d45ac3a07f681a851ad8c0ceb0d8c56df1e125f2352c8bbf948691ec9bfa",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797095329848_e222888b1e3c520d",
+      "referredBy": "netife",
+      "createdAt": "2026-12-12T17:08:38.835Z",
+      "activatedAt": "2026-12-12T17:09:54.981Z"
     }
   ]
 }
