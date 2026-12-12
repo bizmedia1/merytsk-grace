@@ -1539,6 +1539,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-12T08:26:01.570Z",
       "activatedAt": "2026-12-12T08:34:05.440Z"
+    },
+    {
+      "id": "mt_user_1797066820749_23e2c06149b8",
+      "firstName": "Bola",
+      "lastName": "Recheal",
+      "fullName": "Bola Recheal",
+      "name": "Bola Recheal",
+      "email": "bolarecheal6@gmail.com",
+      "phone": "+23408120772690",
+      "username": "Bolawa",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f34c081aed67b1a4fef3f796d72d869a$7fa694ea8b4d6ada197f907c533d2cad706186b2f9bf45f0ef8da07aadc0c38278fa46c9c56491cd014a859667aa371534ce944dd4e9e8f956e2171d98ab1864",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797066554276_50e5c17f2699739b",
+      "referredBy": "netife",
+      "createdAt": "2026-12-12T09:07:13.098Z",
+      "activatedAt": "2026-12-12T09:13:40.749Z"
     }
   ]
 }
