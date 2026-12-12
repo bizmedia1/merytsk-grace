@@ -9351,6 +9351,23 @@
       "paymentId": "mt_1797057014186_714039d8d1be5e7a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T06:30:15.086Z"
+    },
+    {
+      "id": "8d48c051-2837-4de7-8310-f53e0993075d",
+      "firstName": "Ibrahim",
+      "lastName": "Isah goro",
+      "fullName": "Ibrahim Isah goro",
+      "email": "ibrahimgoro43@gmail.com",
+      "phone": "+23408143992259",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gorolysis",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$03cb60a2ae2b2ebd47229993095d4567$c64d38b9122c64ddc277c2b332905f2e13b2d17013e65240fdbe82eb5dabaf2568f939577d795870d5acfa0c41e5ee4394882622b20885aa0bb9a3ba1533b81f",
+      "registrationTokenHash": "e69e521c05ba56dbd98ab053dfc1a73a885851c0a928a178a3f737542f8881a9",
+      "status": "pending",
+      "createdAt": "2026-12-12T06:43:25.970Z",
+      "expiresAt": 1797144205970
     }
   ]
 }
