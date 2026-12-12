@@ -14653,12 +14653,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "3729a47da67497a25cb294208bae39e77d8f9617da261c79d04e172628aaea8a",
       "activation": true,
       "createdAt": "2026-12-12T12:36:43.871Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-12T13:06:43.000Z"
+      "activationExpiresAt": "2026-12-12T13:06:43.000Z",
+      "supersededAt": "2026-12-12T13:24:20.173Z"
     },
     {
       "id": "mt_1797079409875_4338ae393d7c05d6",
@@ -14845,6 +14846,36 @@
       "createdAt": "2026-12-12T13:22:07.886Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-12T13:52:07.000Z"
+    },
+    {
+      "id": "mt_1797081858674_ba4eb04aa545ef46",
+      "registrationId": "c2967a49-31de-49d9-86d6-f76a97b30dd3",
+      "reference": "mt_1797081858674_5c0a4dbee4",
+      "customerName": "Itunuoluwa Akinsola",
+      "firstName": "Itunuoluwa",
+      "lastName": "Akinsola",
+      "email": "iamitunuoluwa1104@gmail.com",
+      "phone": "+23407088570272",
+      "username": "bluepea",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9c6ed1867fb9d31888ac651cfd9bcf55$c46174f676fadd753f20a6591876a484fafe59dfb67856b3456826d86731aefa4347e6beef20b215673c9edb9c4e9692abf29fe5ab82c59f38fbe343586fa9d9",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2188731365",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "f1c43eb43dc216a2ccae5d799c944b342764d64ebde557ce0438dd1808413885",
+      "activation": true,
+      "createdAt": "2026-12-12T13:24:20.173Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T13:54:19.000Z"
     }
   ]
 }
