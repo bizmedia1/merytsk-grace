@@ -9372,6 +9372,23 @@
       "paymentId": "mt_1797057846861_7b0600c0b5569f95",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T06:44:08.037Z"
+    },
+    {
+      "id": "587f756c-6792-4f13-bce2-0e55b6b77f53",
+      "firstName": "Fatimo",
+      "lastName": "Aduke",
+      "fullName": "Fatimo Aduke",
+      "email": "adukebaby76@gmail.com",
+      "phone": "+23409132390462",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "adukebaby",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$e862d867488985a97b67e6527405d61b$83323779bf99c7420ed82e7071b8311d1a1db294ddd08f7a8d5dfa75a34f265c5a80600ce39b0c60483ffd6fd1709963c4870795000cb6855f2c99fc4a04ab30",
+      "registrationTokenHash": "778ed24a4c26ff6df900907e16bc2f3ba2608be2d1128775a84028901b38166f",
+      "status": "pending",
+      "createdAt": "2026-12-12T06:46:40.955Z",
+      "expiresAt": 1797144400955
     }
   ]
 }
