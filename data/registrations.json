@@ -10042,6 +10042,23 @@
       "paymentId": "mt_1797077757242_ec558d9019320c53",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T12:16:04.673Z"
+    },
+    {
+      "id": "d24094b1-0190-4840-af57-2d3e3d96650d",
+      "firstName": "Shade",
+      "lastName": "Nasirdeen",
+      "fullName": "Shade Nasirdeen",
+      "email": "folashadenasirdeen58@gmail.com",
+      "phone": "+23407079209485",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "tryandsee",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$06513bea81e28434aa4add8ff988b6f0$240a43337ad06c9fbfca3af42b13428d119e109e17b123d3e6b855ef7cf4db56ca118f4ca0868029502db5560aeb20785bd8163e83b8a47269a2b070b1a14bc0",
+      "registrationTokenHash": "6cdafa31860a2a88ecff147c9ccd5f50186157bb46fe4d54401f7c7f0bc88d68",
+      "status": "pending",
+      "createdAt": "2026-12-12T12:16:54.335Z",
+      "expiresAt": 1797164214335
     }
   ]
 }
