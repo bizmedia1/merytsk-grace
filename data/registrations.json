@@ -10021,6 +10021,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T12:08:31.952Z",
       "expiresAt": 1797163711952
+    },
+    {
+      "id": "8fbf4261-94f2-4d07-abe7-75d6907d6489",
+      "firstName": "Innocent",
+      "lastName": "Blessing",
+      "fullName": "Innocent Blessing",
+      "email": "innoblessing2022@gmail.com",
+      "phone": "+23409039551973",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "cindy23",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$9a80220f92d6fc8fb92b8f5c201b14a8$16584fef083b1d560673166f090f5454bfd6350c5a753f86649022b831a3cc3a128ad03450c3b3290d44b14a260a238917cc1889abf78b3451dce761b22bf58d",
+      "registrationTokenHash": "6fcd18e8f110f873eb9915efe02c92806e8297f447d2648bbb5f810f7b301b88",
+      "status": "pending",
+      "createdAt": "2026-12-12T12:15:02.749Z",
+      "expiresAt": 1797164102749
     }
   ]
 }
