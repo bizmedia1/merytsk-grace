@@ -10323,9 +10323,13 @@
       "referredBy": "netife",
       "passwordHash": "scrypt$32261141b56788c71878ecfb96ab94f4$b1af4ddba6f9630be62c4de3c853cabef51abf239215868023e1d441d1b669afc7216aff73aafe516f1ea4b3b8786c740db1d0a0abfdd141ff943623ec80c421",
       "registrationTokenHash": "ca225176440a5fa46a76e52906dc9fc8a1d22bbc2589b0925c187ad0ee18ea11",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-12T13:33:47.654Z",
-      "expiresAt": 1797168827654
+      "expiresAt": 1797168827654,
+      "selectedPackage": "creator",
+      "paymentId": "mt_1797082455482_7695c234efb0c7d1",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-12T13:34:16.526Z"
     },
     {
       "id": "6ce3ce57-402b-4c4c-a986-c8e71ac44d00",
