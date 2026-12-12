@@ -10326,6 +10326,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T13:33:47.654Z",
       "expiresAt": 1797168827654
+    },
+    {
+      "id": "6ce3ce57-402b-4c4c-a986-c8e71ac44d00",
+      "firstName": "Oluwafemi",
+      "lastName": "Esther",
+      "fullName": "Oluwafemi Esther",
+      "email": "oluwafemiesther104@gmail.com",
+      "phone": "+23407061169188",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "sunmisola2",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$b90ac47dfc0c6f02a1831172e91e8852$83d23dce97f76f791576f113cb29bf5bc3d11461355ce60812a3cb4b777e16758837003a334066d8b08d53be04a59dc2879728f81bea57b855279f757cfb2c2d",
+      "registrationTokenHash": "2a3f184d4323cd8afe0de3636c8188e4badae5a8f80bf57a85cff18893df7ec1",
+      "status": "pending",
+      "createdAt": "2026-12-12T13:34:08.880Z",
+      "expiresAt": 1797168848880
     }
   ]
 }
