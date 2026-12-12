@@ -10169,6 +10169,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T12:48:09.964Z",
       "expiresAt": 1797166089964
+    },
+    {
+      "id": "507d4c79-451f-489b-991a-474ea84edf7f",
+      "firstName": "Faustina",
+      "lastName": "Ciara",
+      "fullName": "Faustina Ciara",
+      "email": "olyreal3@gmail.com",
+      "phone": "+23409064585225",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Faustina01",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$7ddac9f0524553fbdded56f285b46708$245df5f54c6b47ad5bd027076e220f3dfc9faf7c7fd99c75928e927ae447a53268207b7de8d3d173d8d2fc1dc8b3740fc3b9f25a950c069045ea09d642bb0f92",
+      "registrationTokenHash": "1de61868d9241b64f810cd042545fd24a60b025b11a0705fd0c4571b3f1706be",
+      "status": "pending",
+      "createdAt": "2026-12-12T12:48:16.636Z",
+      "expiresAt": 1797166096636
     }
   ]
 }
