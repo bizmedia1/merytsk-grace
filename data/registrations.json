@@ -10368,6 +10368,23 @@
       "paymentId": "mt_1797082847048_562778116413397f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T13:40:48.332Z"
+    },
+    {
+      "id": "a02a94dd-3195-4e6b-a407-20538cbe3baf",
+      "firstName": "Joy",
+      "lastName": "Musa",
+      "fullName": "Joy Musa",
+      "email": "midwifejm@icloud.com",
+      "phone": "+23407070180558",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Joymusa",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$db279b6cefd2574cbdb496e41c6e6884$9df347b1c2dc8a82f59accdbd1ee75cb15251b4aa9a9ef5f2633e7605bec72dad961c0dd8b843b4051ae48ea4321a84bdd2b0b4a53d1e6a92d3790e8f65c884d",
+      "registrationTokenHash": "56dd9577f0e1b6f5613a4fd3ed308797edc5209282475d51c41edacc39815cb6",
+      "status": "pending",
+      "createdAt": "2026-12-12T13:45:27.333Z",
+      "expiresAt": 1797169527333
     }
   ]
 }
