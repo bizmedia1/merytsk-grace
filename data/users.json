@@ -1579,6 +1579,26 @@
       "referredBy": "Queen01",
       "createdAt": "2026-12-11T19:32:27.666Z",
       "activatedAt": "2026-12-12T12:33:59.723Z"
+    },
+    {
+      "id": "mt_user_1797081804812_dc0389fd4f31",
+      "firstName": "Victoria",
+      "lastName": "Ella",
+      "fullName": "Victoria Ella",
+      "name": "Victoria Ella",
+      "email": "victoriaebere165@gmail.com",
+      "phone": "+23409072682892",
+      "username": "vickyella",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$03ed9ccd025feaca991165718bf7786d$ddd75ba84cd2e6b7fee8759fdb0da690a50902a3f1ed1dac8ae175d82aedee6a2fa375232887b53d2c68858a4c132824b4701b2ba187797d214348bac28e08c3",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797081539433_a521f93235b1d10a",
+      "referredBy": "Queen01",
+      "createdAt": "2026-12-12T13:17:41.223Z",
+      "activatedAt": "2026-12-12T13:23:24.812Z"
     }
   ]
 }
