@@ -10481,6 +10481,23 @@
       "paymentId": "mt_1797086585087_0024cff261377f33",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T14:43:06.706Z"
+    },
+    {
+      "id": "0b103c3f-b1d4-4aaf-8852-d461d92f966b",
+      "firstName": "Temitope",
+      "lastName": "Baruwa",
+      "fullName": "Temitope Baruwa",
+      "email": "baruwatemitope97@gmail.com",
+      "phone": "+23407033166286",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Temi111",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$adf4595c5ad71dbf4bd8b30fcc58b4a1$68e4fb3cedcdaf7c58ea94b9cee61c31cd6948838bbb7c028bd7a5e524924702ccde07f5b8b5d3d09cb39ea728bd8ae1ea745bb4ed784fa1063619d6cb8f3626",
+      "registrationTokenHash": "fd38ae189ea75fa565c40474b146c4a3ce8c413b998cad20b2cea427a6f3cea5",
+      "status": "pending",
+      "createdAt": "2026-12-12T14:59:31.606Z",
+      "expiresAt": 1797173971606
     }
   ]
 }
