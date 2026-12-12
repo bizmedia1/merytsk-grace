@@ -9764,6 +9764,23 @@
       "paymentId": "mt_1797067920494_e5f9bb7f51e98361",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T09:32:01.984Z"
+    },
+    {
+      "id": "831502d3-ff4d-49f9-ab18-b79200d3fe3d",
+      "firstName": "Mariam",
+      "lastName": "Adesewa",
+      "fullName": "Mariam Adesewa",
+      "email": "mariamadesewa44@gmail.com",
+      "phone": "+23409070334031",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mariam23",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$cffb0289399a6801af287b00081d756f$20e311eb878dda07710fd3320290ffa6590807ad992ed0aaecb605781f625c25ffccd45b9367369d5adfce91c1864873f39e1d75620a5fc5a23a0b3607f068c3",
+      "registrationTokenHash": "48148654a8a1788941abfe100891238dfe46431eb0a1b0a392787b1ce3689764",
+      "status": "pending",
+      "createdAt": "2026-12-12T09:47:32.919Z",
+      "expiresAt": 1797155252919
     }
   ]
 }
