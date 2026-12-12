@@ -9666,6 +9666,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T08:50:06.063Z",
       "expiresAt": 1797151806063
+    },
+    {
+      "id": "786acfd6-837d-4e8d-82c5-4180c710312f",
+      "firstName": "Michael",
+      "lastName": "Edet",
+      "fullName": "Michael Edet",
+      "email": "ziglofentltd@gmail.com",
+      "phone": "+23423480325596",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mikegold27",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$ea166860083329608491094e5991e5f3$7a526215786444f0224eb84c060fbece95308a818c7f3d2626b3f828c45b76f26e346859002da3ff0f0dcb458c0e9878a12d111804cb35551142737e48552078",
+      "registrationTokenHash": "e679b9e751bf98eab6dbf315ed5c08711f024bba5ab1f6351e4ead7319ec9e73",
+      "status": "pending",
+      "createdAt": "2026-12-12T08:55:03.653Z",
+      "expiresAt": 1797152103653
     }
   ]
 }
