@@ -9568,6 +9568,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T08:17:57.443Z",
       "expiresAt": 1797149877443
+    },
+    {
+      "id": "ebab5362-56af-4560-99ea-eb6f1a4b2223",
+      "firstName": "Miracle",
+      "lastName": "Godwin",
+      "fullName": "Miracle Godwin",
+      "email": "miraclegodwin743@gmail.com",
+      "phone": "+23408077022256",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mimi",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$480ce8cc020bc95f0a3ce7e2a71f28ee$a66a8451f2e1f888dfd39f57390318714ca2729ebd6cd3b59964a2bcf3e57663f4d2ff41c79e5341217e50f6ff53e68214e652fea5fb22b6df1f49f3724d974a",
+      "registrationTokenHash": "fa989581baff3880b1510e39577ed14760ef44f05253deb3dee6ee3e5e392248",
+      "status": "pending",
+      "createdAt": "2026-12-12T08:22:42.472Z",
+      "expiresAt": 1797150162472
     }
   ]
 }
