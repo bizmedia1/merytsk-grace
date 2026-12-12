@@ -1499,6 +1499,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-12T07:49:45.184Z",
       "activatedAt": "2026-12-12T07:56:50.685Z"
+    },
+    {
+      "id": "mt_user_1797063548453_196b3dd9caea",
+      "firstName": "Priscillah",
+      "lastName": "Adeniyi",
+      "fullName": "Priscillah Adeniyi",
+      "name": "Priscillah Adeniyi",
+      "email": "priscillahadeniyi@gmail.com",
+      "phone": "+23408054451410",
+      "username": "Adeotan",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$bde25725a2b0bc63353d39735164f8f1$a8d9d85c8886b39f784925e4abc4bfffd8e10994de41b8ab573cf3d522db0535cec70d583ca602f4e1550aed3f47a57ee67762e8b7ad1d0bcd67971df71909c1",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797063472607_45a6b8fe35578cb6",
+      "referredBy": "netife",
+      "createdAt": "2026-12-12T08:05:32.168Z",
+      "activatedAt": "2026-12-12T08:19:08.453Z"
     }
   ]
 }
