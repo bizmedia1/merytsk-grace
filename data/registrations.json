@@ -9781,6 +9781,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T09:47:32.919Z",
       "expiresAt": 1797155252919
+    },
+    {
+      "id": "dd547c3f-17be-4621-83c1-d300f9dac4d9",
+      "firstName": "Ajao",
+      "lastName": "Blessing",
+      "fullName": "Ajao Blessing",
+      "email": "ajaoblessing123@gmail.com",
+      "phone": "+23408136625252",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ajaostay12",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$c387ec19d4ae2847b14dae3ee16d32cb$2049600a3247273d8efbcca51d6c9ae931dac0c2e492c2121de7d7dc55fb4f572ce868fa522b14fbf1fb81ddd1096cc9d42464dae24b8da431fa58bfc0b83532",
+      "registrationTokenHash": "013258203ae7975460ab12ba1402184f33df40f0c37522e262a08b57d25a9a00",
+      "status": "pending",
+      "createdAt": "2026-12-12T10:00:58.554Z",
+      "expiresAt": 1797156058554
     }
   ]
 }
