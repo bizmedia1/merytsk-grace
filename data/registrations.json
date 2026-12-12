@@ -10638,6 +10638,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T17:08:51.067Z",
       "activatedAt": "2026-12-12T17:09:54.981Z"
+    },
+    {
+      "id": "b251ac2a-5814-4508-9545-8e1eef53460b",
+      "firstName": "David",
+      "lastName": "Joy",
+      "fullName": "David Joy",
+      "email": "joy732105@gmail.com",
+      "phone": "+23408022680372",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "joy",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$7ae6f757cab39981106cb85f42ed083b$2bec478ca4eef09ac89e1a9b37cf0ec73d0f0f5c2c0339b2ce3e468c53b9a895f21ac3f42a1ba4c44a535bd139e3fa3375fc4cca7aa9761e374c7b9b4339e3ff",
+      "registrationTokenHash": "eadcfbe7b460e5228e2ae48bcdc8e2397e91d3f07cdf6b3d5d0d13e1a030e2dc",
+      "status": "pending",
+      "createdAt": "2026-12-12T17:27:27.612Z",
+      "expiresAt": 1797182847612
     }
   ]
 }
