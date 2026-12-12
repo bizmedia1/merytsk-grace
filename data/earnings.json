@@ -1961,10 +1961,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-11T16:33:46.010Z"
+        },
+        {
+          "id": "earn_upload_1797060257881_nni500amau",
+          "reference": "upload_2026-12-12_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-12T07:24:18.897Z"
         }
       ],
-      "total": 5370,
-      "updatedAt": "2026-12-11T16:33:46.010Z"
+      "total": 6460,
+      "updatedAt": "2026-12-12T07:24:18.897Z"
     },
     "mt_user_1797003950650_04a6101cb39e": {
       "transactions": [
