@@ -9309,6 +9309,23 @@
       "paymentId": "mt_1797056811373_71f2e82ad780f9aa",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T06:26:53.004Z"
+    },
+    {
+      "id": "e08be33a-5f10-4cba-86c1-a969fd709a94",
+      "firstName": "Ajayi",
+      "lastName": "Happy",
+      "fullName": "Ajayi Happy",
+      "email": "ajayihpp@gmail.com",
+      "phone": "+23409054260201",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Pretty",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$942de4cce68d3258dcdfb6b3bf0cd46b$2a3cae2ddc53aeb75bc3dd0694df36c1c2849e0d13a88e5c85427cc651183ed62b92ca7f6c56534c19f7b6e01e59b0ec24dabb8531e6f3592956e366a0a777f0",
+      "registrationTokenHash": "12ebd267a1103e734ac4f6c4bfe1df4d8e10b64f3ad75277df329ba2cb2b6bac",
+      "status": "pending",
+      "createdAt": "2026-12-12T06:27:15.130Z",
+      "expiresAt": 1797143235130
     }
   ]
 }
