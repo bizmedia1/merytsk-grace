@@ -9962,6 +9962,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T12:04:56.262Z",
       "expiresAt": 1797163496262
+    },
+    {
+      "id": "5676b2ce-b8c7-44ca-9680-6876d8488724",
+      "firstName": "Shade",
+      "lastName": "Nasirdeen",
+      "fullName": "Shade Nasirdeen",
+      "email": "folashadeganiyat@gmail.com",
+      "phone": "+23407079209485",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "tryandsee",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$0d13cf60fdb4cb16b92b592ab4c153b0$cea3111f3742331d8ae9fc73a66a9d59d378490958ab02dde354789c5ae959eb634e32dd284fbab297f1fee407b22bd0421063b0fd3f147f9db0b1ff1c6bf3d3",
+      "registrationTokenHash": "538233a1670ff3ee3156bd8eafdb8d1662c8ec8288821dce58c9f68e93f9c2cc",
+      "status": "pending",
+      "createdAt": "2026-12-12T12:05:54.324Z",
+      "expiresAt": 1797163554324
     }
   ]
 }
