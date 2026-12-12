@@ -9094,6 +9094,23 @@
       "paymentId": "mt_1797036114170_aa58818da844e9cf",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T00:41:55.261Z"
+    },
+    {
+      "id": "6d64c9ce-b39c-440b-a37e-4caff4e1a64d",
+      "firstName": "Joy",
+      "lastName": "Ogunmodede",
+      "fullName": "Joy Ogunmodede",
+      "email": "ogunmodedejoy27@gmail.com",
+      "phone": "+23470427549242",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Olajumoke",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$0d68bc455a7c1ba081621f890e1ba475$971cbb37ad92e8ab4707f74d6aae095f9a980e1938f15b6253fc2535c78896454e66c16710e0bda97f625f7c6729040270f6182694053c09b3fca94af7fc1eb0",
+      "registrationTokenHash": "7735e2f9ce94e18c911297ebabfa302caae91c01913e8eb5cae664c40192b4c8",
+      "status": "pending",
+      "createdAt": "2026-12-12T03:30:21.537Z",
+      "expiresAt": 1797132621537
     }
   ]
 }
