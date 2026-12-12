@@ -14190,12 +14190,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1510000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "a584f7553b02357cdacabaf271ec4e30112b3f6279e11c11ac52e919b4da360c",
       "activation": true,
       "createdAt": "2026-12-12T12:06:33.576Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-12T12:36:33.000Z"
+      "activationExpiresAt": "2026-12-12T12:36:33.000Z",
+      "supersededAt": "2026-12-12T12:07:24.611Z"
     },
     {
       "id": "mt_1797077200230_ef8791b90a87b3a2",
@@ -14226,6 +14227,36 @@
       "createdAt": "2026-12-12T12:06:41.832Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-12T12:36:41.000Z"
+    },
+    {
+      "id": "mt_1797077241818_d89ea79f54f7e834",
+      "registrationId": "fd3a3def-253c-4ee5-bba0-94187afc2500",
+      "reference": "mt_1797077241818_330f255f7a",
+      "customerName": "Favour Maxwell",
+      "firstName": "Favour",
+      "lastName": "Maxwell",
+      "email": "favourmax895@gmail.com",
+      "phone": "+23409127442343",
+      "username": "bubblebill",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f9d64d33b2a1fb1a324406f65e79c752$fc88b52eb2272b6e6fb528f5ffed0adfe022112a6cb8731ee0e2508f67e9185c71c0bd9c82e52829783743ab3d3900a6953f1cea8cef78ba6f85091ea72c3b18",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2295655686",
+      "accountName": "BAY SERVICES",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "2bcdf2216199ca23dfb17898033684c8566fe53d6d055ff3e5b16fd673d85296",
+      "activation": true,
+      "createdAt": "2026-12-12T12:07:24.611Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T12:37:22.000Z"
     }
   ]
 }
