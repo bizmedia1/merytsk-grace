@@ -9208,6 +9208,23 @@
       "paymentId": "mt_1797053110397_4a77904f4a643a7b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T05:25:12.396Z"
+    },
+    {
+      "id": "6b627b8d-9a66-474b-bdd0-2cbfae2da3b1",
+      "firstName": "Martin",
+      "lastName": "Zino",
+      "fullName": "Martin Zino",
+      "email": "martinzino238@gmail.com",
+      "phone": "+23407075454311",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "martinzino",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$f4d09c43f59bb9de46f7755d95c77927$c17d42fa26db3a646217f47bd4517174a28155315376b9491e636bb3867e546600954e428085bfbb5d0b716d4cdbc8d4420a07e75f92a627e4b9aac43b5db932",
+      "registrationTokenHash": "1352111af53c9be7e3a9bb06618d4d40761bdfbc439e75d23ad069cd8bc244d4",
+      "status": "pending",
+      "createdAt": "2026-12-12T05:34:07.892Z",
+      "expiresAt": 1797140047892
     }
   ]
 }
