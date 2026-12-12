@@ -9726,6 +9726,23 @@
       "paymentId": "mt_1797066526642_ac0d9b21d33b196b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T09:08:48.001Z"
+    },
+    {
+      "id": "7f296945-3aab-4357-add9-fb16a57a5c40",
+      "firstName": "Joseph",
+      "lastName": "Nwite",
+      "fullName": "Joseph Nwite",
+      "email": "josephbwite99@gmail.com",
+      "phone": "+23407076270998",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "nwite99",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$17febda2cf114a467349e8b596683633$34c9393ec416d4249dfa95efa6bb7ee590709eba8906018e248da883fa8cd6c166245cdb2e30bd37e2742947e29291c56d8f00896bc05e28fb542c152736f68f",
+      "registrationTokenHash": "7e5929c904fa6667a7002384f79f586052bb081da5d84d5256fe156a38ef53e0",
+      "status": "pending",
+      "createdAt": "2026-12-12T09:19:42.870Z",
+      "expiresAt": 1797153582870
     }
   ]
 }
