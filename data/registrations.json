@@ -9431,6 +9431,23 @@
       "paymentId": "mt_1797060009673_33154f8d9053f7ce",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T07:20:11.239Z"
+    },
+    {
+      "id": "1b61c79a-12c3-42a7-81c4-b4eabd4744bb",
+      "firstName": "Adamu",
+      "lastName": "Attahiru",
+      "fullName": "Adamu Attahiru",
+      "email": "attahiruadamu360@gmail.com",
+      "phone": "+23407055664016",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "adamu",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$fdd00acc167234082611e65d3461939a$3b23887e9513d1929b0e258a6521b157d4b321f1448e8c934e7e86778c4710f5211555b572c2d8a32459a9b0e8364ea91a017e32c030a6a89dda8a774660cd56",
+      "registrationTokenHash": "118eac8ec21ce6203b4569d4e8ce764dcfeb7484623fa8635a3307e671e327ff",
+      "status": "pending",
+      "createdAt": "2026-12-12T07:23:02.040Z",
+      "expiresAt": 1797146582040
     }
   ]
 }
