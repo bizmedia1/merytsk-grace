@@ -10228,6 +10228,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T12:54:58.613Z",
       "expiresAt": 1797166498613
+    },
+    {
+      "id": "2086a708-5983-4cb9-b8b2-ec19ac2b7606",
+      "firstName": "Parker",
+      "lastName": "Allen",
+      "fullName": "Parker Allen",
+      "email": "parker.allen85@mx-mailsrv.com",
+      "phone": "+23460423987654",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "parkeralle",
+      "referredBy": "",
+      "passwordHash": "scrypt$d7223d31a5558aa42aba40180ba360f8$5993265939fd9827164a7df8169bb5676912468f1c5d35c3cc2b7707c1ab3fab4b8b902c36ad53a423832c6858cae45cb70aac28954e446a504943b93757be7b",
+      "registrationTokenHash": "994767e7cee50dff3a63d0d451d89b69394b947ba16ff800edb3a7ed4e61f61b",
+      "status": "pending",
+      "createdAt": "2026-12-12T13:05:58.995Z",
+      "expiresAt": 1797167158995
     }
   ]
 }
