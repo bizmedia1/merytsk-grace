@@ -9886,6 +9886,23 @@
       "paymentId": "mt_1797074570387_4b4a2f7802f2666c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T11:22:52.306Z"
+    },
+    {
+      "id": "db93047f-4a69-45d1-9b39-442a0b0e90a6",
+      "firstName": "Peace",
+      "lastName": "Godwin",
+      "fullName": "Peace Godwin",
+      "email": "godwynegraphics235@gmail.com",
+      "phone": "+23408166170038",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Godwyne",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$90f24919b3ce6f72bc1d311aacdde8de$c7d1a6efd1c6542ac7082850cc766de6d6bb67d6ee4e1e11caa13cb63c35b1f135de3c33620a282f9b681874384c22b7b82c87e583a3bd277f676b7019711de0",
+      "registrationTokenHash": "bc2633eee49b9a2d7bdf98910d7a09ba807958036cbbcf01d5dca828cccf7e75",
+      "status": "pending",
+      "createdAt": "2026-12-12T11:45:34.823Z",
+      "expiresAt": 1797162334823
     }
   ]
 }
