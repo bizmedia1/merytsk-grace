@@ -9330,6 +9330,23 @@
       "paymentId": "mt_1797056902273_092132d2076c2d26",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T06:28:23.675Z"
+    },
+    {
+      "id": "64b441d2-515f-4859-aace-0fa17e2e688f",
+      "firstName": "Olamide",
+      "lastName": "Oluwanifemi",
+      "fullName": "Olamide Oluwanifemi",
+      "email": "olamideoluwadarasimi295@gmail.com",
+      "phone": "+23407041249247",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mama",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$4755f6c1864b933b086decb7f88c95d5$69f250d2002200d9249cbefbe14c9ab2777a752887be5dc42c157ea5de18a4ac8892619fb544034fe478225087cd343c7e3264b39b3fa10d15392138f0565c58",
+      "registrationTokenHash": "f26e40802c55f6235d0342e0249ed21936792c91b7b9ef24e61d13d27994adab",
+      "status": "pending",
+      "createdAt": "2026-12-12T06:29:20.231Z",
+      "expiresAt": 1797143360231
     }
   ]
 }
