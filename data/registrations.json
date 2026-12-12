@@ -9983,6 +9983,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T12:05:54.324Z",
       "expiresAt": 1797163554324
+    },
+    {
+      "id": "432771b0-98ae-4854-9aff-5f3b6439fc00",
+      "firstName": "Ola",
+      "lastName": "Mide",
+      "fullName": "Ola Mide",
+      "email": "mujidateniola319@gmail.com",
+      "phone": "+23407040300424",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "202310Me",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$d32844ab5a6e0d297cf6d70ae6ebffd8$147511f607e49fd1c5a7c5e835e6cb64407b55667bde33b60a07e84c0bf4b9cc0511f17199cb8bb37e0c9f2ce088facdd55b189dce8dc9fa4aaef176e80b311c",
+      "registrationTokenHash": "90569d085ff2b7357f72a1edb60c0479eb0b1c9696a4b7a8f7d206f344673170",
+      "status": "pending",
+      "createdAt": "2026-12-12T12:06:31.668Z",
+      "expiresAt": 1797163591668
     }
   ]
 }
