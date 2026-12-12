@@ -9271,6 +9271,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T06:22:20.776Z",
       "expiresAt": 1797142940776
+    },
+    {
+      "id": "78b0a84b-6b1d-49d9-aec5-9dd0dae22cee",
+      "firstName": "Nifemi",
+      "lastName": "Coded",
+      "fullName": "Nifemi Coded",
+      "email": "temitope@gmail.com",
+      "phone": "+23408081325876",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nife",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$094484f4f1873ede33127c1ec898085c$c9a18aa381c755c04be24b6886e7e2c6938e1c9327db7028f34858c922a8b8fd5864f91b1b91f16dc49647ef5dcd2a25ef1f016a04d79ebe13b44cbba289a476",
+      "registrationTokenHash": "a852d5938247128d0ff598050f709862bfc7c6bf5b29f00ee9c2a722d5beb74e",
+      "status": "pending",
+      "createdAt": "2026-12-12T06:23:47.554Z",
+      "expiresAt": 1797143027554
     }
   ]
 }
