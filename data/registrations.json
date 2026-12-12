@@ -9132,6 +9132,23 @@
       "paymentId": "mt_1797046486038_3b142be7adcb420a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T03:34:47.207Z"
+    },
+    {
+      "id": "f935a829-c4b8-4fcc-a3aa-3acf3530bd1f",
+      "firstName": "Miracle",
+      "lastName": "Chukwu",
+      "fullName": "Miracle Chukwu",
+      "email": "miraclechuks377@gmail.com",
+      "phone": "+23407054998013",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "miracle57",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$8e264bc4284da3f3908cbbea77da834c$d50f363e8c21342345d79b1b3d433958224d0b9dc1c686f74175b6d335b0639b582e7e7074093572ac50d5ac6eb8ae9291d39329abdbb9c5a7650901f87563c0",
+      "registrationTokenHash": "8995a9e1b9e76087b0239c19f1a429b77c6eb44014be4d4d6412c9991297d977",
+      "status": "pending",
+      "createdAt": "2026-12-12T03:52:30.293Z",
+      "expiresAt": 1797133950293
     }
   ]
 }
