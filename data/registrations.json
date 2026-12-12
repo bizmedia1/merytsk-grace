@@ -9410,6 +9410,23 @@
       "paymentId": "mt_1797058242032_272856e26f3567c1",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T06:50:43.296Z"
+    },
+    {
+      "id": "d5b694d3-490c-4c78-9e18-78e08aca4e79",
+      "firstName": "Grace",
+      "lastName": "Anika",
+      "fullName": "Grace Anika",
+      "email": "ekhoyeesohe@icloud.com",
+      "phone": "+23408160402168",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "SBG",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$0e068b35a53cef517f557382931df7ea$e328d0819e0e4dda95f2ad5773845452b6489df61c3f52f2461b5f0cd51ed1e7c57750534b2657955fada3f7f5b897dd0b1f201f855a1a11bc572bd17e9f98cc",
+      "registrationTokenHash": "6309f64279ea050e4b72c4832266dcf2917052f29593ec7e7aaef24fb39223e4",
+      "status": "pending",
+      "createdAt": "2026-12-12T07:19:47.369Z",
+      "expiresAt": 1797146387369
     }
   ]
 }
