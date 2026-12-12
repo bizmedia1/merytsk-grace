@@ -10502,6 +10502,23 @@
       "paymentId": "mt_1797087707061_43936b27889fedf4",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T15:01:48.134Z"
+    },
+    {
+      "id": "a02b18c4-1517-47c3-916d-436462338000",
+      "firstName": "Liberty",
+      "lastName": "Elvys",
+      "fullName": "Liberty Elvys",
+      "email": "libbyville2@gmail.com",
+      "phone": "+23408038468338",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Libbyville",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$3bf9cfa17872abf1d6466b5237e19c8f$899418b00311743dad866e5d3fc760152fb81f6e881d224296e941a4ccd4142fdbf7e7e0500b1ee400e591fb07fd3eb5f94afd9c5852b42509401c5712606b39",
+      "registrationTokenHash": "1d8ab8f1baaf145555b6f7e33927d7ebf7799158a7b7108c8b6d106efc4da1c3",
+      "status": "pending",
+      "createdAt": "2026-12-12T15:11:55.215Z",
+      "expiresAt": 1797174715215
     }
   ]
 }
