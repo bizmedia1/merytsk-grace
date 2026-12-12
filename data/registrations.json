@@ -9606,6 +9606,23 @@
       "paymentId": "mt_1797063848326_c20828cddda44a22",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T08:24:09.838Z"
+    },
+    {
+      "id": "975b6e3f-d3a8-43fc-b688-22497f2f575b",
+      "firstName": "ADEPOJU",
+      "lastName": "MARY",
+      "fullName": "ADEPOJU MARY",
+      "email": "madepoju163@gmail.com",
+      "phone": "+23409061295378",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mary07",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$ba103fe0a53c37bcf106672392e3f911$2d8503125095cdc5094f1c25945855610bfd53b49a7d98c8e42a231565ae1040402190785179cb2796bcaf5d2ebfcb68f092d2b8b78e54b53dbbd40447f04c41",
+      "registrationTokenHash": "46cf14a9379ecf45ce3b7350961c4225837319ddc270e4db755644ab7fa19308",
+      "status": "pending",
+      "createdAt": "2026-12-12T08:26:01.570Z",
+      "expiresAt": 1797150361570
     }
   ]
 }
