@@ -10326,10 +10326,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-12T13:33:47.654Z",
       "expiresAt": 1797168827654,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1797082455482_7695c234efb0c7d1",
+      "selectedPackage": "master",
+      "paymentId": "mt_1797082473641_4e55a7644875efb7",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-12T13:34:16.526Z"
+      "updatedAt": "2026-12-12T13:34:34.503Z"
     },
     {
       "id": "6ce3ce57-402b-4c4c-a986-c8e71ac44d00",
