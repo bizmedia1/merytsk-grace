@@ -9903,6 +9903,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T11:45:34.823Z",
       "expiresAt": 1797162334823
+    },
+    {
+      "id": "458d0fd9-4bc1-406a-aa9c-768260f50440",
+      "firstName": "Miracle",
+      "lastName": "Ogbeche",
+      "fullName": "Miracle Ogbeche",
+      "email": "mirababy481@gmail.com",
+      "phone": "+23409035235872",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ogbech241",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$8b6eda7c8ac26d08300c6599c5275a35$346906121e7ef1a8d53b7f0e2cd45228335ad1067e4d886376dff84c74ecdcd3d05b7506aadd0b3e75df0629be027c262377f2f0e16fdb56a2bfb219345c96ce",
+      "registrationTokenHash": "6c885e5bea16a04fcfdae33ae8e806e1cd11c5e6bc48d9c055549357a916c764",
+      "status": "pending",
+      "createdAt": "2026-12-12T11:45:40.114Z",
+      "expiresAt": 1797162340114
     }
   ]
 }
