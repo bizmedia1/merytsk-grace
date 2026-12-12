@@ -9507,6 +9507,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T07:48:24.168Z",
       "expiresAt": 1797148104168
+    },
+    {
+      "id": "009a206f-18ff-4ec4-b42c-225277a02a2a",
+      "firstName": "Ugwu",
+      "lastName": "Blessing",
+      "fullName": "Ugwu Blessing",
+      "email": "osazeeblessing54@gmail.com",
+      "phone": "+23408139130449",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "blessing",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$abdcc9bf996c21721aa08f232cdc3ca3$190e44e8a199a15bc7c2a4419c1f05222525e30ca97d1a95e881b47501bf8b3051ec5147aa2d6cc30455cac9c2bc203ebb333251c0a5a2d63e3ae389d716cadb",
+      "registrationTokenHash": "9fb838ea0857f574fa866b6ad300ac9491e418ebce51c01cc6531354898d6720",
+      "status": "pending",
+      "createdAt": "2026-12-12T07:49:45.184Z",
+      "expiresAt": 1797148185184
     }
   ]
 }
