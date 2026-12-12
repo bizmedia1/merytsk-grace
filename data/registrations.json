@@ -9823,6 +9823,23 @@
       "paymentId": "mt_1797071135418_25957f625540df69",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T10:25:36.520Z"
+    },
+    {
+      "id": "9953cf22-64e5-489c-a9f2-4a70b5fe5c7d",
+      "firstName": "Sarah",
+      "lastName": "Nice",
+      "fullName": "Sarah Nice",
+      "email": "saraoke200@gmail.com",
+      "phone": "+23408035563498",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "snice",
+      "referredBy": "netife",
+      "passwordHash": "scrypt$ff718d36810d289929881bde74444380$419061a9a40a79ce3f5cbf66e21daf4cdf817a3cac68466629d50ef7a467e776afc79d5122a4f2183d82df93d563153b1aed654631db2c187bdc4e0f3896535f",
+      "registrationTokenHash": "482badc66945c5cad8ba93d8c556133333213f5f7a510a082b4f6461f0a8c154",
+      "status": "pending",
+      "createdAt": "2026-12-12T10:32:59.962Z",
+      "expiresAt": 1797157979962
     }
   ]
 }
