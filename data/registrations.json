@@ -9920,6 +9920,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T11:45:40.114Z",
       "expiresAt": 1797162340114
+    },
+    {
+      "id": "a3a978e8-9837-45e1-874a-1d9d890cd2e1",
+      "firstName": "Rahina",
+      "lastName": "Ali",
+      "fullName": "Rahina Ali",
+      "email": "rahinaa817@gmail.com",
+      "phone": "+23409014361543",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "rahina44",
+      "referredBy": "Queen01",
+      "passwordHash": "scrypt$fc14e247f52585dfb9bd88d346259ffe$1215311f6e0b164ae369cae127a5fddfdc29d2e78e860e1f2a28f034cb3f4c9693ac93923f26e7c1bba95c5563f4afef1ab7d6711496688baf07e4ef363e41fc",
+      "registrationTokenHash": "adeaf988986083efdc36342b2c24886fe84dc117d8592e7cd4c77791be914150",
+      "status": "pending",
+      "createdAt": "2026-12-12T11:46:03.191Z",
+      "expiresAt": 1797162363191
     }
   ]
 }
