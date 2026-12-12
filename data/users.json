@@ -1519,6 +1519,26 @@
       "referredBy": "netife",
       "createdAt": "2026-12-12T08:05:32.168Z",
       "activatedAt": "2026-12-12T08:19:08.453Z"
+    },
+    {
+      "id": "mt_user_1797064445440_f6aa84ce4526",
+      "firstName": "ADEPOJU",
+      "lastName": "MARY",
+      "fullName": "ADEPOJU MARY",
+      "name": "ADEPOJU MARY",
+      "email": "madepoju163@gmail.com",
+      "phone": "+23409061295378",
+      "username": "Mary07",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ba103fe0a53c37bcf106672392e3f911$2d8503125095cdc5094f1c25945855610bfd53b49a7d98c8e42a231565ae1040402190785179cb2796bcaf5d2ebfcb68f092d2b8b78e54b53dbbd40447f04c41",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797063972746_de3adf9aa0f29ec4",
+      "referredBy": "netife",
+      "createdAt": "2026-12-12T08:26:01.570Z",
+      "activatedAt": "2026-12-12T08:34:05.440Z"
     }
   ]
 }
