@@ -8909,9 +8909,9 @@
       "createdAt": "2026-12-11T22:20:12.731Z",
       "expiresAt": 1797114012731,
       "selectedPackage": "creator",
-      "paymentId": "mt_1797027667685_be398878078ddbdc",
-      "paymentMethod": "checkout",
-      "updatedAt": "2026-12-11T22:21:08.453Z"
+      "paymentId": "mt_1797076545615_44a0879c36d9ba43",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-12T11:55:46.724Z"
     },
     {
       "id": "ff0219af-6583-4565-a5d9-b88b79e2e1c8",
